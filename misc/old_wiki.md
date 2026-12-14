@@ -18,6 +18,6 @@ Before this repo and the Google Doc, Arva lived on a Wetpaint wiki at `arva.wetp
 
 ## Lost pages
 
-These pages were linked from the old wiki but never archived. If you remember them, or have a copy, add them:
+These pages were linked from the old wiki but never archived (Encyclopedia Arvatica rechecked 2026-12-14: no copy in the Wayback Machine or Common Crawl, and arva.wikifoundry.com no longer answers). If you remember them, or have a copy, add them:
 
 Delphos · Encyclopedia Arvatica · Maps · Races and Places · Special Places · Workbench · Heaven is Divided · Liberty or Death · Swag · Organizations · The Marchwardens · HeimskringlaSaga · Messene Crusades · The Center Cannot Hold · War of Naming · The Divine Comedy · The Black Death · Thirty Pieces of Silver
