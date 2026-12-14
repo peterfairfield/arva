@@ -24,6 +24,10 @@ Session logs and campaign recaps, in play order. Campaign order: [The Campaigns 
 
  1. [The Gathering Storm: introduction](/a/gathering_storm/00_introduction.md)
 
+**Valknut (the North)**
+
+ 1. [Valknut: overview](/a/valknut/00_overview.md)
+
 **The Graveyard Shift (Selene): the Third Watch**
 
  1. [The Third Watch, Part 1: The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md)

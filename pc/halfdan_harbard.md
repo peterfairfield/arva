@@ -93,3 +93,7 @@ Resurgence x2 Quick March Energy Vortex Sound Lance Vigor Frost Breath Knight's 
         True Strike        Spiritual Weapon        Bestow Curse
 
 Divine Retribution
+
+---
+
+A death cleric of the [Valknut](/a/valknut/00_overview.md) company, sailing on the Naglfar. *(seed-0024)*
