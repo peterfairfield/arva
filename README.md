@@ -103,6 +103,7 @@ Orders, churches, guilds, peoples.
  * [Organizations of Selene](/f/selene_organizations.md)
  * [Phantom Stalkers](/f/phantom_stalkers.md)
  * [Roll of the Accepted Sons and Daughters of Love](/f/sons_and_daughters_of_love_roll.md)
+ * [Targolid High Masters (compiled, draft)](/f/targolid_high_masters.md)
  * [Targolids](/f/targolids.md)
  * [The "No Beans" Cabal](/f/no_beans_cabal.md)
  * [The Blossoms of the New World](/f/blossoms_of_the_new_world.md)
