@@ -150,7 +150,7 @@ Cities, nations, regions.
  * [The Drowned Throne](/l/drowned_throne.md)
  * [The Republics of South Selene](/l/republics_of_south_selene.md)
  * [The Selenid Empire](/l/selenid_empire.md)
- * [The Spire](/l/the_spire.md)
+ * [The Spires](/l/the_spire.md)
 
 #### /g *Gods*
 
