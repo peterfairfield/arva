@@ -4,7 +4,7 @@
 
 **Erisichton.** [Erisichton](/pc/erisichton.md) ("Eric") began as a human Mystic Theurge of the Knackers campaign, a squalid man who touches his lips and licks his fingers. He was Gluttony among [the Seven](/f/the_seven.md) *(seed-0015)*, named for Erysichthon of Greek myth, cursed with a hunger that nothing could fill.
 
-**The Worm that Walks.** Among Eric's epic spells is *Worm that Walks*; the original doc's comment on it links the [SRD Worm that Walks](https://www.d20srd.org/srd/epic/monsters/wormThatWalks.htm), a mind that lives on as a mass of devouring worms, and adds: "This was used to eat Selene." ([Doc Comments](/misc/doc_comments_chunk3.md))
+**The Worm that Walks.** Among Eric's epic spells is *Worm that Walks*; the original doc's comment on it links the [SRD Worm that Walks](https://www.d20srd.org/srd/epic/monsters/wormThatWalks.htm), a mind that lives on as a mass of devouring worms, and adds: "This was used to eat Selene." ([Doc Comments](/misc/doc_comments_chunk3.md)) His other epic spell, *Proctiv's Move Mountain*, tore up a chunk of Selene and raised it as [the Spire](/l/the_spire.md). *(seed-0036)*
 
 **The Hunger.** When the Seven, merged into one being, killed Tzaluth and destroyed the old world, a new world was born. Eric tried to eat it; Louis blocked him. *(seed-0017)* He did not stop trying.
 
