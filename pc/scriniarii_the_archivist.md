@@ -9,4 +9,4 @@
 
 ---
 
-Tagged Patsy: one of the Irregulars of the [Arivan](/x/arivan.md) confederacy, the second Patsies. See [Campaigns](/t/campaigns.md). *(seed-0044)*
+Tagged Patsy: one of the Irregulars of the Arveni Confederation ([Arivan](/x/arivan.md)), the second Patsies. See [Campaigns](/t/campaigns.md). *(seed-0044)*

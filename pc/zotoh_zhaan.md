@@ -6,4 +6,4 @@
 
 ---
 
-One of the second Patsies, the Irregulars of the [Arivan](/x/arivan.md) confederacy, before the Altan Ordu. See [Campaigns](/t/campaigns.md). *(seed-0044)*
+One of the second Patsies, the Irregulars of the Arveni Confederation ([Arivan](/x/arivan.md)), before the Altan Ordu. See [Campaigns](/t/campaigns.md). *(seed-0044)*
