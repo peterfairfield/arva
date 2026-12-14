@@ -4,6 +4,38 @@ A D&D 3.5 homebrew campaign setting and the play group's records: characters, fa
 
 ### Index
 
+#### /a *Adventures*
+
+Session logs and campaign recaps, in play order.
+
+**The War of Naming**
+
+ 1. [Chronicle of the War of Naming: introduction](/a/war_of_naming/00_introduction.md)
+ 2. [Part I: The Knights of Mar Angor](/a/war_of_naming/01_knights_of_mar_angor.md)
+ 3. [Part II: The Marcher War](/a/war_of_naming/02_marcher_war.md)
+ 4. [Part III: Adventures on the Planes](/a/war_of_naming/03_adventures_on_the_planes.md)
+ 5. [Part IV: The Pride of Indra and the Hellcircle Hags](/a/war_of_naming/04_hellcircle_hags.md)
+ 6. [Part V: The Liberation of Northmarch](/a/war_of_naming/05_northmarch.md)
+ 7. [Part VI: The Western Alliance](/a/war_of_naming/06_western_alliance.md)
+ 8. [Part VII: The Deeps of Thresh K'rul](/a/war_of_naming/07_thresh_krul.md)
+ 9. [Part VIII: The Quest for Tyr Aura](/a/war_of_naming/08_quest_for_tyr_aura.md)
+
+**The Gallows**
+
+ 1. [The Gallows Campaign Pitch: Playing Antiheroes](/a/gallows/00_campaign_pitch.md)
+ 2. [Campaign Log Part 1: The Bone Mines, the Tomb, the Gallows and the Green](/a/gallows/01_bone_mines.md)
+ 3. [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/a/gallows/02_meat_and_mobs_to_the_bridge.md)
+ 4. [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/a/gallows/03_peeler_prophecies_and_plans.md)
+
+**The Third Watch**
+
+ 1. [The Third Watch, Part 1: The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md)
+ 2. [The Third Watch, Part 2: The Sovereign Prison](/a/third_watch/02_sovereign_prison.md)
+
+**The Gathering Storm**
+
+ 1. [The Gathering Storm: introduction](/a/gathering_storm/00_introduction.md)
+
 #### /pc *Player Characters*
 
 Character sheets and backstories.
@@ -109,26 +141,11 @@ Religion and cosmology.
 
 #### /t *Timelines*
 
-History, campaign logs, adventure acts.
+History of the setting.
 
- * [Campaign Log Part 1 (continued): Tomb, Gallows and the Green](/t/campaign_log_part1_continued.md)
- * [Campaign Log Part 1: The Bone Mines](/t/campaign_log_part1_bone_mines.md)
- * [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/t/campaign_log_part2.md)
- * [Chronicle of the War of Naming: introduction](/t/war_of_naming_intro.md)
- * [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/t/peeler_prophecies_and_plans.md)
- * [Part I: The Knights of Mar Angor](/t/part1_knights_of_mar_angor.md)
- * [Part II: The Marcher War](/t/part2_marcher_war.md)
- * [Part III: Adventures on the Planes](/t/part3_adventures_on_the_planes.md)
- * [Part IV: The Pride of Indra and the Hellcircle Hags](/t/part4_hellcircle_hags.md)
- * [Part V: The Liberation of Northmarch](/t/part5_northmarch.md)
- * [Part VI: The Western Alliance](/t/part6_western_alliance.md)
- * [Part VII: The Deeps of Thresh K'rul](/t/part7_thresh_krul.md)
- * [Part VIII: The Quest for Tyr Aura](/t/part8_quest_for_tyr_aura.md)
- * [The Gallows Campaign Pitch: Playing Antiheroes](/t/gallows_campaign_pitch_antiheroes.md)
- * [The Gathering Storm: introduction](/t/gathering_storm_intro.md)
  * [Timeline of Westros and Holy Messian](/t/timeline_westros_messian.md)
 
-#### /s *Stories*
+#### /s *Stories and Songs*
 
 In-world fiction and songs.
 
@@ -137,8 +154,6 @@ In-world fiction and songs.
  * [Psalm to the Seven (Seven Spires of Speranza)](/s/psalm_to_the_seven.md)
  * [Song: Settle for Nothing](/s/settle_for_nothing.md)
  * [The Hymn of Wrath](/s/hymn_of_wrath.md)
- * [The Third Watch, Part 1: The Siege of Kingsbridge](/s/third_watch_part_1.md)
- * [The Third Watch, Part 2: The Sovereign Prison](/s/third_watch_part_2.md)
 
 #### /i *Items*
 
@@ -197,6 +212,6 @@ Scraps, table talk, the old wiki.
 
 ### Contributing
 
-Fork the repo, edit a page or add a new `.md` file in the right folder, and open a pull request. One topic per file; add a link to it in this index.
+Fork the repo, edit a page or add a new `.md` file in the right folder, and open a pull request. One topic per file. New session logs go in `a/<campaign>/` with a number prefix so they sort in play order. Then run `python3 .github/build_readme.py` to update this index.
 
-Please don't paste rulebook text, song lyrics or other copyrighted material: link to the [SRD](https://www.d20srd.org/) or name the source instead. Keep real-life details about players out.
+Please don't paste rulebook text or other people's copyrighted material: link to the [SRD](https://www.d20srd.org/) or name the source instead. Keep real-life details about players out.
