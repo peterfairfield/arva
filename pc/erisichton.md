@@ -749,3 +749,7 @@ Deadly Dancer (ToM) +2 60ft 3 Blades 1d6 damage, +14 Jump, +8 Tumble
 Harpoon Spider from MMIII +3 40ft/20ft climb bite 1d8 OR 2 claws 1d4, Improved Trip, Web Movement, Climb +8, Jump +8
 
 Dustblight: +7 30ft/30ft Burrow bite 1d8 and claws 1d3 Sand Dancer
+
+---
+
+Gluttony of [the Seven](/f/the_seven.md). Later the Hunger, K'thon, the Worm that Walks: see [The Hunger](/g/the_hunger.md). *(seed-0015, seed-0029)*

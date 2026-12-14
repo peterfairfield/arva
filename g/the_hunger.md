@@ -1,0 +1,16 @@
+# The Hunger
+
+**Eric = Erisichton = the Hunger = K'thon = the Worm that Walks.** All one being. *(seed-0029)*
+
+**Erisichton.** [Erisichton](/pc/erisichton.md) ("Eric") began as a human Mystic Theurge of the Gallows campaign, a squalid man who touches his lips and licks his fingers. He was Gluttony among [the Seven](/f/the_seven.md) *(seed-0015)*, named for Erysichthon of Greek myth, cursed with a hunger that nothing could fill.
+
+**The Worm that Walks.** Among Eric's epic spells is *Worm that Walks*; the original doc's comment on it links the [SRD Worm that Walks](https://www.d20srd.org/srd/epic/monsters/wormThatWalks.htm), a mind that lives on as a mass of devouring worms, and adds: "This was used to eat Selene." ([Doc Comments](/misc/doc_comments_chunk3.md))
+
+**The Hunger.** When the Seven, merged into one being, killed Tzaluth and destroyed the old world, a new world was born. Eric tried to eat it; Louis blocked him. *(seed-0017)* He did not stop trying.
+
+**K'thon.** The campaign [Kal K'thon](/t/campaigns.md) is named for him. Its blog: [brieyark.wordpress.com](https://brieyark.wordpress.com).
+
+**Now.** The current campaign is set in Palim, "the new world, uneaten (yet!) by the Hunger". *(seed-0020)*
+
+---
+*Seeds: seed-0015, seed-0017, seed-0020, seed-0029. Open questions: what does "Kal" mean in Kal K'thon? What happened in that campaign (mine the blog)? How did Louis block him, and where is Louis now?*

@@ -21,7 +21,7 @@ Seed record:
 | `answer` | expert's answer, verbatim |
 | `expert` | who answered |
 | `evidence` | wiki pages the question was built from |
-| `status` | `new` → `used` once written into a page; `queued` when it needs another expert |
+| `status` | `new` → `used` once written into a page; `queued` when it needs another expert; `redacted` when real-life details were removed |
 | `queue_for` | expert a queued question waits for (`Bolverk`) |
 
 ## Asking

@@ -96,4 +96,4 @@ Divine Retribution
 
 ---
 
-A death cleric of the [Valknut](/a/valknut/00_overview.md) company, sailing on the Naglfar. *(seed-0024)*
+A death cleric of Woden in the [Valknut](/a/valknut/00_overview.md) company, sailing on the Naglfar. *(seed-0024, seed-0027)*

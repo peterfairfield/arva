@@ -6,7 +6,7 @@ The sin-named seven of the [Gallows campaign](/a/gallows/00_campaign_pitch.md): 
 |---|---|---|
 | Pride | Jean Forgeron, Master of Masks | Targolid *(seed-0007, seed-0013)* |
 | Lust | [Ourevel Ahashtyn](/pc/ourevel_ahashtyn.md) ("Lord Lust") | Elf *(seed-0013)* |
-| Gluttony | [Erisichton](/pc/erisichton.md) ("Eric") | Human *(seed-0013, seed-0015)* |
+| Gluttony | [Erisichton](/pc/erisichton.md) ("Eric"), later [the Hunger](/g/the_hunger.md) | Human *(seed-0013, seed-0015, seed-0029)* |
 | Greed | [Charles](/pc/charles_druid.md), bearer of Chellan, Blade of Greed | *(seed-0016)* |
 | Sloth | [Dawe](/pc/dawe.md), then [Louis de Fleur](/pc/louis_de_fleur.md) as **Despair** | *(seed-0016)* |
 | Wrath | [Gavroche](/pc/gavroche_razor_runner.md), "Marked of Wrath", the Razor Runner | *(seed-0019)* |
@@ -16,7 +16,7 @@ Only Jean was a Targolid; the rest were not. *(seed-0013)* Dawe's player left ea
 
 ## The end of the world
 
-At the end of the campaign Jean used a psionic power to synthesize all of the Seven into one being, a single solipsistic entity. *(seed-0013)* That being **killed God**, Tzaluth, King of Kings, and destroyed the world. A new world was born from the ruin. Eric tried to eat it; Louis blocked him. *(seed-0017)*
+At the end of the campaign Jean used a psionic power to synthesize all of the Seven into one being, a single solipsistic entity. *(seed-0013)* That being **killed God**, Tzaluth, King of Kings, and destroyed the world. A new world was born from the ruin. Eric tried to eat it; Louis blocked him. *(seed-0017)* Eric became [the Hunger](/g/the_hunger.md), K'thon, the Worm that Walks. *(seed-0029)*
 
 Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmerie, was "killed at the Godslaying" ([Selene NPCs A–H](/p/selene_npcs_a_to_h.md)); the party sails "to the fangs of Njormingand… in search of the Godslayers" ([Gallows log 2](/a/gallows/02_meat_and_mobs_to_the_bridge.md)), the blades also called the Maw of Jormungand ([Glossary](/i/glossary_artifacts_and_lore.md)); and the doc's last comment reads "This was used to eat Selene."
 

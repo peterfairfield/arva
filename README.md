@@ -146,6 +146,7 @@ Religion and cosmology.
  * [Church of Ymris](/g/church_of_ymris.md)
  * [Sayings on Love](/g/sayings_on_love.md)
  * [Temple of Esh'la](/g/temple_of_eshla.md)
+ * [The Hunger](/g/the_hunger.md)
  * [The Instruments of Destiny](/g/instruments_of_destiny.md)
  * [The Old Believers](/g/old_believers.md)
  * [The Triune Godhead and Human Pantheons](/g/triune_godhead_pantheons.md)
