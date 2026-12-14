@@ -10,7 +10,7 @@ NAMES = {'a': ('Adventures', 'Session logs and campaign recaps, in play order. C
  'sb': ('Statblocks', ''), 'c': ('Cards', 'Cards and random-prompt tables.'), 'misc': ('Misc', 'Scraps, table talk, the old wiki.')}
 CAMPAIGNS = {  # in play order; see t/campaigns.md
     'war_of_naming': 'The War of Naming (Knights of Mar Angor)', 'gathering_storm': 'The Gathering Storm (Messian)', 'valknut': 'Valknut (the North)',
-    'third_watch': 'The Graveyard Shift (Selene): the Third Watch', 'gallows': 'The Knackers / Thirty Pieces of Silver: the Gallows'}
+    'third_watch': 'The Graveyard Shift (Selene): the Third Watch', 'knackers': 'The Knackers (Selene)'}
 title = lambda f: open(f).readline().lstrip('# ').strip() or os.path.basename(f)
 out = ['## Arva', '', "A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original \"Arva\" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).", '', '### Index', '']
 for k, (t, d) in NAMES.items():

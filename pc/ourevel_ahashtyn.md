@@ -447,3 +447,7 @@ Screw it all...
 ## Rules references
 
 Rules text for this build comes from non-SRD books and is summarised by name only. Sources: Hellbred (*Fiendish Codex II*), warlock invocations and Hellfire Warlock (*Complete Arcane*, *Fiendish Codex II*), Dread Necromancer (*Heroes of Horror*), Binder (*Tome of Magic*), Battle Dancer and Enlightened Spirit (*Book of Exalted Deeds* / *Complete Divine*), Deathless (*Book of Exalted Deeds*), Crusader stances and maneuvers (*Tome of Battle*), Vow of Decadence (*Book of Vile Darkness*). SRD-covered spells and conditions: [d20srd.org](https://www.d20srd.org/).
+
+---
+
+Lust of [the Seven](/f/the_seven.md). Son of [Zera Ahashtyn](/p/zera_ahashtyn.md); mother and son are very different people. *(seed-0031)*

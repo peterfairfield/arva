@@ -33,12 +33,12 @@ Session logs and campaign recaps, in play order. Campaign order: [The Campaigns 
  1. [The Third Watch, Part 1: The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md)
  2. [The Third Watch, Part 2: The Sovereign Prison](/a/third_watch/02_sovereign_prison.md)
 
-**The Knackers / Thirty Pieces of Silver: the Gallows**
+**The Knackers (Selene)**
 
- 1. [The Gallows Campaign Pitch: Playing Antiheroes](/a/gallows/00_campaign_pitch.md)
- 2. [Campaign Log Part 1: The Bone Mines, the Tomb, the Gallows and the Green](/a/gallows/01_bone_mines.md)
- 3. [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/a/gallows/02_meat_and_mobs_to_the_bridge.md)
- 4. [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/a/gallows/03_peeler_prophecies_and_plans.md)
+ 1. [The Knackers: Campaign Pitch (Playing Antiheroes)](/a/knackers/00_campaign_pitch.md)
+ 2. [Campaign Log Part 1: The Bone Mines, the Tomb and the Green](/a/knackers/01_bone_mines.md)
+ 3. [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/a/knackers/02_meat_and_mobs_to_the_bridge.md)
+ 4. [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/a/knackers/03_peeler_prophecies_and_plans.md)
 
 #### /pc *Player Characters*
 
@@ -95,6 +95,7 @@ NPCs.
  * [Hawkwood and the condottieri of South Selene](/p/hawkwood_and_south_selene_npcs.md)
  * [People met in Braye](/p/braye_npcs.md)
  * [Sister Abomination](/p/sister_abomination.md)
+ * [Zera Ahashtyn](/p/zera_ahashtyn.md)
 
 #### /f *Factions*
 

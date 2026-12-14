@@ -2,7 +2,7 @@
 
 **Eric = Erisichton = the Hunger = K'thon = the Worm that Walks.** All one being. *(seed-0029)*
 
-**Erisichton.** [Erisichton](/pc/erisichton.md) ("Eric") began as a human Mystic Theurge of the Gallows campaign, a squalid man who touches his lips and licks his fingers. He was Gluttony among [the Seven](/f/the_seven.md) *(seed-0015)*, named for Erysichthon of Greek myth, cursed with a hunger that nothing could fill.
+**Erisichton.** [Erisichton](/pc/erisichton.md) ("Eric") began as a human Mystic Theurge of the Knackers campaign, a squalid man who touches his lips and licks his fingers. He was Gluttony among [the Seven](/f/the_seven.md) *(seed-0015)*, named for Erysichthon of Greek myth, cursed with a hunger that nothing could fill.
 
 **The Worm that Walks.** Among Eric's epic spells is *Worm that Walks*; the original doc's comment on it links the [SRD Worm that Walks](https://www.d20srd.org/srd/epic/monsters/wormThatWalks.htm), a mind that lives on as a mass of devouring worms, and adds: "This was used to eat Selene." ([Doc Comments](/misc/doc_comments_chunk3.md))
 

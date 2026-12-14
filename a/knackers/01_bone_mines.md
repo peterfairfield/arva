@@ -1,4 +1,4 @@
-# Campaign Log Part 1: The Bone Mines, the Tomb, the Gallows and the Green
+# Campaign Log Part 1: The Bone Mines, the Tomb and the Green
 
 Part 1
 

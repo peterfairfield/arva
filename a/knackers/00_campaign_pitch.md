@@ -1,4 +1,4 @@
-# The Gallows Campaign Pitch: Playing Antiheroes
+# The Knackers: Campaign Pitch (Playing Antiheroes)
 
 "We must all hang together, or we will all hang separately."
 

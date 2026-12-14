@@ -14,12 +14,12 @@
 
 ## The Seven are not the masters
 
-Jean Forgeron's other title, Pride, comes from [the Seven](/f/the_seven.md): the sin-named Gallows party. Only Jean among them was a Targolid; the others (the elf Ourevel, the human Erisichton…) were not, until Jean merged all seven into one solipsistic being at the campaign's end. *(seed-0013)* So the sin titles don't list the masters.
+Jean Forgeron's other title, Pride, comes from [the Seven](/f/the_seven.md): the sin-named Knackers party. Only Jean among them was a Targolid; the others (the elf Ourevel, the human Erisichton…) were not, until Jean merged all seven into one solipsistic being at the campaign's end. *(seed-0013)* So the sin titles don't list the masters.
 
 Other sin-titled figures in the wiki, whose link to the masters is unknown:
 - Jonathan "Jonny" Wild, "Avatar of Greed" and Death Knight of Jormungand's Maw: a thug for hire working for the Master of Chains. *(seed-0012)* ([Selene NPCs I–Y](/p/selene_npcs_i_to_y.md))
 - The Avatars of Gluttony and Rage, known only from spellbooks Erisichton looted ([Erisichton](/pc/erisichton.md)).
-- Zera Ahashtyn, "Avatar of Betrayal", who betrayed both the West and the Targolids ([Glossary](/i/glossary_artifacts_and_lore.md)).
+- [Zera Ahashtyn](/p/zera_ahashtyn.md), "Avatar of Betrayal" and Ourevel's mother,, who betrayed both the West and the Targolids ([Glossary](/i/glossary_artifacts_and_lore.md)).
 
 ## Not a front: the Order of St. Ignatius
 

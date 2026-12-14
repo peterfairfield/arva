@@ -7,7 +7,7 @@ Before this repo and the Google Doc, Arva lived on a Wetpaint wiki at `arva.wetp
 | Page | Archived | Where it lives now |
 |---|---|---|
 | Home | [2007-03-02](https://web.archive.org/web/20070302030045/http://arva.wetpaint.com/), [2013-05-04](https://web.archive.org/web/20130504092600/http://arva.wetpaint.com/) | Summary below |
-| Themes and Design | 2010-02-09 (Common Crawl) | [Gallows campaign pitch](/a/gallows/00_campaign_pitch.md) (same essay) |
+| Themes and Design | 2010-02-09 (Common Crawl) | [Knackers campaign pitch](/a/knackers/00_campaign_pitch.md) (same essay) |
 | The Knackers | 2010-02-09 (Common Crawl) | [The Knackers](/f/the_knackers.md) |
 | Kreuzritter | [2010-06-19](https://web.archive.org/web/2010/http://arva.wetpaint.com/page/Kreuzritter) | [Kreuzritter prestige class](/r/kreuzritter_prestige_class.md) |
 | Campaigns | [2013-09-24](https://web.archive.org/web/20130924230738/http://arva.wikifoundry.com/page/Campaigns) | Summary below |
