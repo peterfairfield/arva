@@ -1,0 +1,202 @@
+## Arva
+
+A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original "Arva" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).
+
+### Index
+
+#### /pc *Player Characters*
+
+Character sheets and backstories.
+
+ * [Arconi (formerly Husband)](/pc/arconi.md)
+ * [Bothvar Bjorki the Battle Bear](/pc/bothvar_bjorki.md)
+ * [Charles, Druid Forest Master](/pc/charles_druid.md)
+ * [Cleric 4 (spiked chain) character sheet](/pc/cleric_4_spiked_chain_sheet.md)
+ * [Cleric 4 (Undeath/Planning) character sheet](/pc/cleric_4_undeath_planning_sheet.md)
+ * [Cloistered Cleric / Radiant Servant of Ymris](/pc/cloistered_cleric_radiant_servant.md)
+ * [Dawe, the Werewolf Barbarian](/pc/dawe.md)
+ * [Dwarf Warblade Barbarian](/pc/dwarf_warblade.md)
+ * [Erisichton (Eric), Mystic Theurge](/pc/erisichton.md)
+ * [Gavroche, Marked of Wrath, the Razor Runner](/pc/gavroche_razor_runner.md)
+ * [Halfdan Harbard](/pc/halfdan_harbard.md)
+ * [Hugh de Payens, Knight Episcopal](/pc/hugh_de_payens.md)
+ * [Human Bard/Urban Ranger (early sheet, likely Jasper)](/pc/bard_urban_ranger.md)
+ * [Iostian League Daggerspell Mage](/pc/iostian_daggerspell_mage.md)
+ * [Joachim Chain Azrai, Black Abbot of Am'Zagga](/pc/joachim_chain_azrai.md)
+ * [Jolie, Star Elf Dread Necromancer](/pc/jolie.md)
+ * [Knight 5 / Cleric 1 character sheet](/pc/knight_cleric_sheet.md)
+ * [Lesarius Groth](/pc/lesarius_groth.md)
+ * [Louis de Fleur, Shadowcaster](/pc/louis_de_fleur.md)
+ * [Njord (troll-blooded half-Vanir)](/pc/njord.md)
+ * [Ormgarth Skjaldarbrjotr](/pc/ormgarth_skjaldarbrjotr.md)
+ * [Ourevel Ahashtyn](/pc/ourevel_ahashtyn.md)
+ * [Ourevel Ahashtyn: dread-warlock build notes](/pc/ourevel_dread_warlock_build.md)
+ * [Planetouched Psionic Warrior (sheet, continued)](/pc/planetouched_psionic_warrior_sheet.md)
+ * [Prince Zia Rahman al'Rashid'un](/pc/zia_rahman.md)
+ * [Quinta Arkoni](/pc/quinta_arkoni.md)
+ * [Qullen D'os, Shade of Imrahil](/pc/qullen_dos.md)
+ * [Ramien Meltides](/pc/ramien_meltides.md)
+ * [Senatora Isabella di Speranza](/pc/isabella_di_speranza.md)
+ * [Sorcerer 10, Native Outsider (possibly Idril)](/pc/sorcerer_native_outsider.md)
+ * [Targolid Egoist / Anarchic Initiate (Ruby Throne)](/pc/targolid_egoist_anarchic_initiate.md)
+ * [The Lost Son](/pc/the_lost_son.md)
+ * [Unferth Hildisvini](/pc/unferth_hildisvini.md)
+ * [Vlad Vandraediskald](/pc/vlad_vandraediskald.md)
+ * [Wizard 7 (enchanter) character sheet](/pc/wizard_7_enchanter_sheet.md)
+ * [Xahn'tyr Kaldayn, Stormlord Bishop](/pc/xahntyr_kaldayn.md)
+ * [Yamash Gashall Avarn, Sunderer of the Way](/pc/yamash_gashall_avarn.md)
+ * [Yaniv (Nomoi courtier/warlock)](/pc/yaniv.md)
+
+#### /p *People*
+
+NPCs.
+
+ * [Ayla Flamehair, First Baroness Northmarch](/p/ayla_flamehair.md)
+ * [Domiel, the Mercy-Bringer](/p/domiel_the_mercy_bringer.md)
+ * [Dramatis personae by region](/p/dramatis_personae.md)
+ * [Dramatis Personae of Selene (A to H)](/p/selene_npcs_a_to_h.md)
+ * [Dramatis Personae of Selene (I to Y)](/p/selene_npcs_i_to_y.md)
+ * [Hawkwood and the condottieri of South Selene](/p/hawkwood_and_south_selene_npcs.md)
+ * [People met in Braye](/p/braye_npcs.md)
+ * [Sister Abomination](/p/sister_abomination.md)
+
+#### /f *Factions*
+
+Orders, churches, guilds, peoples.
+
+ * [Gallows Affiliations: Snakebloods, Blue Cranes, Resurrectionists](/f/gallows_affiliations.md)
+ * [Kingsport Academy](/f/kingsport_academy.md)
+ * [Knightly orders and organizations](/f/orders_and_organizations.md)
+ * [Order of Shadows](/f/order_of_shadows.md)
+ * [Organizations of Selene](/f/selene_organizations.md)
+ * [Phantom Stalkers](/f/phantom_stalkers.md)
+ * [Roll of the Accepted Sons and Daughters of Love](/f/sons_and_daughters_of_love_roll.md)
+ * [The "No Beans" Cabal](/f/no_beans_cabal.md)
+ * [The Blossoms of the New World](/f/blossoms_of_the_new_world.md)
+ * [The Brothers of the Rose Sword](/f/brothers_of_the_rose_sword.md)
+ * [The Knackers](/f/the_knackers.md)
+ * [The Wanders](/f/the_wanders.md)
+ * [The Wanders: Dreygan Graygravel's Report and Members](/f/wanders_dreygan_report.md)
+
+#### /l *Locations*
+
+Cities, nations, regions.
+
+ * [Braye and Heiligejakobsberg](/l/braye_heiligejakobsberg.md)
+ * [City of Selene: districts](/l/selene_city_districts.md)
+ * [Gazetteer of Arva: peoples, places and powers](/l/arva_gazetteer.md)
+ * [Kingsport](/l/kingsport.md)
+ * [Northern Marches, Southmarch, Messian and the clans](/l/northern_marches_southmarch_messian.md)
+ * [Northmarch, Eastmarch and Westmarch](/l/northmarch_eastmarch_westmarch.md)
+ * [Republics of South Selene (Introduction)](/l/republics_of_south_selene_intro.md)
+ * [South Selene Places: University of Rienzi, Bevre, Bonbolge, Arsenal of Reale](/l/south_selene_places.md)
+ * [Speranza](/l/speranza.md)
+ * [The City of Selene and Its Laws](/l/city_of_selene_and_laws.md)
+ * [The Drowned Throne](/l/drowned_throne.md)
+ * [The Republics of South Selene](/l/republics_of_south_selene.md)
+ * [The Selenid Empire](/l/selenid_empire.md)
+
+#### /g *Gods*
+
+Religion and cosmology.
+
+ * [Church of Tzaluth](/g/church_of_tzaluth.md)
+ * [Church of Ymris](/g/church_of_ymris.md)
+ * [Sayings on Love](/g/sayings_on_love.md)
+ * [Temple of Esh'la](/g/temple_of_eshla.md)
+ * [The Old Believers](/g/old_believers.md)
+ * [The Triune Godhead and Human Pantheons](/g/triune_godhead_pantheons.md)
+
+#### /t *Timelines*
+
+History, campaign logs, adventure acts.
+
+ * [Campaign Log Part 1 (continued): Tomb, Gallows and the Green](/t/campaign_log_part1_continued.md)
+ * [Campaign Log Part 1: The Bone Mines](/t/campaign_log_part1_bone_mines.md)
+ * [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/t/campaign_log_part2.md)
+ * [Chronicle of the War of Naming: introduction](/t/war_of_naming_intro.md)
+ * [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/t/peeler_prophecies_and_plans.md)
+ * [Part I: The Knights of Mar Angor](/t/part1_knights_of_mar_angor.md)
+ * [Part II: The Marcher War](/t/part2_marcher_war.md)
+ * [Part III: Adventures on the Planes](/t/part3_adventures_on_the_planes.md)
+ * [Part IV: The Pride of Indra and the Hellcircle Hags](/t/part4_hellcircle_hags.md)
+ * [Part V: The Liberation of Northmarch](/t/part5_northmarch.md)
+ * [Part VI: The Western Alliance](/t/part6_western_alliance.md)
+ * [Part VII: The Deeps of Thresh K'rul](/t/part7_thresh_krul.md)
+ * [Part VIII: The Quest for Tyr Aura](/t/part8_quest_for_tyr_aura.md)
+ * [The Gallows Campaign Pitch: Playing Antiheroes](/t/gallows_campaign_pitch_antiheroes.md)
+ * [The Gathering Storm: introduction](/t/gathering_storm_intro.md)
+ * [Timeline of Westros and Holy Messian](/t/timeline_westros_messian.md)
+
+#### /s *Stories*
+
+In-world fiction and songs.
+
+ * [All Praise the Pie Thief?](/s/all_praise_the_pie_thief.md)
+ * [Ourevel's Song](/s/ourevel_song.md)
+ * [Psalm to the Seven (Seven Spires of Speranza)](/s/psalm_to_the_seven.md)
+ * [Song: Settle for Nothing](/s/settle_for_nothing.md)
+ * [The Hymn of Wrath](/s/hymn_of_wrath.md)
+ * [The Third Watch, Part 1: The Siege of Kingsbridge](/s/third_watch_part_1.md)
+ * [The Third Watch, Part 2: The Sovereign Prison](/s/third_watch_part_2.md)
+
+#### /i *Items*
+
+Treasure and loot.
+
+ * [Glossary of Artifacts and Lore](/i/glossary_artifacts_and_lore.md)
+ * [Innocents Pures treasure tally](/i/innocents_pures_treasure.md)
+ * [Loot by location](/i/loot_by_location.md)
+ * [Party Loot, Vault 314 and Experience Log (2009)](/i/party_loot_and_xp_log_2009.md)
+
+#### /r *Rules*
+
+House rules, prestige classes, feats, affiliations. Published rules are linked to the SRD or named by book, not copied.
+
+ * [Additional Exalted Feats](/r/additional_exalted_feats.md)
+ * [Alchemical Items, Relics and Poisons Reference](/r/alchemical_items_relics_poisons.md)
+ * [College of Mysteries affiliation](/r/college_of_mysteries_affiliation.md)
+ * [Custom spells: Sentiophagic Indulgence and My Yoke is Easy](/r/custom_spells_sentiophagic_indulgence_my_yoke.md)
+ * [Epic Shadow Mysteries (Homebrew)](/r/epic_shadow_mysteries.md)
+ * [Epic Warlock Feats](/r/epic_warlock_feats.md)
+ * [Good and Evil Spell Components and Special Materials](/r/spell_components_and_special_materials.md)
+ * [Harbinger prestige class](/r/harbinger_prestige_class.md)
+ * [Kreuzritter prestige class](/r/kreuzritter_prestige_class.md)
+ * [Leadership score, cohort and followers](/r/leadership_cohort_followers.md)
+ * [Psionic Powers](/r/psionic_powers.md)
+ * [Seraph prestige class](/r/seraph_prestige_class.md)
+ * [Shadowcaster Mysteries](/r/shadowcaster_mysteries.md)
+ * [Wrack and Ruin affiliation criteria](/r/wrack_and_ruin_affiliation.md)
+
+#### /sb *Statblocks*
+
+ * [Shadow Eft](/sb/shadow_eft.md)
+ * [Skinner, Augmented Wolverine Companion](/sb/skinner.md)
+
+#### /c *Cards*
+
+Cards and random-prompt tables.
+
+ * [Blood Scrolls oracle questions](/c/blood_scrolls_oracle.md)
+ * [Charles' Deck of Cards and Card Creation Rules](/c/charles_deck_of_cards.md)
+ * [Playing-card prompts](/c/playing_card_prompts.md)
+ * [Scene and character prompt cards](/c/scene_prompt_cards.md)
+ * [Story ingredient prompts and alchemy recipe](/c/story_ingredient_prompts.md)
+
+#### /misc *Misc*
+
+Scraps, table talk, the old wiki.
+
+ * [Epic-level plans: Jean Forgeron, epic psionics](/misc/epic_plans_jean_forgeron.md)
+ * [Epic-level plans: Louis de Fleur, shadowcaster](/misc/epic_plans_louis_de_fleur.md)
+ * [Eyes quote](/misc/eyes_quote.md)
+ * [Google Doc Comment Threads](/misc/doc_comments_chunk3.md)
+ * [Notes and Chatter: Streets Campaign Naming](/misc/notes_streets_campaign_naming.md)
+ * [Table Quotes](/misc/table_quotes.md)
+ * [The Old Wiki (arva.wetpaint.com)](/misc/old_wiki.md)
+
+### Contributing
+
+Fork the repo, edit a page or add a new `.md` file in the right folder, and open a pull request. One topic per file; add a link to it in this index.
+
+Please don't paste rulebook text, song lyrics or other copyrighted material: link to the [SRD](https://www.d20srd.org/) or name the source instead. Keep real-life details about players out.
