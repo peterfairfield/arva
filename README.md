@@ -109,6 +109,7 @@ Orders, churches, guilds, peoples.
  * [The Blossoms of the New World](/f/blossoms_of_the_new_world.md)
  * [The Brothers of the Rose Sword](/f/brothers_of_the_rose_sword.md)
  * [The Knackers](/f/the_knackers.md)
+ * [The Order of St. Ignatius](/f/order_of_st_ignatius.md)
  * [The Tetrarch](/f/the_tetrarch.md)
  * [The Wanders](/f/the_wanders.md)
  * [The Wanders: Dreygan Graygravel's Report and Members](/f/wanders_dreygan_report.md)

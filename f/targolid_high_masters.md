@@ -2,7 +2,7 @@
 
 *Compiled by the Seed Machine from scattered mentions. The wiki never lists the High Masters in one place, so most rows below are **inferences** waiting for an expert to confirm. Confirmed facts are tagged with their seed.*
 
-**What's certain.** High Masters are the rarely seen third stage of the [Targolids](/f/targolids.md) ([Gazetteer](/l/arva_gazetteer.md)). They drove the Horde in the Immortal Wars, until the sacrifice of Tyr Aura stretched them so thin that "at Amhar, the control of the High Masters completely broke" ([War of Naming, Part IV](/a/war_of_naming/04_hellcircle_hags.md)). In Selene several masters compete, each with its own servants, and they hate each other. *(seed-0007)*
+**What's certain.** High Masters are the rarely seen third stage of the [Targolids](/f/targolids.md) ([Gazetteer](/l/arva_gazetteer.md)), grown inside human host families by eating generation after generation of their brains and keeping the memories. *(seed-0008)* They drove the Horde in the Immortal Wars, until the sacrifice of Tyr Aura stretched them so thin that "at Amhar, the control of the High Masters completely broke" ([War of Naming, Part IV](/a/war_of_naming/04_hellcircle_hags.md)). In Selene several masters compete, each with its own servants, and they hate each other. *(seed-0007)*
 
 ## Named masters
 
@@ -27,9 +27,9 @@ Pride is one of "the Seven", so the masters may be the Seven Sins. The [Psalm to
 
 **Not sins, but similar titles.** Zera Ahashtyn, "Avatar of Betrayal", who betrayed both the West and the Targolids ([Glossary](/i/glossary_artifacts_and_lore.md)). Ourevel is also "the Avatar of Love".
 
-## Possible front: the Order of St. Ignatius
+## Not a front: the Order of St. Ignatius
 
-The Tzalite arcanist monks of St. Ignatius carry sin names: Father (later Abbot) Arrogance, Brother Avarice, Brother Insolence, and Brother Addiction's spellbook turns up in loot ([Dramatis Personae](/p/dramatis_personae.md), [Third Watch](/a/third_watch/01_siege_of_kingsbridge.md)). Compare Sister Repentance of St. Mary's, a virtue name. Whether St. Ignatius is a Targolid front, or the names are only monastic custom, is unknown.
+The sin-named monks of St. Ignatius (Father, later Abbot, Arrogance; Brother Avarice; Brother Insolence; Brother Addiction) are **not** Targolid masters. Brothers of the Order are named for their greatest sin, so it can't be used against them ([Orders and Organizations](/f/orders_and_organizations.md)), and the Order is the renamed remnant of the Ymric Heresy. See [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*
 
 ---
-*Open questions (for the Seed Machine): Do the masters map one-to-one onto the Seven? Who is the Master of Chains? Are the Avatars the masters themselves or their human vessels? Is St. Ignatius a front? If Jonny Wild was Greed, which master did he serve?*
+*Open questions (for the Seed Machine): Do the masters map one-to-one onto the Seven? Who is the Master of Chains? Are the Avatars the masters themselves or their human vessels? If Jonny Wild was Greed, which master did he serve?*
