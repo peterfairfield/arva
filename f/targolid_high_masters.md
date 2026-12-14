@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | Master of Chains | unknown: the master behind Jonny Wild, who was only a thug for hire | the Snakebloods | confirmed | seed-0007, seed-0012 |
 | Master of Masks, also **Pride** | Jean Forgeron | unknown (the nuns' cult?) | confirmed | seed-0007 |
+| Master of Flowers | unknown (not Louis de Fleur) | unknown | confirmed | seed-0016 |
 
 ## The Seven are not the masters
 
@@ -25,4 +26,4 @@ Other sin-titled figures in the wiki, whose link to the masters is unknown:
 The sin-named monks of St. Ignatius (Father, later Abbot, Arrogance; Brother Avarice; Brother Insolence; Brother Addiction) are **not** Targolid masters. Brothers of the Order are named for their greatest sin, so it can't be used against them ([Orders and Organizations](/f/orders_and_organizations.md)), and the Order is the renamed remnant of the Ymric Heresy. See [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*
 
 ---
-*Open questions: who is the Master of Chains? How many masters are in Selene? What are the Avatars, and who makes them?*
+*Open questions: who is the Master of Chains? Who is the Master of Flowers, and are "the Flowers" (the [Blossoms](/f/blossoms_of_the_new_world.md), the Church of Ourevel) theirs? How many masters are in Selene? What are the Avatars, and who makes them?*

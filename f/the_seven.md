@@ -2,16 +2,23 @@
 
 The sin-named seven of the [Gallows campaign](/a/gallows/00_campaign_pitch.md): the player characters themselves, each bearing one of the seven sins. "The Seven Spires of Speranza" are praised in the [Psalm to the Seven](/s/psalm_to_the_seven.md), signed "~Lust", and the [Knackers](/f/the_knackers.md) carry the Seven Deadly Sins as their emblem.
 
-**Who they were.** Only one of the Seven was a Targolid: Jean Forgeron, Pride, who was also the Master of Masks. The rest were not: [Ourevel Ahashtyn](/pc/ourevel_ahashtyn.md) was an elf, [Erisichton](/pc/erisichton.md) a human. *(seed-0007, seed-0013)*
-
 | Sin | Member | Kind |
 |---|---|---|
-| Pride | Jean Forgeron, Master of Masks | Targolid |
-| Lust | Ourevel Ahashtyn ("Lord Lust") | Elf (Star Elf, later Hellbred) |
-| ? | Erisichton | Human |
-| ? | … | |
+| Pride | Jean Forgeron, Master of Masks | Targolid *(seed-0007, seed-0013)* |
+| Lust | [Ourevel Ahashtyn](/pc/ourevel_ahashtyn.md) ("Lord Lust") | Elf *(seed-0013)* |
+| Gluttony | [Erisichton](/pc/erisichton.md) ("Eric") | Human *(seed-0013, seed-0015)* |
+| Greed | [Charles](/pc/charles_druid.md), bearer of Chellan, Blade of Greed | *(seed-0016)* |
+| Sloth | [Dawe](/pc/dawe.md), then [Louis de Fleur](/pc/louis_de_fleur.md) as **Despair** | *(seed-0016)* |
+| Wrath | ? | |
+| Envy | ? | |
 
-**The end.** At the end of the campaign, Jean used a psionic power to synthesize all of the Seven into one being, a single solipsistic entity. *(seed-0013)* (Targolids are "solipsistic" by nature: the Gallows log says the Neogi were drawn by it. See [Targolids](/f/targolids.md).)
+Only Jean was a Targolid; the rest were not. *(seed-0013)* Dawe's player left early, which suited Sloth; Louis stepped into the role as Despair, which some lists of the sins count in Sloth's place. *(seed-0016)* Louis de Fleur is *not* the Targolid Master of Flowers; the name is a coincidence (see [Targolid High Masters](/f/targolid_high_masters.md)).
+
+## The end of the world
+
+At the end of the campaign Jean used a psionic power to synthesize all of the Seven into one being, a single solipsistic entity. *(seed-0013)* That being **killed God**, Tzaluth, King of Kings, and destroyed the world. A new world was born from the ruin. Eric tried to eat it; Louis blocked him. *(seed-0017)*
+
+Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmerie, was "killed at the Godslaying" ([Selene NPCs A–H](/p/selene_npcs_a_to_h.md)); the party sails "to the fangs of Njormingand… in search of the Godslayers" ([Gallows log 2](/a/gallows/02_meat_and_mobs_to_the_bridge.md)), the blades also called the Maw of Jormungand ([Glossary](/i/glossary_artifacts_and_lore.md)); and the doc's last comment reads "This was used to eat Selene."
 
 ---
-*Seeds: seed-0007, seed-0013. Open questions: the other members and their sins (Erisichton's is likely Gluttony, after Erysichthon of myth, but that's unconfirmed). Were the "Avatars" of Greed, Gluttony and Rage the Seven, or earlier holders the party defeated? What did the merged being do next?*
+*Seeds: seed-0007, seed-0013, seed-0015, seed-0016, seed-0017. Open questions: who were Wrath and Envy (Gavroche, "Marked of Wrath"? Jolie?)? Were the Avatars of Gluttony and Rage, whose spellbooks Eric looted, the sins' earlier holders? What is the world that was born, and is it the Arva of later campaigns?*

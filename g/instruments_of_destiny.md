@@ -7,4 +7,4 @@ Ymris began as a player character in that party. His player left the campaign at
 Ymris now stands as Protector in the Ymric ordering of the gods ([Triune Godhead](/g/triune_godhead_pantheons.md)), worshipped by the [Church of Ymris](/g/church_of_ymris.md) and, in secret, by the [Order of St. Ignatius](/f/order_of_st_ignatius.md).
 
 ---
-*Seeds: seed-0010, seed-0011. Open questions: who else was in the party, and which gods did they become? Which gods of the [Triune Godhead](/g/triune_godhead_pantheons.md) were Instruments, and which were older? How did they ascend?*
+*Seeds: seed-0010, seed-0011. Queued for Bolverk (seed-0018): who else was in the party, and which gods did they become? Which gods of the [Triune Godhead](/g/triune_godhead_pantheons.md) were Instruments, and which were older? How did they ascend?*
