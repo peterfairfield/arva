@@ -1,5 +1,7 @@
 # Kal K'thon: the Forge City
 
+*Set at the Fourth Wall, the barrier between the Fade and Palim. *(seed-0042)* See [The Fade, the Verge and the Cusp](/g/fade_verge_cusp.md) and [Legio XIII Gemina](/f/legio_xiii_gemina.md) for the player characters.*
+
 *From the [Kal K'thon blog](https://brieyark.wordpress.com/), 2019-10-15. Images are on the original page.*
 
 ## Kal  K’thon
