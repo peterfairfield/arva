@@ -8,9 +8,9 @@
 
 **The Hunger.** When the Seven, merged into one being, killed Tzaluth and destroyed the old world, a new world was born. Eric tried to eat it; Louis blocked him. *(seed-0017)* He did not stop trying.
 
-**K'thon.** The campaign [Kal K'thon](/t/campaigns.md) is named for him. Its blog: [brieyark.wordpress.com](https://brieyark.wordpress.com).
+**K'thon.** The campaign [Kal K'thon](/a/kal_kthon/00_kal_kthon.md) is named for him. Its blog speaks of "the disciples of the black hunger", the Black Maw cult, and Greznek, "a very large city with maybe half the population inhabited by worms"; its lore gives the dwarvish word for the Hunger, *YoD'Gka* ([Dwarven Lore](/g/dwarven_lore_kal_kthon.md)). Its blog: [brieyark.wordpress.com](https://brieyark.wordpress.com).
 
 **Now.** The current campaign is set in Palim, "the new world, uneaten (yet!) by the Hunger". *(seed-0020)*
 
 ---
-*Seeds: seed-0015, seed-0017, seed-0020, seed-0029. Open questions: what does "Kal" mean in Kal K'thon? What happened in that campaign (mine the blog)? How did Louis block him, and where is Louis now?*
+*Seeds: seed-0015, seed-0017, seed-0020, seed-0029. Open questions: what does "Kal" mean in Kal K'thon (the blog calls it the Forge City)? Is Greznek's worm-folk the Worm that Walks? What happened in that campaign (mine the blog)? How did Louis block him, and where is Louis now?*

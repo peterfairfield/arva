@@ -40,6 +40,13 @@ Session logs and campaign recaps, in play order. Campaign order: [The Campaigns 
  3. [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/a/knackers/02_meat_and_mobs_to_the_bridge.md)
  4. [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/a/knackers/03_peeler_prophecies_and_plans.md)
 
+**Kal K'thon (the Forge City)**
+
+ 1. [Kal K'thon: the Forge City](/a/kal_kthon/00_kal_kthon.md)
+ 2. [Kal K'thon: Session Notes](/a/kal_kthon/01_notes.md)
+ 3. [Kal K'thon: Cards and Draws](/a/kal_kthon/02_cards_and_draws.md)
+ 4. [Kal K'thon: Loot ("I Am a Dwarf and I'm Digging a Hole")](/a/kal_kthon/03_loot.md)
+
 #### /pc *Player Characters*
 
 Character sheets and backstories.
@@ -75,6 +82,7 @@ Character sheets and backstories.
  * [Senatora Isabella di Speranza](/pc/isabella_di_speranza.md)
  * [Sorcerer 10, Native Outsider (possibly Idril)](/pc/sorcerer_native_outsider.md)
  * [Targolid Egoist / Anarchic Initiate (Ruby Throne)](/pc/targolid_egoist_anarchic_initiate.md)
+ * [Temper Hammersmith](/pc/temper_hammersmith.md)
  * [The Lost Son](/pc/the_lost_son.md)
  * [Unferth Hildisvini](/pc/unferth_hildisvini.md)
  * [Vlad Vandraediskald](/pc/vlad_vandraediskald.md)
@@ -104,6 +112,8 @@ Orders, churches, guilds, peoples.
  * [Gallows Affiliations: Snakebloods, Blue Cranes, Resurrectionists](/f/gallows_affiliations.md)
  * [Kingsport Academy](/f/kingsport_academy.md)
  * [Knightly orders and organizations](/f/orders_and_organizations.md)
+ * [KTOTHW: Kobolds Take Over the Hole World](/f/kobolds_take_over_the_hole_world.md)
+ * [Legio XIII Gemina (the Legion)](/f/legio_xiii_gemina.md)
  * [Order of Shadows](/f/order_of_shadows.md)
  * [Organizations of Selene](/f/selene_organizations.md)
  * [Phantom Stalkers](/f/phantom_stalkers.md)
@@ -113,6 +123,7 @@ Orders, churches, guilds, peoples.
  * [The "No Beans" Cabal](/f/no_beans_cabal.md)
  * [The Blossoms of the New World](/f/blossoms_of_the_new_world.md)
  * [The Brothers of the Rose Sword](/f/brothers_of_the_rose_sword.md)
+ * [The Dwarven Clans of Kal K'thon](/f/kal_kthon_clans.md)
  * [The Knackers](/f/the_knackers.md)
  * [The Order of St. Ignatius](/f/order_of_st_ignatius.md)
  * [The Seven](/f/the_seven.md)
@@ -130,6 +141,7 @@ Cities, nations, regions.
  * [Kingsport](/l/kingsport.md)
  * [Northern Marches, Southmarch, Messian and the clans](/l/northern_marches_southmarch_messian.md)
  * [Northmarch, Eastmarch and Westmarch](/l/northmarch_eastmarch_westmarch.md)
+ * [Places of Kal K'thon](/l/kal_kthon_places.md)
  * [Republics of South Selene (Introduction)](/l/republics_of_south_selene_intro.md)
  * [South Selene Places: University of Rienzi, Bevre, Bonbolge, Arsenal of Reale](/l/south_selene_places.md)
  * [Speranza](/l/speranza.md)
@@ -145,6 +157,7 @@ Religion and cosmology.
 
  * [Church of Tzaluth](/g/church_of_tzaluth.md)
  * [Church of Ymris](/g/church_of_ymris.md)
+ * [Dwarven Lore (Kal K'thon)](/g/dwarven_lore_kal_kthon.md)
  * [Sayings on Love](/g/sayings_on_love.md)
  * [Temple of Esh'la](/g/temple_of_eshla.md)
  * [The Hunger](/g/the_hunger.md)
