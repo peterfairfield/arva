@@ -8,4 +8,4 @@
 
 ---
 
-One of [the Patsies](/t/campaigns.md), later murdered by [Gavroche](/pc/gavroche_razor_runner.md). *(seed-0035, seed-0043)*
+Tagged Patsy: one of the Irregulars of the [Arivan](/x/arivan.md) confederacy, the second Patsies. See [Campaigns](/t/campaigns.md). *(seed-0044)*
