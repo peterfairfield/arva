@@ -1,4 +1,4 @@
-# Targolid High Masters (compiled, draft)
+# Targolid High Masters
 
 *Compiled by the Seed Machine from scattered mentions. The wiki never lists the High Masters in one place, so most rows below are **inferences** waiting for an expert to confirm. Confirmed facts are tagged with their seed.*
 
@@ -8,28 +8,21 @@
 
 | Title | Who | Their people | Status | Source |
 |---|---|---|---|---|
-| Master of Chains | unknown | the Snakebloods | confirmed | seed-0007 |
+| Master of Chains | unknown: the master behind Jonny Wild, who was only a thug for hire | the Snakebloods | confirmed | seed-0007, seed-0012 |
 | Master of Masks, also **Pride** | Jean Forgeron | unknown (the nuns' cult?) | confirmed | seed-0007 |
 
-## Candidates: the Seven and their Avatars
+## The Seven are not the masters
 
-Pride is one of "the Seven", so the masters may be the Seven Sins. The [Psalm to the Seven](/s/psalm_to_the_seven.md) of Speranza is signed "~Lust", and the [Knackers](/f/the_knackers.md) bear the Seven Deadly Sins. Sin-named figures in the wiki:
+Jean Forgeron's other title, Pride, comes from [the Seven](/f/the_seven.md): the sin-named Gallows party. Only Jean among them was a Targolid; the others (the elf Ourevel, the human Erisichton…) were not, until Jean merged all seven into one solipsistic being at the campaign's end. *(seed-0013)* So the sin titles don't list the masters.
 
-| Sin | Figure | What the wiki says | Source |
-|---|---|---|---|
-| Pride | Jean Forgeron | Master of Masks (above). | seed-0007 |
-| Greed | Jonathan "Jonny" Wild | Ran the Gallows chain gang; "Avatar of Greed" and "Burning Eyes", Death Knight of Jormungand's Maw; destroyed and devoured. | [Selene NPCs I–Y](/p/selene_npcs_i_to_y.md), [Gallows log](/a/gallows/01_bone_mines.md) |
-| Lust | Brother Lust; Ourevel Ahashtyn ("Lord Lust") | The party scry-fights Brother Lust ("alive and well in the Arcanum") and later cuts a deal with Lust. Ourevel's titles include "The Betrayer of Worlds… A.K.A. Lord Lust". The Blossoms' highest coin bears the Targolid hieroglyph for Lust. | [Gallows log](/a/gallows/01_bone_mines.md), [part 2](/a/gallows/02_meat_and_mobs_to_the_bridge.md), [Ourevel](/pc/ourevel_ahashtyn.md), [Blossoms](/f/blossoms_of_the_new_world.md) |
-| Gluttony | Avatar of Gluttony | Known only from his spellbook, looted by Erisichton. | [Erisichton](/pc/erisichton.md) |
-| Wrath | Avatar of Rage | Known only from his spellbook, looted by Erisichton. | [Erisichton](/pc/erisichton.md) |
-| Sloth | unknown | Dawe's sheet counts "Slothed up" as a strength buff. | [Dawe](/pc/dawe.md) |
-| Envy | unknown | Only in the Psalm ("Envious eyes"). | [Psalm](/s/psalm_to_the_seven.md) |
-
-**Not sins, but similar titles.** Zera Ahashtyn, "Avatar of Betrayal", who betrayed both the West and the Targolids ([Glossary](/i/glossary_artifacts_and_lore.md)). Ourevel is also "the Avatar of Love".
+Other sin-titled figures in the wiki, whose link to the masters is unknown:
+- Jonathan "Jonny" Wild, "Avatar of Greed" and Death Knight of Jormungand's Maw: a thug for hire working for the Master of Chains. *(seed-0012)* ([Selene NPCs I–Y](/p/selene_npcs_i_to_y.md))
+- The Avatars of Gluttony and Rage, known only from spellbooks Erisichton looted ([Erisichton](/pc/erisichton.md)).
+- Zera Ahashtyn, "Avatar of Betrayal", who betrayed both the West and the Targolids ([Glossary](/i/glossary_artifacts_and_lore.md)).
 
 ## Not a front: the Order of St. Ignatius
 
 The sin-named monks of St. Ignatius (Father, later Abbot, Arrogance; Brother Avarice; Brother Insolence; Brother Addiction) are **not** Targolid masters. Brothers of the Order are named for their greatest sin, so it can't be used against them ([Orders and Organizations](/f/orders_and_organizations.md)), and the Order is the renamed remnant of the Ymric Heresy. See [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*
 
 ---
-*Open questions (for the Seed Machine): Do the masters map one-to-one onto the Seven? Who is the Master of Chains? Are the Avatars the masters themselves or their human vessels? If Jonny Wild was Greed, which master did he serve?*
+*Open questions: who is the Master of Chains? How many masters are in Selene? What are the Avatars, and who makes them?*

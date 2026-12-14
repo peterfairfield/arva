@@ -28,4 +28,4 @@ The final major faction is the Shadow Path, also called the Left-Hand Path. "The
 
 ---
 
-**Origin.** Ymris began as a player character: the first PC of one of Arva's authors. *(seed-0010)* After the Ymric Heresy was crushed, many of his surviving followers hid inside the Tzalite church as the [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*
+**Origin.** Ymris began as a player character: the first PC of one of Arva's authors, in the party called the [Instruments of Destiny](/g/instruments_of_destiny.md), whose members became the gods of Arva. *(seed-0010, seed-0011)* After the Ymric Heresy was crushed, many of his surviving followers hid inside the Tzalite church as the [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*

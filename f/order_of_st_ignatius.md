@@ -10,10 +10,12 @@ Black-robed Tzalite monks, mostly arcanists, who deal with mystical threats to t
 
 **In Selene.** Because Order members elsewhere are connected to the Emperor, the Order in Selene is strictly circumscribed and does harsh Penance: a discipline of mortifying the flesh to prepare for the struggle with supernatural evil ([Selene Organizations](/f/selene_organizations.md)).
 
+**The Malleus suspects.** The Inquisition suspects the Order's secret faith but can't prove it. *(seed-0014)*
+
 **Places and people.**
 - The Monastery at Am Zagga keeps the Northern Passage across the Blacksand Waste open, with the Knights of the Passage ([Gazetteer](/l/arva_gazetteer.md)).
 - [Joachim Chain Azrai](/pc/joachim_chain_azrai.md), Black Abbot of Am'Zagga, wears the Order's black robes.
 - In [the Third Watch](/a/third_watch/01_siege_of_kingsbridge.md), Father Arrogance advises the Seneschal of Kingsbridge alongside Jeremiah of the Malleus; Brother Avarice writes the report that opens the story.
 
 ---
-*Seeds: seed-0009. Open questions: how many brothers still keep the Living Flame in secret, and does the Malleus suspect? Who was St. Ignatius?*
+*Seeds: seed-0009, seed-0014. Open questions: how many brothers still keep the Living Flame in secret? Who was St. Ignatius? What would it take for the Malleus to get proof?*
