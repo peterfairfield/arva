@@ -1,0 +1,9 @@
+# Pasht
+
+*From the [Exile campaign wiki](https://exodus-6.obsidianportal.com/wikis/pasht) on Obsidian Portal, 2015-09-29.*
+
+The Pasht are a solitary race of hunters and killers. They are vain, careful, predatory, carnivorous, and personally loyal. They respond to personal connections, and have no interest in political or group affiliations. The pronoun “we” in Pashtet is a dual — it means only the speaker and the one spoken to, no outsiders. There is no universal or group term “we” in Pashtet. Words like “clan” or “tribe” or “nation” are neither translatable nor comprehensible. “Friendship” and “loyalty” are not nouns but transitive verbs. They always takes a single direct object, and mean nothing alone. Loyalty and friendship are not communicated along social connections. Each relationship with a Pasht stands alone.
+
+Pashti understand that luck is preparation plus opportunity. Their reputation for luck comes from the carefulness of their preparation, which few see, and the recklessness of their execution, which many do. Pashti are cruel to those around them out of a deeply felt moral desire to help those that they encounter improve themselves. A Pasht will often let a victim live, not out of mercy, but to give it the opportunity to heal and grow stronger, faster, and better.
+
+Pasht divide strongly by gender. Female Pasht often dress in browns and greens, are sexually and militarily aggressive, and are often skilled fighters, hunters, assassins, or wizards. Male Pasht are flamboyant but sexually restrained, dress in bright jewelry, flowing silks that show off their rippling muscles, and boast intricate hairdos that take days to prepare. They often wear heeled boots to make themselves look taller and show off their calf muscles. Male Pasht are often skilled bards, barbarians, paladins, or sorcerers.

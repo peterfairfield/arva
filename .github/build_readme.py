@@ -6,12 +6,13 @@ NAMES = {'a': ('Adventures', 'Session logs and campaign recaps, in play order. C
  'g': ('Gods', 'Religion and cosmology.'), 't': ('Timelines', 'History of the setting.'),
  's': ('Stories and Songs', 'In-world fiction and songs.'), 'e': ('Events', 'Hooks and events.'),
  'i': ('Items', 'Treasure and loot.'),
+ 'x': ('Exile wiki', 'The Exile campaign\'s wiki in Palim, imported from Obsidian Portal: bestiary, peoples, places, spirits and NPCs. To be sorted into the other folders.'),
  'r': ('Rules', 'House rules, prestige classes, feats, affiliations. Published rules are linked to the SRD or named by book, not copied.'),
  'sb': ('Statblocks', ''), 'c': ('Cards', 'Cards and random-prompt tables.'), 'misc': ('Misc', 'Scraps, table talk, the old wiki.')}
 CAMPAIGNS = {  # in play order; see t/campaigns.md
     'war_of_naming': 'The War of Naming (Knights of Mar Angor)', 'gathering_storm': 'The Gathering Storm (Messian)', 'valknut': 'Valknut (the North)',
     'third_watch': 'The Graveyard Shift (Selene): the Third Watch', 'knackers': 'The Knackers (Selene)',
-    'exile': 'Exile', 'kal_kthon': "Kal K'thon (the Forge City)"}
+    'exile': 'Exile (Palim)', 'kal_kthon': "Kal K'thon (the Forge City)"}
 title = lambda f: open(f).readline().lstrip('# ').strip() or os.path.basename(f)
 out = ['## Arva', '', "A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original \"Arva\" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).", '', '### Index', '']
 for k, (t, d) in NAMES.items():

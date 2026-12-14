@@ -1,0 +1,5 @@
+# Malik
+
+*From the [Exile campaign wiki](https://exodus-6.obsidianportal.com/wikis/malik) on Obsidian Portal, 2015-07-09.*
+
+Malik are horned nomads of the eastern steppes. Malik tribes are divided between the Herd, comprised of females, the young, and Champions; and the Outriders, young bulls who are driven out of the Herd upon their majority to either perish or earn their spurs as Champions of the Herd. Malik society is strictly separated by gender. The Herd relies on the wisdom of healers and wise women as the repository of history, lore, and wisdom. The Herd benefits from the outriding bulls, which serve as an early defense system, and deal with individual threats. Female units fight together as closely organized units, but only fight in defense of the Herd and young. Herd Champions, the only males to travel with the herd, have proven their worth countless times in individual combat. They most often fight younger challengers for their place within the Herd, but when danger threatens the Herd itself, they serve as rallying points and almost insurmountable foes for their enemies.
