@@ -1,6 +1,6 @@
 """Rebuild README.md's index from the pages. Run from the repo root: python3 .github/build_readme.py"""
 import glob, os
-NAMES = {'a': ('Adventures', 'Session logs and campaign recaps, in play order.'),
+NAMES = {'a': ('Adventures', 'Session logs and campaign recaps, in play order. Campaign order: [The Campaigns of Arva](/t/campaigns.md).'),
  'pc': ('Player Characters', 'Character sheets and backstories.'), 'p': ('People', 'NPCs.'),
  'f': ('Factions', 'Orders, churches, guilds, peoples.'), 'l': ('Locations', 'Cities, nations, regions.'),
  'g': ('Gods', 'Religion and cosmology.'), 't': ('Timelines', 'History of the setting.'),
@@ -8,7 +8,9 @@ NAMES = {'a': ('Adventures', 'Session logs and campaign recaps, in play order.')
  'i': ('Items', 'Treasure and loot.'),
  'r': ('Rules', 'House rules, prestige classes, feats, affiliations. Published rules are linked to the SRD or named by book, not copied.'),
  'sb': ('Statblocks', ''), 'c': ('Cards', 'Cards and random-prompt tables.'), 'misc': ('Misc', 'Scraps, table talk, the old wiki.')}
-CAMPAIGNS = {'war_of_naming': 'The War of Naming', 'gallows': 'The Gallows', 'third_watch': 'The Third Watch', 'gathering_storm': 'The Gathering Storm'}
+CAMPAIGNS = {  # in play order; see t/campaigns.md
+    'war_of_naming': 'The War of Naming (Knights of Mar Angor)', 'gathering_storm': 'The Gathering Storm (Messian)',
+    'third_watch': 'The Graveyard Shift (Selene): the Third Watch', 'gallows': 'The Knackers / Thirty Pieces of Silver: the Gallows'}
 title = lambda f: open(f).readline().lstrip('# ').strip() or os.path.basename(f)
 out = ['## Arva', '', "A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original \"Arva\" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).", '', '### Index', '']
 for k, (t, d) in NAMES.items():

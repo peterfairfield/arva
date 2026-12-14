@@ -6,9 +6,9 @@ A D&D 3.5 homebrew campaign setting and the play group's records: characters, fa
 
 #### /a *Adventures*
 
-Session logs and campaign recaps, in play order.
+Session logs and campaign recaps, in play order. Campaign order: [The Campaigns of Arva](/t/campaigns.md).
 
-**The War of Naming**
+**The War of Naming (Knights of Mar Angor)**
 
  1. [Chronicle of the War of Naming: introduction](/a/war_of_naming/00_introduction.md)
  2. [Part I: The Knights of Mar Angor](/a/war_of_naming/01_knights_of_mar_angor.md)
@@ -20,21 +20,21 @@ Session logs and campaign recaps, in play order.
  8. [Part VII: The Deeps of Thresh K'rul](/a/war_of_naming/07_thresh_krul.md)
  9. [Part VIII: The Quest for Tyr Aura](/a/war_of_naming/08_quest_for_tyr_aura.md)
 
-**The Gallows**
+**The Gathering Storm (Messian)**
+
+ 1. [The Gathering Storm: introduction](/a/gathering_storm/00_introduction.md)
+
+**The Graveyard Shift (Selene): the Third Watch**
+
+ 1. [The Third Watch, Part 1: The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md)
+ 2. [The Third Watch, Part 2: The Sovereign Prison](/a/third_watch/02_sovereign_prison.md)
+
+**The Knackers / Thirty Pieces of Silver: the Gallows**
 
  1. [The Gallows Campaign Pitch: Playing Antiheroes](/a/gallows/00_campaign_pitch.md)
  2. [Campaign Log Part 1: The Bone Mines, the Tomb, the Gallows and the Green](/a/gallows/01_bone_mines.md)
  3. [Campaign Log Part 2: Of Meat and Mobs to the Bridge](/a/gallows/02_meat_and_mobs_to_the_bridge.md)
  4. [Notes: Peeler's Prophecies, William Burke and the Kid Gloves Plan](/a/gallows/03_peeler_prophecies_and_plans.md)
-
-**The Third Watch**
-
- 1. [The Third Watch, Part 1: The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md)
- 2. [The Third Watch, Part 2: The Sovereign Prison](/a/third_watch/02_sovereign_prison.md)
-
-**The Gathering Storm**
-
- 1. [The Gathering Storm: introduction](/a/gathering_storm/00_introduction.md)
 
 #### /pc *Player Characters*
 
