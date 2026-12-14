@@ -9,8 +9,8 @@ The sin-named seven of the [Gallows campaign](/a/gallows/00_campaign_pitch.md): 
 | Gluttony | [Erisichton](/pc/erisichton.md) ("Eric") | Human *(seed-0013, seed-0015)* |
 | Greed | [Charles](/pc/charles_druid.md), bearer of Chellan, Blade of Greed | *(seed-0016)* |
 | Sloth | [Dawe](/pc/dawe.md), then [Louis de Fleur](/pc/louis_de_fleur.md) as **Despair** | *(seed-0016)* |
-| Wrath | ? | |
-| Envy | ? | |
+| Wrath | [Gavroche](/pc/gavroche_razor_runner.md), "Marked of Wrath", the Razor Runner | *(seed-0019)* |
+| Envy | Jasper, the noseless dwarf | Dwarf *(seed-0019)* |
 
 Only Jean was a Targolid; the rest were not. *(seed-0013)* Dawe's player left early, which suited Sloth; Louis stepped into the role as Despair, which some lists of the sins count in Sloth's place. *(seed-0016)* Louis de Fleur is *not* the Targolid Master of Flowers; the name is a coincidence (see [Targolid High Masters](/f/targolid_high_masters.md)).
 
@@ -21,4 +21,4 @@ At the end of the campaign Jean used a psionic power to synthesize all of the Se
 Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmerie, was "killed at the Godslaying" ([Selene NPCs A–H](/p/selene_npcs_a_to_h.md)); the party sails "to the fangs of Njormingand… in search of the Godslayers" ([Gallows log 2](/a/gallows/02_meat_and_mobs_to_the_bridge.md)), the blades also called the Maw of Jormungand ([Glossary](/i/glossary_artifacts_and_lore.md)); and the doc's last comment reads "This was used to eat Selene."
 
 ---
-*Seeds: seed-0007, seed-0013, seed-0015, seed-0016, seed-0017. Open questions: who were Wrath and Envy (Gavroche, "Marked of Wrath"? Jolie?)? Were the Avatars of Gluttony and Rage, whose spellbooks Eric looted, the sins' earlier holders? What is the world that was born, and is it the Arva of later campaigns?*
+*Seeds: seed-0007, seed-0013, seed-0015, seed-0016, seed-0017, seed-0019. Campaign order: [The Campaigns](/t/campaigns.md). Open questions: is the unnamed [Dwarf Warblade](/pc/dwarf_warblade.md) sheet Jasper's? Is the 23rd-level [Targolid Egoist](/pc/targolid_egoist_anarchic_initiate.md) sheet Jean's? Were the Avatars of Gluttony and Rage, whose spellbooks Eric looted, the sins' earlier holders? What is the world that was born, and is it the Arva of later campaigns?*

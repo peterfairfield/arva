@@ -1,4 +1,4 @@
-# Human Bard/Urban Ranger (early sheet, likely Jasper)
+# Human Bard/Urban Ranger (early sheet, unnamed)
 
 Human Bard 4/Urban Ranger 2
 

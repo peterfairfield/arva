@@ -52,7 +52,7 @@ Character sheets and backstories.
  * [Gavroche, Marked of Wrath, the Razor Runner](/pc/gavroche_razor_runner.md)
  * [Halfdan Harbard](/pc/halfdan_harbard.md)
  * [Hugh de Payens, Knight Episcopal](/pc/hugh_de_payens.md)
- * [Human Bard/Urban Ranger (early sheet, likely Jasper)](/pc/bard_urban_ranger.md)
+ * [Human Bard/Urban Ranger (early sheet, unnamed)](/pc/bard_urban_ranger.md)
  * [Iostian League Daggerspell Mage](/pc/iostian_daggerspell_mage.md)
  * [Joachim Chain Azrai, Black Abbot of Am'Zagga](/pc/joachim_chain_azrai.md)
  * [Jolie, Star Elf Dread Necromancer](/pc/jolie.md)
@@ -150,6 +150,7 @@ Religion and cosmology.
 
 History of the setting.
 
+ * [The Campaigns of Arva](/t/campaigns.md)
  * [Timeline of Westros and Holy Messian](/t/timeline_westros_messian.md)
 
 #### /s *Stories and Songs*
