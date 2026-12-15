@@ -29,4 +29,8 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 **The shard and the child.** In Bolverk's words: "Someone took a shard of the Mirror of Masks, and it's the one thing Eric won't eat. John Smith (Ego) Himself. That's how they got the child through. Eric shut his mouth. He is now gone, and there are 6 days to the week." *(seed-0054)* "John Smith" reads as [Jean Forgeron](/f/targolid_high_masters.md) (*forgeron* is French for smith), Pride and Master of Masks.
 
-*Open questions: is "John Smith (Ego) himself" the shard, or the one who took it? Who is the child (queued, seed-0051)? Where has Eric gone?*
+**He is the shard.** Jean is the shard: "we are all in the Shard, there is only I." *(seed-0055)* The Mirror of Masks itself was a thought; the shard stayed behind. *(seed-0056)* So the Seven's merged, solipsistic being survives in the shard that carried the child into Palim.
+
+**The week.** Each day of the week is one of the Seven. *(seed-0057)* With Gluttony gone, there are six.
+
+*Open questions: who is the child (queued, seed-0051)? Where has Eric gone? Which day was his?*
