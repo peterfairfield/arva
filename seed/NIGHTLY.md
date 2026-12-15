@@ -1,6 +1,6 @@
 # Seed Machine: nightly run
 
-What the nightly Claude task does with this repo, each night. It needs `DATABASE_URL` (or `DATABASE_URL_UNPOOLED`) for the Neon project `arva` in its environment.
+What the nightly Claude task does with this repo, each night. It needs `DATABASE_URL` (or `DATABASE_URL_UNPOOLED`) for the Neon project `arva` in its environment, and `SITE_URL=https://arva-347027470631.us-east4.run.app` so the printed links point at the live site.
 
 1. `npm ci`, then `node scripts/export-answers.js > /tmp/answers.jsonl`. If there are no answers, skip to step 5.
 2. For each answer, append a line to `seed/seeds.jsonl`:
