@@ -57,4 +57,4 @@ Goblin lock
 
 ---
 
-More loot: See [Rollo’s Records](https://docs.google.com/document/d/1tEkNV0cifR1oIvoYDco1vx1Yenjm2Yk39dYY6mxnctc/edit)\ ([Loot page](https://brieyark.wordpress.com/loot/))
+More loot: see [Rollo’s Records](/a/kal_kthon/04_rollos_records.md) ([Loot page](https://brieyark.wordpress.com/loot/))

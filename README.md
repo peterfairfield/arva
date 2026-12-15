@@ -112,6 +112,7 @@ Session logs and campaign recaps, in play order. Campaign order: [The Campaigns 
  2. [Kal K'thon: Session Notes](/a/kal_kthon/01_notes.md)
  3. [Kal K'thon: Cards and Draws](/a/kal_kthon/02_cards_and_draws.md)
  4. [Kal K'thon: Loot ("I Am a Dwarf and I'm Digging a Hole")](/a/kal_kthon/03_loot.md)
+ 5. [Kal K'thon: Rollo's Records](/a/kal_kthon/04_rollos_records.md)
 
 #### /pc *Player Characters*
 
