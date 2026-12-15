@@ -168,6 +168,7 @@ Character sheets and backstories.
  * [Qullen D'os, Shade of Imrahil](/pc/qullen_dos.md)
  * [Ramien Meltides](/pc/ramien_meltides.md)
  * [Riswynn](/pc/riswynn.md)
+ * [Rollo, Mountain Dwarf Fighter 3 / Rogue 16, Arcane Trickster](/pc/rollo.md)
  * [Rolls Eyes Dramatically](/pc/rolls_eyes_dramatically.md)
  * [Scriniarii the Archivist (a.k.a. "Stan the Soulless")](/pc/scriniarii_the_archivist.md)
  * [Senatora Isabella di Speranza](/pc/isabella_di_speranza.md)
@@ -204,6 +205,7 @@ NPCs.
  * [Hawkwood and the condottieri of South Selene](/p/hawkwood_and_south_selene_npcs.md)
  * [People met in Braye](/p/braye_npcs.md)
  * [Sister Abomination](/p/sister_abomination.md)
+ * [Theodring Gusfaelen, the Tattered Man](/p/theodring_gusfaelen.md)
  * [Zera Ahashtyn](/p/zera_ahashtyn.md)
 
 #### /f *Factions*

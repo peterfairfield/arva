@@ -17,5 +17,7 @@ Also spelled Xera. "The Ice Bitch", Avatar of Betrayal, Harrower of Targos, Trai
 
 At the table: "Out of one… MANY!" ([Table Quotes](/misc/table_quotes.md))
 
+**In Kal K'thon.** Rollo's notes describe a figure in white, "Xera Ahasthan", hovering beside a tattooed Ahashtyn with a massive bone sword, in a red-mist cavern carved with Ahashtic work, performing a version of the Ahashtic ritual "to prepare their souls for transit after the end of the world" ([Rollo](/pc/rollo.md)).
+
 ---
 *Seeds: seed-0031. Open questions: why does Granny Hatchet's entry point to Zera? Is Thousand Bones another of her names? What did she save at the end of the War of Naming?*

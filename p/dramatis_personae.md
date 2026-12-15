@@ -38,7 +38,7 @@ Jing Bao“Gatekeeper”; Founder of the Janusite Order, Abbess of the Grey Mona
 
 Tasse di Montecarlo, the Terror of East Truffleton. Wielder of the Stop Watch, and Irregular Admiral to the Empire of Nold.
 
-Theodring Gusfaelen, Riftwalker, Throne Battlemage and symbiont of Cephalos. Member of the Order of the Veils; also known as the Tattered Man.
+[Theodring Gusfaelen](/p/theodring_gusfaelen.md), Riftwalker, Throne Battlemage and symbiont of Cephalos. Member of the Order of the Veils; also known as the Tattered Man.
 
 The Drowned Throne
 

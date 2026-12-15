@@ -1,6 +1,6 @@
 # Legio XIII Gemina (the Legion)
 
-**Player characters** *(seed-0041)*: [Temper Hammersmith](/pc/temper_hammersmith.md); Onyx; Arix the kobold, who died, after which Eshrak joined (see Eshrak's Notes in the [Dwarven Lore](/g/dwarven_lore_kal_kthon.md)); Rollo, an arcane trickster (keeper of [Rollo's Records](/a/kal_kthon/04_rollos_records.md)), played by the same player as [Jean Forgeron](/f/the_seven.md); and Songvari, a bard, played by the same player as Delphos.
+**Player characters** *(seed-0041)*: [Temper Hammersmith](/pc/temper_hammersmith.md); Onyx; Arix the kobold, who died, after which Eshrak joined (see Eshrak's Notes in the [Dwarven Lore](/g/dwarven_lore_kal_kthon.md)); [Rollo](/pc/rollo.md), an arcane trickster (keeper of [Rollo's Records](/a/kal_kthon/04_rollos_records.md)), played by the same player as [Jean Forgeron](/f/the_seven.md); and Songvari, a bard, played by the same player as Delphos.
 
 *From the [Kal K'thon blog](https://brieyark.wordpress.com/the-legion/), 2021-12-19. Images are on the original page.*
 
