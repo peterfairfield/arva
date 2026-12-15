@@ -6,4 +6,4 @@ Impossibly rich, advanced, cultured, cruel, and patient. The Old Empire stood a 
 
 ---
 
-"The Old Empire" was the humans' name for the battle to sneak across the barrier into Palim. They were not allowed through: [the Knackers](/f/the_knackers.md) killed them. Now someone has bypassed the barrier, and a child got through, though not by the Old Empire's design. *(seed-0050)*
+"The Old Empire" was the humans' name for the battle to sneak across the barrier into Palim. They were not allowed through: the Knackers, [the Seven](/f/the_seven.md), killed them. *(seed-0052)* Now someone has bypassed the barrier, and a child got through, though not by the Old Empire's design. *(seed-0050)*

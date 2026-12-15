@@ -11,4 +11,7 @@ The flying city of the Eldar. *(seed-0038)*
 **What remains.** Its Skystone, the Khyldrion, was moved to Mar Angor ([War of Naming, Part I](/a/war_of_naming/01_knights_of_mar_angor.md)), and the Knights visited the Cemetery of Tyr Aura. [Delphos](/p/delphos.md)'s bow Iyr Tsil is one of its artifacts. A chunk of the city is one of [the Spires](/l/the_spire.md). *(seed-0037)* [Zera Ahashtyn](/p/zera_ahashtyn.md) is called the Traitor of Tyr Aura.
 
 ---
-*Seeds: seed-0037, seed-0038, seed-0048. Open questions: how was the sword's pommel used to chain the Leviathan, and does the Leviathan still lie chained in Thresh Krul? What did Zera betray at Tyr Aura?*
+**A voice from the Verge.** Jaques de Vere, who grew up in the [Verge](/g/fade_verge_cusp.md), the future: "I believe it is yet to be chained." *(seed-0053)*
+
+---
+*Seeds: seed-0037, seed-0038, seed-0048, seed-0053. Open questions: how was the sword's pommel used to chain the Leviathan? If the chaining is yet to come, when? What did Zera betray at Tyr Aura?*

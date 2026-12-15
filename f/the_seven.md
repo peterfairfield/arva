@@ -22,3 +22,11 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 ---
 *Seeds: seed-0007, seed-0013, seed-0015, seed-0016, seed-0017, seed-0019. Campaign order: [The Campaigns](/t/campaigns.md). Open questions: is the unnamed [Dwarf Warblade](/pc/dwarf_warblade.md) sheet Jasper's? Is the 23rd-level [Targolid Egoist](/pc/targolid_egoist_anarchic_initiate.md) sheet Jean's? Were the Avatars of Gluttony and Rage, whose spellbooks Eric looted, the sins' earlier holders? What is the world that was born, and is it the Arva of later campaigns?*
+
+## After the Godslaying
+
+**Wardens of the barrier.** The Seven kept humans out of [Palim](/t/campaigns.md): those who tried to sneak across the barrier (what humans called ["the Old Empire"](/x/old_empire.md)) were killed by the Knackers, the Seven themselves. *(seed-0050, seed-0052)*
+
+**The shard and the child.** In Bolverk's words: "Someone took a shard of the Mirror of Masks, and it's the one thing Eric won't eat. John Smith (Ego) Himself. That's how they got the child through. Eric shut his mouth. He is now gone, and there are 6 days to the week." *(seed-0054)* "John Smith" reads as [Jean Forgeron](/f/targolid_high_masters.md) (*forgeron* is French for smith), Pride and Master of Masks.
+
+*Open questions: is "John Smith (Ego) himself" the shard, or the one who took it? Who is the child (queued, seed-0051)? Where has Eric gone?*
