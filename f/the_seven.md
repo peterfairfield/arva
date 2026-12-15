@@ -31,6 +31,8 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 **He is the shard.** Jean is the shard: "we are all in the Shard, there is only I." *(seed-0055)* The Mirror of Masks itself was a thought; the shard stayed behind. *(seed-0056)* So the Seven's merged, solipsistic being survives in the shard that carried the child into Palim.
 
-**The week.** Each day of the week is one of the Seven. *(seed-0057)* With Gluttony gone, there are six.
+**The week.** Each day of the week is one of the Seven. *(seed-0057)* With Gluttony gone, there are six. Which day belongs to whom is not fixed yet. *(seed-0059)*
 
-*Open questions: who is the child (queued, seed-0051)? Where has Eric gone? Which day was his?*
+**Echoes.** The other five (Ourevel, Charles, Louis, Gavroche, Jasper) are in the shard, but echoes of them walk Palim. *(seed-0061)*
+
+*Open questions: who is the child (queued, seed-0051)? Which day was Eric's?*
