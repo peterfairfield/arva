@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline of Arva</title>
+<style>
+  :root {
+    --paper: #f4efe4; --ink: #2a241c; --muted: #6f6556; --line: #d8cfbd;
+    --arva: #8a5a2b; --war: #a33a2a; --faith: #6b4c9a; --elf: #2f7a6b;
+    --campaign: #1f5f9e; --palim: #3f7d3a; --kk: #7a6a2a;
+    --card: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 16px/1.5 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  header { padding: 28px 24px 8px; max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: .5px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink);
+          border-radius: 999px; padding: 5px 12px; cursor: pointer; font: inherit; font-size: 14px;
+          display: inline-flex; gap: 6px; align-items: center; }
+  .chip .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .chip[aria-pressed="false"] { opacity: .45; }
+  input[type=search] { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px;
+          border: 1px solid var(--line); background: var(--card); min-width: 220px; }
+  /* overview strip */
+  .overview { position: sticky; top: 0; z-index: 5; background: rgba(244,239,228,.96);
+              border-bottom: 1px solid var(--line); backdrop-filter: blur(4px); }
+  .strip-wrap { max-width: 1100px; margin: 0 auto; padding: 10px 24px 6px; }
+  .strip { position: relative; height: 64px; }
+  .strip .axis { position: absolute; left: 0; right: 0; top: 30px; height: 2px; background: var(--ink); opacity: .35; }
+  .strip .tick { position: absolute; top: 18px; width: 3px; height: 24px; border-radius: 2px; cursor: pointer;
+                 transform: translateX(-1px); }
+  .strip .tick:hover, .strip .tick.on { height: 30px; top: 15px; width: 5px; }
+  .strip .span { position: absolute; top: 24px; height: 14px; border-radius: 3px; opacity: .35; cursor: pointer; }
+  .strip .lbl { position: absolute; top: 44px; font-size: 11px; color: var(--muted); transform: translateX(-50%); white-space: nowrap; }
+  .strip .era { position: absolute; top: 0; font-size: 11px; color: var(--muted); white-space: nowrap; }
+  .strip .gap { position: absolute; top: 22px; height: 18px; border-left: 2px dashed var(--muted); opacity: .6; }
+  .hint { font-size: 12px; color: var(--muted); }
+  main { max-width: 1100px; margin: 0 auto; padding: 8px 24px 80px; }
+  .era-head { margin: 36px 0 8px; padding-top: 8px; border-top: 2px solid var(--ink); display: flex;
+              justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .era-head h2 { margin: 0; font-size: 24px; }
+  .era-head p { margin: 0; color: var(--muted); font-size: 14px; max-width: 640px; }
+  .events { position: relative; margin-left: 96px; border-left: 2px solid var(--line); }
+  .ev { position: relative; padding: 10px 0 10px 22px; }
+  .ev .yr { position: absolute; left: -104px; width: 88px; text-align: right; top: 12px;
+            font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+  .ev .pin { position: absolute; left: -8px; top: 16px; width: 14px; height: 14px; border-radius: 50%;
+             border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--line); }
+  .ev .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px;
+              cursor: pointer; transition: box-shadow .15s, transform .15s; }
+  .ev .card:hover { box-shadow: 0 2px 10px rgba(60,40,10,.12); }
+  .ev.flash .card { box-shadow: 0 0 0 3px #e2b34a; }
+  .ev h3 { margin: 0; font-size: 17px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .ev .tag { font-size: 11px; text-transform: uppercase; letter-spacing: .6px; font-family: system-ui, sans-serif; }
+  .ev .more { display: none; margin-top: 6px; }
+  .ev.open .more { display: block; }
+  .ev .more p { margin: 6px 0; }
+  .ev .links a { color: var(--campaign); font-size: 14px; margin-right: 12px; }
+  .ev .approx { color: var(--muted); font-style: italic; font-size: 13px; }
+  .empty { color: var(--muted); font-style: italic; padding: 20px 0; }
+  footer { max-width: 1100px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 640px) {
+    .events { margin-left: 64px; }
+    .ev .yr { left: -72px; width: 58px; font-size: 12px; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Timeline of Arva</h1>
+  <p class="sub">From the founding of Messian to the new world of Palim. Years follow Abbot Rolf Storil's reckoning from the founding of Messian. Click an event to open it; click the strip to jump.</p>
+  <div class="controls" id="filters"></div>
+  <div class="controls" style="margin-top:8px">
+    <input type="search" id="q" placeholder="Search events, people, places…" aria-label="Search">
+    <button class="chip" id="openAll">Open all</button>
+    <button class="chip" id="closeAll">Close all</button>
+  </div>
+</header>
+<div class="overview"><div class="strip-wrap"><div class="strip" id="strip"></div>
+  <div class="hint">Overview of years 0 – 4199 · after the Godslaying the old calendar ends, and Palim's own eras follow on the right.</div></div></div>
+<main id="main"></main>
+<footer>Sources: Abbot Rolf Storil's <em>Timeline of Westros and Holy Messian</em>, the Gazetteer, the campaign logs and the Seed Machine. Missing something? Edit <code>site/timeline.html</code> or tell the Seed Machine.</footer>
+
+<script>
+const GH = 'https://github.com/peterfairfield/arva/blob/main/';
+const CATS = {
+  arva:     ['History', 'var(--arva)'],
+  war:      ['Wars', 'var(--war)'],
+  faith:    ['Faith', 'var(--faith)'],
+  elf:      ['Eldar', 'var(--elf)'],
+  campaign: ['Campaigns', 'var(--campaign)'],
+  palim:    ['Palim', 'var(--palim)'],
+  kk:       ["Kal K'thon", 'var(--kk)'],
+};
+const ERAS = [
+  { id: 'old',  title: 'The Old World', note: 'Arva before the Exile: Messian, Imrahil, the Eldar and the first Targolid wars.', from: 0, to: 2999 },
+  { id: 'exile', title: 'The Exile and the Selenid Age', note: 'The Eldar withdraw; Selene rises; the Ymric Reform is expelled.', from: 3000, to: 4149 },
+  { id: 'naming', title: 'The War of Naming and After', note: 'The Knights of Mar Angor, the Naming, the crusade for Messian, and the fall of the Tetrarchy.', from: 4150, to: 4199 },
+  { id: 'end', title: 'The Godslaying', note: 'The Seven kill God and end the old world.', from: 4199, to: 4199.9 },
+  { id: 'palim', title: 'Palim, the New World', note: 'After the Godslaying a new world is born. Its own calendars replace the old; the order here is the order of play.', from: 5000, to: 6000 },
+];
+// y: year (number) ; y2: end year ; label: display ; approx: true if placed by order rather than a date
+const EV = [
+  { y: 0, t: 'Founding of Messian', c: 'arva', d: 'The Holy City, central to the churches of Zohar, Ymris and Tzaluth. Year 0 of this reckoning.', l: [['Gazetteer','l/arva_gazetteer.md']] },
+  { y: 225, t: 'Founding of Imrahil', c: 'arva', d: 'Sister city of Messian and first ally of the Eldar.' },
+  { y: 499, t: 'Targic Annexation of Veth', c: 'war', d: 'The Jade Court of Veth falls under Targos; Veth armies become a mainstay of the Imperium.' },
+  { y: 500, y2: 515, t: 'Cthatic Incursions', c: 'war', d: 'The centaur hordes of the Targic Steppes, whose creed is "No stone shall stand on stone."' },
+  { y: 520, t: 'Eldar–Imrahil Alliance', c: 'elf', d: 'The Empire of Glass: Messian, Imrahil and the Eldarin stand together.' },
+  { y: 786, t: 'Landfall', c: 'arva', d: 'The White Ships, guided by the Dying God, bring the Westrons to the western shores of Arva.' },
+  { y: 880, t: 'Nordmann Migration', c: 'arva', d: 'Westrons who refuse Tzaluth go north to keep faith with the Dying God; later the Troll Pacts.' },
+  { y: 1107, t: 'First Targolid War', c: 'war', d: 'The Imperium begins its push west against the Empire of Glass. The war drags on for centuries.' },
+  { y: 1215, t: 'Cthatos–Targolid Alliance', c: 'war', d: 'The city-killing hordes join the Targolids and break into Imrahil.' },
+  { y: 1312, t: 'Blacksand Curse', c: 'elf', d: 'An Eldarin magic annihilates the Targolid and Cthatic armies — and Imrahil with them — creating the Blacksand Waste.' },
+  { y: 1665, t: 'Fall of Messian', c: 'war', d: 'Messian passes under the heel of the Targolid Imperium.' },
+  { y: 1667, t: 'Westward Migration', c: 'arva', d: '' },
+  { y: 1700, t: 'Founding of Selene', c: 'arva', d: 'The great city of the West.', l: [['City of Selene','l/city_of_selene_and_laws.md']] },
+  { y: 2005, t: 'Conversion of Selene', c: 'faith', d: 'Selene takes up the worship of Tzaluth, King of Kings.', l: [['Church of Tzaluth','g/church_of_tzaluth.md']] },
+  { y: 2214, t: 'Targolids Annex the Glass Sea', c: 'war', d: 'Messian and the Glass Sea states are added to the Imperium.' },
+  { y: 2435, t: 'Second Targolid War', c: 'war', d: 'The Imperium strikes at the western heartlands. Also called the Second Immortal War.' },
+  { y: 2715, t: 'Chaining of the Leviathan', c: 'elf', d: 'After centuries of struggle the Leviathan, leader of the Targolid forces, is chained in Thresh Krul, the elven City of Water. The heart of Tyr Aura was used to chain it. (Jaques de Vere, who grew up in the Verge: "I believe it is yet to be chained.")', l: [['Tyr Aura','l/tyr_aura.md']] },
+  { y: 2827, t: 'Fall of Tyr Aura', c: 'elf', d: 'The flying City of Air is sacrificed to trap the Unnamed Horror. The trap fails and the Khyldrion is stolen; the pommel of Mara, the Sobbing Sword, is its heart.', l: [['Tyr Aura','l/tyr_aura.md'],['The Spires','l/the_spire.md']] },
+  { y: 2983, t: 'Battle of Amhar', c: 'war', d: 'The control of the High Masters over the Horde breaks completely.', l: [['Targolid High Masters','f/targolid_high_masters.md']] },
+  { y: 2984, t: 'Harrowing of Targos', c: 'war', d: 'Zera Ahashtyn, "Harrower of Targos", turns on the Targolids.', l: [['Zera Ahashtyn','p/zera_ahashtyn.md']] },
+  { y: 3000, t: 'The Exile Begins', c: 'elf', d: 'Fearing the end of their race after Thresh Krul and Tyr Aura, the Eldar leave; the Exiles stay behind.', l: [['Gazetteer','l/arva_gazetteer.md']] },
+  { y: 3362, t: 'First Selenid Interregnum', c: 'arva', d: '' },
+  { y: 3421, t: 'Expulsion of the Ymric Reform', c: 'faith', d: 'The Ymric Heresy is crushed: Ymris the Sustainer, Kalek the Destroyer, Tzaluth the Creator. Survivors hide inside the Tzalite church as the Order of St. Ignatius; exiled Ymric nobles found the Drowned Throne.', l: [['Church of Ymris','g/church_of_ymris.md'],['Order of St. Ignatius','f/order_of_st_ignatius.md']] },
+  { y: 4018, t: 'Second Selenid Interregnum', c: 'arva', d: '' },
+  { y: 4020, y2: 4123, t: 'The Century War', c: 'war', d: '' },
+  { y: 4125, t: 'Founding of the Northern Marches', c: 'arva', d: 'Westmarch, Northmarch and Southmarch.', l: [['Northern Marches','l/northern_marches_southmarch_messian.md']] },
+  { y: 4150, y2: 4160, t: 'The War of Naming', c: 'war', d: 'Zera and the Targolid armies against the West. The Knights of Mar Angor hold the Marches; Theodring wields Cephalos over Starnym.', l: [['War of Naming logs','a/war_of_naming/00_introduction.md']] },
+  { y: 4150, y2: 4160, t: 'Campaign: Ayla & co, the Knights of Mar Angor', c: 'campaign', d: 'The second campaign. Ayla Flamehair, Kalpesh, Delphos, Jing Bao, Theodring, Tasse.', l: [['Logs','a/war_of_naming/00_introduction.md'],['Campaigns','t/campaigns.md']] },
+  { y: 4161, t: 'The Naming', c: 'arva', d: '' },
+  { y: 4163, t: 'Tearing of the Veil', c: 'elf', d: '' },
+  { y: 4175, t: 'Edict of Targos', c: 'war', d: 'The Imperium withdraws from Messian.' },
+  { y: 4180, t: 'Messene Crusade', c: 'faith', d: 'The Selenid Tetrarch calls a crusade to take back the Holy City.' },
+  { y: 4180, t: 'Campaign: The Gathering Storm', c: 'campaign', approx: true, d: 'The third campaign, in Messian, under the Lord and Lady Zohar and Esh\'la.', l: [['Introduction','a/gathering_storm/00_introduction.md']] },
+  { y: 4183, t: 'Founding of the Republic of Messian', c: 'arva', d: 'Under Prince Zia Rahman al\'Rashid\'un and the Council of Messian.' },
+  { y: 4185, t: 'Rebuilding of Imrahil', c: 'arva', d: '' },
+  { y: 4185.4, t: 'The Storm Blessing', c: 'faith', d: '' },
+  { y: 4187, t: 'The War of Feathers', c: 'war', d: 'Clans of Veth throw off the Targolid yoke.' },
+  { y: 4188, t: 'Campaign: Valknut', c: 'campaign', approx: true, d: 'The Norse company aboard the Naglfar: Halfdan Harbard, death cleric of Woden, and his shipmates. They knew the secret of the Sea of Gnashing Teeth and faced Skaldaspillir, the skald-slaying jarl.', l: [['Valknut','a/valknut/00_overview.md']] },
+  { y: 4189, t: 'Selenid Emperor Excommunicated', c: 'faith', d: '' },
+  { y: 4190, t: 'Tetrarchy Disestablished', c: 'arva', d: 'The end of the Tetrarch\'s office.', l: [['The Tetrarch','f/the_tetrarch.md']] },
+  { y: 4191, t: 'Selenid Schism Begins', c: 'faith', d: '' },
+  { y: 4192, y2: 4194, t: 'Siege of Kingsbridge', c: 'war', d: 'Selene\'s third watch holds the city.', l: [['Logs','a/third_watch/01_siege_of_kingsbridge.md']] },
+  { y: 4192, y2: 4194, t: 'Campaign: The Graveyard Shift', c: 'campaign', d: 'The fifth campaign: the Third Watch of Selene. Lesarius, Edward, Ruthen, Idril, Kelsen, Comolaan.', l: [['Logs','a/third_watch/01_siege_of_kingsbridge.md']] },
+  { y: 4195, t: 'The Ascension of Tzaluth Begins', c: 'faith', d: '' },
+  { y: 4196, t: 'Campaign: The Knackers', c: 'campaign', approx: true, d: 'The antihero "Streets campaign" of the Seven in the Gallows of Selene: Jean (Pride), Ourevel (Lust), Eric (Gluttony), Charles (Greed), Dawe then Louis (Sloth/Despair), Gavroche (Wrath), Jasper (Envy).', l: [['Logs','a/knackers/00_campaign_pitch.md'],['The Seven','f/the_seven.md']] },
+  { y: 4196.5, t: 'Interlude: The Patsies', c: 'campaign', approx: true, d: 'Good guys, all about truth and justice — the same players with new characters — murdered by Gavroche.', l: [['Campaigns','t/campaigns.md']] },
+  { y: 4199, t: 'Current date of the Abbot\'s timeline', c: 'arva', d: '"Current Date: 4199."' },
+  { y: 4199.5, t: 'The Godslaying', c: 'campaign', approx: true, d: 'Jean fuses the Seven into one solipsistic being. It kills God (Tzaluth) and destroys the world. A new world is born; Eric tries to eat it, and Louis blocks him.', l: [['The Seven','f/the_seven.md'],['The Hunger','g/the_hunger.md']] },
+  { y: 5000, t: 'The barrier', c: 'palim', approx: true, d: 'The Seven guard the way into Palim. Humans who try to sneak across — "the Old Empire" — are killed by the Knackers.', l: [['Old Empire','x/old_empire.md']] },
+  { y: 5100, t: 'Campaign: Exile', c: 'campaign', approx: true, d: 'The Altan Ordu: a few Drowned River \'beast traders become a horde under the Yassa. It stops at Arivan, carries the Spire into the city on the Holy Mountain Beast, and sees through the veil.', l: [['Logs','a/exile/01_session_1_bull_semen.md'],['Altan Ordu','x/altan_ordu.md'],['Arivan','x/arivan.md']] },
+  { y: 5150, t: 'The second Patsies', c: 'campaign', approx: true, d: 'The Irregulars of the Arveni Confederation, beyond the wall into the Shiverglen, before the Altan Ordu.', l: [['Irregulars 01','a/exile/49_irregulars_01.md']] },
+  { y: 5200, t: 'Kal K\'thon: founding (year 0 FKK)', c: 'kk', approx: true, d: 'The Forge City of the dwarves, at the Fourth Wall between the Fade and Palim — and the prison of K\'thon, the Hunger. Its own calendar follows.', l: [['Kal K\'thon','a/kal_kthon/00_kal_kthon.md']] },
+  { y: 5220, t: 'Kal K\'thon: the long history', c: 'kk', approx: true, d: 'Ko Shag blood clan (200); fall of Akbeth (270); Bloodspawn (335–846); Kal Herol, the Gateway (457); Arnu Shunt (540); Emul T\'lon and Serasek (1200); the Kannonomachy (2000–3000); Goov (4464–94); Greznek (4500); Kairon\'s Crusade (4700).', l: [['Dwarven Lore','g/dwarven_lore_kal_kthon.md']] },
+  { y: 5260, t: 'Campaign: Kal K\'thon', c: 'campaign', approx: true, d: 'From 5000 FKK the clans retake the Forge City. At 20th level the party kills Orcus — the Hunger manifest — and every Orcus they can find. Temper takes Warrior of the Gods to kill the Hunger again and again.', l: [['Logs','a/kal_kthon/00_kal_kthon.md'],['Rollo\'s Records','a/kal_kthon/04_rollos_records.md']] },
+  { y: 5300, t: 'The shard and the child', c: 'palim', approx: true, d: 'A shard of the Mirror of Masks — Jean, the "I" — carries a child through the barrier. Eric shuts his mouth and goes back to his prison. Now there are six days to the week.', l: [['The Seven','f/the_seven.md']] },
+  { y: 5400, t: 'Campaign: Palim (now)', c: 'campaign', approx: true, d: 'The current campaign, in the new world uneaten (yet!) by the Hunger. Jaques de Vere, Dumas and company set out to defeat the big bad: Jean.', l: [['Campaigns','t/campaigns.md']] },
+];
+const pre = [{ y: -1, t: 'Campaign: The Instruments of Destiny', c: 'campaign', approx: true, d: 'The first campaign, before recorded history: a party that ran past 20th level and became demigods. Ymris was one of them.', l: [['Instruments of Destiny','g/instruments_of_destiny.md']] }];
+const ALL = pre.concat(EV).map((e, i) => ({ ...e, id: 'e' + i }));
+
+const state = { cats: new Set(Object.keys(CATS)), q: '' };
+const fmt = e => e.y < 0 ? 'Before' : e.y >= 5000 ? 'Palim' : (Math.floor(e.y) + (e.y2 ? '–' + e.y2 : ''));
+
+function filters() {
+  const box = document.getElementById('filters');
+  for (const [k, [name, col]] of Object.entries(CATS)) {
+    const b = document.createElement('button');
+    b.className = 'chip'; b.setAttribute('aria-pressed', 'true');
+    b.innerHTML = `<span class="dot" style="background:${col}"></span>${name}`;
+    b.onclick = () => { state.cats.has(k) ? state.cats.delete(k) : state.cats.add(k);
+      b.setAttribute('aria-pressed', state.cats.has(k)); render(); };
+    box.appendChild(b);
+  }
+}
+const visible = e => state.cats.has(e.c) &&
+  (!state.q || (e.t + ' ' + e.d).toLowerCase().includes(state.q));
+
+function render() {
+  const main = document.getElementById('main'); main.innerHTML = '';
+  const groups = [{ title: 'Before History', note: 'Undated: the campaigns that made Arva\'s demigods.', evs: ALL.filter(e => e.y < 0) }]
+    .concat(ERAS.map(er => ({ ...er, evs: ALL.filter(e => e.y >= er.from && e.y <= er.to) })));
+  let n = 0;
+  for (const g of groups) {
+    const evs = g.evs.filter(visible); if (!evs.length) continue;
+    n += evs.length;
+    const h = document.createElement('div'); h.className = 'era-head'; h.id = 'era-' + (g.id || 'pre');
+    h.innerHTML = `<h2>${g.title}</h2><p>${g.note}</p>`; main.appendChild(h);
+    const ul = document.createElement('div'); ul.className = 'events';
+    for (const e of evs) {
+      const col = CATS[e.c][1];
+      const div = document.createElement('div'); div.className = 'ev'; div.id = e.id;
+      const links = (e.l || []).map(([a, p]) => `<a href="${GH + p}" target="_blank" rel="noopener">${a} ↗</a>`).join('');
+      div.innerHTML = `<div class="yr">${fmt(e)}</div><div class="pin" style="background:${col}"></div>
+        <div class="card"><h3>${e.t} <span class="tag" style="color:${col}">${CATS[e.c][0]}</span>
+        ${e.approx ? '<span class="approx">placed by order of play</span>' : ''}</h3>
+        <div class="more">${e.d ? `<p>${e.d}</p>` : '<p class="approx">No details yet.</p>'}<div class="links">${links}</div></div></div>`;
+      div.querySelector('.card').onclick = ev => { if (ev.target.tagName !== 'A') div.classList.toggle('open'); };
+      ul.appendChild(div);
+    }
+    main.appendChild(ul);
+  }
+  if (!n) main.innerHTML = '<p class="empty">No events match.</p>';
+  strip();
+}
+
+function strip() {
+  const s = document.getElementById('strip'); s.innerHTML = '<div class="axis"></div>';
+  // old calendar 0..4200 on 0..82%, gap, Palim 5000..5450 on 86..100%
+  const x = y => y < 0 ? 0 : y < 4300 ? (y / 4200) * 82 : 86 + ((y - 5000) / 450) * 14;
+  const gap = document.createElement('div'); gap.className = 'gap'; gap.style.left = '84%'; s.appendChild(gap);
+  [['Old World', 0], ['Exile', x(3000)], ['Palim', 86]].forEach(([t, l]) => {
+    const d = document.createElement('div'); d.className = 'era'; d.style.left = l + '%'; d.textContent = t; s.appendChild(d); });
+  [0, 1000, 2000, 3000, 4000].forEach(y => { const d = document.createElement('div'); d.className = 'lbl';
+    d.style.left = x(y) + '%'; d.textContent = y; s.appendChild(d); });
+  for (const e of ALL.filter(visible)) {
+    if (e.y2) { const sp = document.createElement('div'); sp.className = 'span';
+      sp.style.left = x(e.y) + '%'; sp.style.width = Math.max(.4, x(e.y2) - x(e.y)) + '%';
+      sp.style.background = CATS[e.c][1]; sp.onclick = () => go(e); s.appendChild(sp); }
+    const t = document.createElement('div'); t.className = 'tick'; t.title = `${fmt(e)} · ${e.t}`;
+    t.style.left = x(e.y) + '%'; t.style.background = CATS[e.c][1]; t.onclick = () => go(e); s.appendChild(t);
+  }
+}
+function go(e) {
+  const el = document.getElementById(e.id); if (!el) return;
+  el.classList.add('open', 'flash'); setTimeout(() => el.classList.remove('flash'), 1400);
+  const top = el.getBoundingClientRect().top + scrollY - 110; scrollTo({ top, behavior: 'smooth' });
+}
+filters(); render();
+document.getElementById('q').oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('openAll').onclick = () => document.querySelectorAll('.ev').forEach(e => e.classList.add('open'));
+document.getElementById('closeAll').onclick = () => document.querySelectorAll('.ev').forEach(e => e.classList.remove('open'));
+</script>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original "Arva" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).
 
+Interactive pages: [timeline](/site/timeline.html) and a draft [map you can draw on](/site/map.html) (open them from a local copy or the GitHub Pages site).
+
 ### Index
 
 #### /a *Adventures*
