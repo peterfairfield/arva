@@ -26,4 +26,4 @@
 
 ---
 
-There are no gods in Palim, and the steppe folk do not worship anything. *(seed-0066)* The Tngri are spirits of the sky, not objects of worship.
+There are no gods in Palim, and the steppe folk do not worship anything. *(seed-0066)*
