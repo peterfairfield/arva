@@ -195,6 +195,7 @@ Character sheets and backstories.
 NPCs.
 
  * [Ayla Flamehair, First Baroness Northmarch](/p/ayla_flamehair.md)
+ * [Delphos](/p/delphos.md)
  * [Domiel, the Mercy-Bringer](/p/domiel_the_mercy_bringer.md)
  * [Dramatis personae by region](/p/dramatis_personae.md)
  * [Dramatis Personae of Selene (A to H)](/p/selene_npcs_a_to_h.md)

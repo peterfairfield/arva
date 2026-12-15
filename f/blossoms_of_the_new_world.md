@@ -171,3 +171,7 @@ To the Tzalites the church is a resurrection of the ancient order of holy prosti
 To the peoples of the HeimskringlaSvea, Love appears in the guise of the goddess Sigrdrifa herself, and to the old believers Love takes the form of an aspect of Enla.
 
 The god has many shapes, many symbols, many faces, many subtle words, but only one name by which all her(his) worshipers know him(her), "Love".
+
+---
+
+**Origin.** Ourevel took over the Flowers by corrupting a faction of the Tzalite church. So far there is no connection to the Targolid [Master of Flowers](/f/targolid_high_masters.md). *(seed-0021)*
