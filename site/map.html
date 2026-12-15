@@ -138,12 +138,13 @@ const DRAFT = {
     { t: 'Veth · Jade Court', x: 1180, y: 760 },
     { t: 'Targic Steppes (Cthatians)', x: 1200, y: 300, region: true, small: true },
     { t: 'TARGOS · the Imperium', x: 1360, y: 520, region: true, small: true },
-    { t: 'Thresh Krul ?', x: 1520, y: 940, guess: true },
+    { t: 'Thresh K\u2019rul ? (far north, under the sea)', x: 980, y: 30, guess: true },
     { t: 'Tyr Aura (fallen) ?', x: 640, y: 120, guess: true, link: 'l/tyr_aura.md' },
     { t: 'Speranza (Lower Planes)', x: 1460, y: 60, guess: true, link: 'l/speranza.md' },
   ],
 };
-const GH = 'https://github.com/peterfairfield/arva/blob/main/';
+// Served by the Arva site: link pages locally; opened as a file: link to GitHub.
+const GH = location.protocol === 'file:' ? 'https://github.com/peterfairfield/arva/blob/main/' : '/';
 let doc = load() || clone(DRAFT);
 let tool = 'move', history = [];
 const svg = document.getElementById('svg-root'), view = document.getElementById('view');

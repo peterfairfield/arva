@@ -1,0 +1,7 @@
+.env
+.neon
+node_modules/
+_held/
+.git/
+.github/
+images/*.psd

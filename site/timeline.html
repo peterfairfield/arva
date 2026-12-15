@@ -87,7 +87,8 @@
 <footer>Sources: Abbot Rolf Storil's <em>Timeline of Westros and Holy Messian</em>, the Gazetteer, the campaign logs and the Seed Machine. Missing something? Edit <code>site/timeline.html</code> or tell the Seed Machine.</footer>
 
 <script>
-const GH = 'https://github.com/peterfairfield/arva/blob/main/';
+// Served by the Arva site: link pages locally; opened as a file: link to GitHub.
+const GH = location.protocol === 'file:' ? 'https://github.com/peterfairfield/arva/blob/main/' : '/';
 const CATS = {
   arva:     ['History', 'var(--arva)'],
   war:      ['Wars', 'var(--war)'],

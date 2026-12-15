@@ -14,7 +14,7 @@ CAMPAIGNS = {  # in play order; see t/campaigns.md
     'third_watch': 'The Graveyard Shift (Selene): the Third Watch', 'knackers': 'The Knackers (Selene)',
     'exile': 'Exile (Palim)', 'kal_kthon': "Kal K'thon (the Forge City)"}
 title = lambda f: open(f).readline().lstrip('# ').strip() or os.path.basename(f)
-out = ['## Arva', '', "A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original \"Arva\" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).", '', 'Interactive pages: [timeline](/site/timeline.html) and a draft [map you can draw on](/site/map.html) (open them from a local copy or the GitHub Pages site).', '', '### Index', '']
+out = ['## Arva', '', "A D&D 3.5 homebrew campaign setting and the play group's records: characters, factions, places, gods, history and session logs. Split from the original \"Arva\" Google Doc, plus what survives of the old [arva.wetpaint.com wiki](/misc/old_wiki.md).", '', 'Interactive pages: [timeline](/site/timeline.html) and a draft [map you can draw on](/site/map.html).', '', '### Index', '']
 for k, (t, d) in NAMES.items():
     if not os.path.isdir(k): continue
     out += [f'#### /{k} *{t}*', ''] + ([d, ''] if d else [])

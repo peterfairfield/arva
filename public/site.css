@@ -1,0 +1,53 @@
+:root { --paper:#f4efe4; --ink:#2a241c; --muted:#6f6556; --line:#d8cfbd; --card:#fffdf8; --accent:#1f5f9e; --ok:#3f7d3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+a { color: var(--accent); }
+.top { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 10px 24px;
+  border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 5; }
+.brand { font-size: 22px; font-weight: bold; color: var(--ink); text-decoration: none; letter-spacing: 1px; }
+.top nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.top nav a { color: var(--ink); text-decoration: none; font-size: 15px; }
+.top nav a:hover { text-decoration: underline; }
+.search { margin-left: auto; }
+.search input { font: inherit; font-size: 14px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; width: 200px; }
+main { max-width: 860px; margin: 0 auto; padding: 24px 24px 60px; }
+main.wide { max-width: 1100px; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 12px; }
+h2 { margin-top: 32px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.page img { max-width: 100%; height: auto; }
+.page table { border-collapse: collapse; margin: 12px 0; display: block; overflow-x: auto; }
+.page th, .page td { border: 1px solid var(--line); padding: 5px 10px; text-align: left; vertical-align: top; }
+.page th { background: #ece4d2; }
+.page blockquote { margin: 12px 0; padding: 4px 16px; border-left: 3px solid var(--line); color: #4b4234; }
+.page code { background: #ece4d2; padding: 1px 4px; border-radius: 3px; font-size: 90%; }
+.edit { margin-top: 40px; font-size: 13px; }
+.muted { color: var(--muted); font-size: 14px; }
+.hits { list-style: none; padding: 0; }
+.hits li { margin: 0 0 14px; }
+.snip { color: #4b4234; font-size: 14px; }
+table.sets { border-collapse: collapse; width: 100%; }
+table.sets th, table.sets td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+/* question form */
+.intro { font-size: 18px; }
+.saved { background: #e3efe0; border: 1px solid #b9d4b2; padding: 10px 14px; border-radius: 8px; }
+fieldset.q { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 14px 18px 16px; margin: 0 0 18px; }
+fieldset.q.answered { border-color: #b9d4b2; box-shadow: inset 4px 0 0 var(--ok); }
+fieldset.q legend { padding: 0 6px; font-size: 14px; color: var(--muted); }
+.num { display: inline-block; min-width: 24px; height: 24px; line-height: 24px; text-align: center; border-radius: 12px;
+  background: var(--ink); color: #fff; font-size: 13px; margin-right: 4px; }
+.topic { text-transform: uppercase; letter-spacing: .6px; font-family: system-ui, sans-serif; font-size: 12px; }
+.question { font-size: 19px; margin: 2px 0 6px; }
+.context { color: #4b4234; font-size: 15px; background: #f6f1e6; border-radius: 6px; padding: 8px 12px; margin: 0 0 10px; }
+.opts { display: grid; gap: 6px; margin: 6px 0 10px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; background: #fff; }
+.opt:hover { border-color: #b8aa8c; }
+.opt input { margin-top: 5px; }
+.opt small { display: block; color: var(--muted); font-size: 14px; }
+.opt:has(input:checked) { border-color: var(--ink); background: #f8f3e8; }
+.notes { display: block; font-size: 14px; color: var(--muted); }
+.notes textarea { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; resize: vertical; }
+.savebar { position: sticky; bottom: 0; padding: 12px 0; background: linear-gradient(transparent, var(--paper) 30%); text-align: right; }
+.savebar button { font: inherit; font-size: 17px; padding: 10px 26px; border-radius: 8px; border: 0; background: var(--ink); color: #fff; cursor: pointer; }
+@media (max-width: 640px) { .search { margin-left: 0; width: 100%; } .search input { width: 100%; } main { padding: 16px; } }
