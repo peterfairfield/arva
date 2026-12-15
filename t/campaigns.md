@@ -2,7 +2,7 @@
 
 Arva has been played across many campaigns, each in the world the last one left behind. In order: *(seed-0020, seed-0023, seed-0024)*
 
-1. **The Instruments of Destiny.** The first campaign, past 20th level. Its party became the gods of Arva, Ymris among them. See [Instruments of Destiny](/g/instruments_of_destiny.md).
+1. **The Instruments of Destiny.** The first campaign, past 20th level. Its party became demigods of Arva (in the AD&D *Dungeon Master's Guide* sense of divine rank), Ymris among them. *(seed-0045)* See [Instruments of Destiny](/g/instruments_of_destiny.md).
 2. **Ayla & co: the Knights of Mar Angor.** Ayla Flamehair, Theodring, Delphos and the rest in the War of Naming. See [Adventures: The War of Naming](/a/war_of_naming/00_introduction.md).
 3. **The Gathering Storm** (Messian). Set in Messian, the Holy City, where common folk venerate Zohar and Esh'la as "the Lord and Lady of Messian" ([Triune Godhead](/g/triune_godhead_pantheons.md)). The party was the Gathering Storm adventuring company, whose deeds were recorded by the Black Abbot of Am Zagga's amanuensis and the Temple of Zohar. See [Adventures: The Gathering Storm](/a/gathering_storm/00_introduction.md).
 4. **Valknut** (the North). The Norse company: Halfdan Harbard, a death cleric, and his shipmates aboard the Naglfar, who knew the secret of the Sea of Gnashing Teeth. *(seed-0024)* See [Adventures: Valknut](/a/valknut/00_overview.md).
