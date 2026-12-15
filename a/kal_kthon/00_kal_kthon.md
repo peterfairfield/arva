@@ -1,5 +1,7 @@
 # Kal K'thon: the Forge City
 
+*How it ended: at 20th level, the party killed Orcus (as he appears in the *Rappan Athuk* dungeon), and then every other Orcus stat block they could find. *(seed-0075)* The party's records: [Rollo's Records](https://docs.google.com/document/d/1tEkNV0cifR1oIvoYDco1vx1Yenjm2Yk39dYY6mxnctc/edit).*
+
 *Kal K'thon is the prison of K'thon, [the Hunger](/g/the_hunger.md). *(seed-0049)* Set at the Fourth Wall, the barrier between the Fade and Palim. *(seed-0042)* See [The Fade, the Verge and the Cusp](/g/fade_verge_cusp.md) and [Legio XIII Gemina](/f/legio_xiii_gemina.md) for the player characters.*
 
 *From the [Kal K'thon blog](https://brieyark.wordpress.com/), 2019-10-15. Images are on the original page.*

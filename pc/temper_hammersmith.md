@@ -110,3 +110,7 @@ Equipment
 - Luggameaic One-time pad exchanged with Lady Bile
 - 21200 diamond dust
 - 14 Cups of gargle Tzaluth in the morning
+
+---
+
+**Madness.** Temper's madness (Wisdom 18, less 2) came from Goov's Tomb, where the cave-animals around the tomb may have been early machine/animal hybrids slaved to Goov ([Dwarven Lore](/g/dwarven_lore_kal_kthon.md)). *(seed-0074)* One of the [Legio XIII Gemina](/f/legio_xiii_gemina.md).

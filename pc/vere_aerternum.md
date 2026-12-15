@@ -7,3 +7,7 @@
 Description:
 
 Love interest of Vadim brought together by Elondyr, Vadims wingman
+
+---
+
+She and [Vadim](/pc/vadim.md) ended up together. *(seed-0073)*
