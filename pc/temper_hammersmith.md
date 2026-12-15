@@ -114,3 +114,5 @@ Equipment
 ---
 
 **Madness.** Temper's madness (Wisdom 18, less 2) came from Goov's Tomb, where the cave-animals around the tomb may have been early machine/animal hybrids slaved to Goov ([Dwarven Lore](/g/dwarven_lore_kal_kthon.md)). *(seed-0074)* One of the [Legio XIII Gemina](/f/legio_xiii_gemina.md).
+
+**Warrior of the Gods.** Temper took a third barbarian level for the Path of the Zealot's *Warrior of the Gods* (*Xanathar's Guide to Everything*; [summary](http://dnd5e.wikidot.com/barbarian:zealot)), which makes him easy to raise from the dead. He took it so he could keep killing the Hunger, again and again, and the Fourth Wall would always be there. *(seed-0076)*
