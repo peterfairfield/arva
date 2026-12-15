@@ -24,7 +24,7 @@ Victims are routinely quarantined into colonies wherever the Sickness is common.
 
 Cephalos
 
-Discovered at the top of a pyramid, in the last city of a dead world, Cephalos is a bone blade -- the skull of a draconid as its hilt, and the blade emerging like a bone tongue from the mouth. The sword is grasped by the trailing spinal column of the draconid. Cephalos is possessed of a vast, alien, and evil intelligence. Cephalos was last seen over the skies of Starnym, in the hands of Theodring Gusfaelen, in the final days of the War of Naming.
+Discovered at the top of a pyramid, in the last city of a dead world, Cephalos is a bone blade -- the skull of a draconid as its hilt, and the blade emerging like a bone tongue from the mouth. The sword is grasped by the trailing spinal column of the draconid. Cephalos is possessed of a vast, alien, and evil intelligence. Cephalos was last seen over the skies of Starnym, in the hands of Theodring Gusfaelen, in the final days of the War of Naming. *(Later: seen in Kal K'thon, carried beside Xera Ahasthan; see [Theodring Gusfaelen](/p/theodring_gusfaelen.md). seed-0077)*
 
 Iyr Tsil
 

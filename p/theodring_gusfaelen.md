@@ -12,5 +12,7 @@ Riftwalker, Throne Battlemage and symbiont of [Cephalos](/i/glossary_artifacts_a
 
 **His cloak, in Kal K'thon.** Rollo's notes identify a cloak found in [Kal K'thon](/a/kal_kthon/00_kal_kthon.md) as the cloak of Theodring Gusfaelen, the Tattered Man. It is cursed: a point of connection to his spirit, which cannot be laid to rest until his items undergo specific quests. The cloak must be worn by a redeemed believer of the Black Maw in the tomb of Axios ([Rollo](/pc/rollo.md)).
 
+**Cephalos, in Kal K'thon.** The "massive bone sword" the party saw beside Xera Ahasthan in a red-mist cavern of Kal K'thon was Cephalos. *(seed-0077)*
+
 ---
-*Open questions: what are the quests for his other items? Is the "massive bone sword" carried beside Xera Ahasthan in Rollo's notes Cephalos? Who wore the cloak to the tomb of Axios?*
+*Open questions: what are the quests for his other items? Who wore the cloak to the tomb of Axios?*
