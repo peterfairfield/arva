@@ -251,6 +251,7 @@ Cities, nations, regions.
  * [The Republics of South Selene](/l/republics_of_south_selene.md)
  * [The Selenid Empire](/l/selenid_empire.md)
  * [The Spires](/l/the_spire.md)
+ * [Tyr Aura](/l/tyr_aura.md)
 
 #### /g *Gods*
 
