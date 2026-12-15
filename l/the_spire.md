@@ -8,4 +8,4 @@ There is more than one Spire. *(seed-0037)*
 **In Exile.** The Exile wiki's [Spire](/x/the_spire.md) is "a large stone tower which supposedly fell from the heavens some ages ago", retrieved by the Altan Ordu from the Fade, guarded there by a great black serpent; [Angels](/x/angels_of_the_spire.md) came out of it during a battle with a sand kraken.
 
 ---
-*Seeds: seed-0036, seed-0037, seed-0038. Open questions: how many Spires are there, and which one do the Angels hold? How did a chunk of Tyr Aura become a Spire?*
+*Seeds: seed-0036, seed-0037, seed-0038. Open questions: how many Spires are there, and which one do the Angels hold? How did a chunk of Tyr Aura become a Spire? What are the Angels (queued, seed-0065)?*

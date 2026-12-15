@@ -13,3 +13,7 @@ He is served by the seven stars, the doluyan ebügen:
  [Aburad](https://exodus-6.obsidianportal.com/wikis/Aburad/new)
  [Raradi](https://exodus-6.obsidianportal.com/wikis/Raradi/new)
  [Molbar](https://exodus-6.obsidianportal.com/wikis/Molbar/new)
+
+---
+
+The broken circle worship the Golden Nail. They are not in good favor with the [Yassa](/x/yassa.md), and few if any "nailers" have joined it. *(seed-0066)* There are no gods in Palim. *Open question: are the broken circle the [Empty Circle](/x/empty_circle.md), and are the seven stars that serve the Nail [the Seven](/f/the_seven.md)?*

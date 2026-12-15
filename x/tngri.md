@@ -23,3 +23,7 @@
 [Spirit of Drowned River](/x/spirit_of_drowned_river.md)
 
 [Spirit of Thorns](/x/spirit_of_thorns.md)
+
+---
+
+There are no gods in Palim, and the steppe folk do not worship anything. *(seed-0066)* The Tngri are spirits of the sky, not objects of worship.

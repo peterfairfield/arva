@@ -33,7 +33,7 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 **The week.** Each day of the week is one of the Seven. *(seed-0057)* With Gluttony gone, there are six. Which day belongs to whom is not fixed yet. *(seed-0059)*
 
-**The big bad of Palim.** Jean, the shard, is the enemy the Palim party is out to defeat. *(seed-0063)*
+**The big bad of Palim.** Jean, the shard, is the enemy the Palim party is out to defeat. *(seed-0063)* What he wants is close to this: to make everyone part of the "I", as a Targolid absorbs its hosts' minds. *(seed-0064)* The dwarves of the Fourth Wall, watching for the Hunger, are unaware of him. *(seed-0067)*
 
 **Echoes.** The other five (Ourevel, Charles, Louis, Gavroche, Jasper) are in the shard, but echoes of them walk Palim. *(seed-0061)*
 
