@@ -1,17 +1,46 @@
 # Tyr Aura
 
-The flying city of the Eldar. *(seed-0038)*
+The elven City of Air: a flying city of crystal *(seed-0038)*, one of the five cities of the Eldar, sacrificed in the Second Targolid War. Also spelled Tir Ayr. It is not [the Spire](/l/the_spire.md), though chunks of it have shown up at times. *(seed-0037, seed-0090)*
 
-**Its heart.** The heart of Tyr Aura is the pommel of [Mara](/i/glossary_artifacts_and_lore.md), the Sobbing Sword, "Sorrow", last borne by [Ayla Flamehair](/p/ayla_flamehair.md). It has never touched the ground. *(seed-0048)* Mara is intelligent, inhabited by Sarai Silverleaf, a guardian of the Khyldrion and of Tyr Aura ([Glossary](/i/glossary_artifacts_and_lore.md)).
+## The city
 
-**The sacrifice.** Tyr Aura was given up on purpose. *(seed-0048)* The War of Naming logs record "the sacrifice of Tyr Aura": it stretched the Targolid High Masters' control of the Horde so thin that at Amhar it broke completely ([War of Naming, Part IV](/a/war_of_naming/04_hellcircle_hags.md)).
+The Eldar had cities of Air (Tyr Aura), Water (Thresh Krul), Earth, Fire and Spirit ([Gazetteer](/l/arva_gazetteer.md)). Tyr Aura flew by the power of the **Khyldrion**, its Skystone and heart, an ice diamond of incredible size that has never touched the ground ([Glossary](/i/glossary_artifacts_and_lore.md)).
 
-**The Leviathan.** Tyr Aura's heart was used to chain the Leviathan. *(seed-0048)* The [Gazetteer](/l/arva_gazetteer.md) says the Leviathan was chained, after centuries of struggle, in the Eldarin city of Thresh Krul.
+## The fall
 
-**What remains.** Its Skystone, the Khyldrion, was moved to Mar Angor ([War of Naming, Part I](/a/war_of_naming/01_knights_of_mar_angor.md)), and the Knights visited the Cemetery of Tyr Aura. [Delphos](/p/delphos.md)'s bow Iyr Tsil is one of its artifacts. A chunk of the city is one of [the Spires](/l/the_spire.md). *(seed-0037)* [Zera Ahashtyn](/p/zera_ahashtyn.md) is called the Traitor of Tyr Aura.
+- **2435.** The Second Targolid War begins: the Imperium strikes at the western heartlands.
+- **2715.** The Leviathan, leader of the Targolid forces, is trapped in **Thresh Krul**. *(seed-0091)* The heart of Tyr Aura was used to chain it. *(seed-0048)*
+- **2827.** The Eldar try the same thing again, giving up Tyr Aura on purpose *(seed-0048)* to trap the **Unnamed Horror**. The trap fails, the Khyldrion is stolen, and the city falls.
+- **2983.** The sacrifice pays off anyway. It had stretched the Targolid High Masters' control of the Horde so thin that at **Amhar** it broke completely, and the Horde turned on its masters ([War of Naming, Part IV](/a/war_of_naming/04_hellcircle_hags.md)).
+- **3000.** Taking the loss of Thresh Krul and Tyr Aura as a sign that their whole race would end, the Eldar hide their three remaining cities behind the Veil. The elves left in Arva are the Exiles, or Amharics.
+
+Dates are from the [Timeline of Westros and Holy Messian](/t/timeline_westros_messian.md); the story is from the [Gazetteer](/l/arva_gazetteer.md). Part IV uses another calendar and puts the sacrifice only four years before Amhar, not 156.
+
+[Zera Ahashtyn](/p/zera_ahashtyn.md) is called the Traitor of Tyr Aura; what she did there isn't recorded. The [Knackers](/f/the_knackers.md) saw the fall of the City of Air in the visions of her tomb, which "all deal with betrayal" ([The Bone Mines](/a/knackers/01_bone_mines.md)).
+
+## The hunt for the Khyldrion
+
+The Horror wanted the Khyldrion. The elves of Mar Angor buried the dead of Tyr Aura in a cemetery deep below their city, and the Skystone was kept there for a time. Mellingor the Betrayer destroyed Mar Angor looking for it, but it had been moved to "the last place he would think to look for it" ([War of Naming, Part I](/a/war_of_naming/01_knights_of_mar_angor.md), [Glossary](/i/glossary_artifacts_and_lore.md)).
+
+That may be a sword: the pommel of Mara is the heart of Tyr Aura. *(seed-0048)*
+
+## In the War of Naming
+
+The last part of the Knights of Mar Angor's chronicle is [The Quest for Tyr Aura](/a/war_of_naming/08_quest_for_tyr_aura.md). Only its chapter titles survive, among them *The Rise of Tyr Aura*, followed by *The Siege of Starnym* and *Endgame*. Two of the Knights carry the city's name in their titles: [Ayla Flamehair](/p/ayla_flamehair.md), Knight of Tyr Aura, and Jing Bao, Dragonlord of Tyr Aura.
+
+## What remains
+
+- **Mara**, the Sobbing Sword of Tyr Aura, "Sorrow", last borne by Ayla. It is inhabited by Sarai Silverleaf, a guardian of the Khyldrion and the city. It wakes to the words *Tyr Aura, melometh y'chwar iam velim trissaneth*: "Tyr Aura, as I cry for you so shall your enemies bleed" ([Glossary](/i/glossary_artifacts_and_lore.md)).
+- **Iyr Tsil**, "Icewind" or "Hatred", a bow that seems carved of pure ice, last borne by [Delphos](/p/delphos.md).
+- **Chunks of the city.** One is among [the Spires](/l/the_spire.md). *(seed-0037, seed-0090)*
+
+## The elves return
+
+The Veil was torn in 4163, just after the War of Naming, and the three hidden cities were forced back into Arva ([Gazetteer](/l/arva_gazetteer.md)). By 4191 elves were attacking [Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md): white-robed Amharics, and Ahashtyn, crossing from a siege tower. Whether Tyr Aura had a part in their return is unsettled. *(seed-0090, seed-0091)*
+
+## A voice from the Verge
+
+Jaques de Vere, a PC of the Palim campaign *(seed-0058)* who grew up in the [Verge](/g/fade_verge_cusp.md), the future, says of the Leviathan: "I believe it is yet to be chained." *(seed-0053)*
 
 ---
-**A voice from the Verge.** Jaques de Vere, a PC of the Palim campaign *(seed-0058)* who grew up in the [Verge](/g/fade_verge_cusp.md), the future: "I believe it is yet to be chained." *(seed-0053)*
-
----
-*Seeds: seed-0037, seed-0038, seed-0048, seed-0053. Open questions: how was the sword's pommel used to chain the Leviathan? If the chaining is yet to come, when? What did Zera betray at Tyr Aura?*
+*Seeds: seed-0037, seed-0038, seed-0048, seed-0053, seed-0090, seed-0091. Open questions: how could the city's heart chain the Leviathan in 2715 if the city flew until 2827? What did Zera betray at Tyr Aura? Did the city rise again in the War of Naming, and what became of it? Did it bring the elves back? If the chaining is yet to come, when?*
