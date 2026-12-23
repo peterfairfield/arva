@@ -4,7 +4,7 @@
 
 - Paper Court
 
-[Quadratus Maxillius](/pc/quadratus_maxillius_hastillarius.md), or ‘Biggus Chinnus’ as he is known to his friends, is the chief military adviser and strategist to the “Paper Court of the Fey”, sometimes referred to as the “Dökkálfar” or the “Unseelie Court”, and self-appointed personal bodyguard of Eduard de Coucy, the so-called “Fool King”. A member of the Legio IV Arivenae of the Esoteran Empire, Maxillius holds the rank of Hastillarius, a weapons and drill instructor of the Century of Lucius Antoninus.
+[Quadratus Maxillius](/pc/quadratus_maxillius_hastillarius.md), or ‘Biggus Chinnus’ as he is known to his friends, is the chief military adviser and strategist to the “Paper Court of the Fey”, sometimes referred to as the “Dökkálfar” or the “Unseelie Court”, and self-appointed personal bodyguard of [Eduard de Coucy](/pc/eduard_de_coucy.md), the so-called “Fool King”. A member of the Legio IV Arivenae of the Esoteran Empire, Maxillius holds the rank of Hastillarius, a weapons and drill instructor of the Century of Lucius Antoninus.
 
 During the first Battle of Ariven, Maxillius watched as the Fool King and his court held the walls against an overwhelming force of ogres and kenku. When he saw that even the Fool’s [wizened old slave](/pc/scriniarii_the_archivist.md) stood by him, he abandoned his own post and rushed to their aid. He was too late to save the scribe, but was able to interpose himself between the king and his assailants in time, taking hit after hit in the Fool King’s defense and slaying many in turn. After the battle, rather than being reprimanded, he was given leave by his centurion to accompany the Mad King of Ariven and serve as his shield.
 
