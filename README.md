@@ -116,6 +116,11 @@ Session logs and campaign recaps, in play order. Campaign order: [The Campaigns 
  4. [Kal K'thon: Loot ("I Am a Dwarf and I'm Digging a Hole")](/a/kal_kthon/03_loot.md)
  5. [Kal K'thon: Rollo's Records](/a/kal_kthon/04_rollos_records.md)
 
+**Alea Iacta Est (Palim): the Court of Glass**
+
+ 1. [A Roll in the Hay (Storming Peltar's Tower)](/a/alea_iacta_est/01_a_roll_in_the_hay.md)
+ 2. [Rhidalia Rumors](/a/alea_iacta_est/02_rumors.md)
+
 #### /pc *Player Characters*
 
 Character sheets and backstories.
@@ -134,6 +139,8 @@ Character sheets and backstories.
  * [Cleric 4 (spiked chain) character sheet](/pc/cleric_4_spiked_chain_sheet.md)
  * [Cleric 4 (Undeath/Planning) character sheet](/pc/cleric_4_undeath_planning_sheet.md)
  * [Cloistered Cleric / Radiant Servant of Ymris](/pc/cloistered_cleric_radiant_servant.md)
+ * [Cotos Angharad, the Collector](/pc/cotos_angharad.md)
+ * [Dante Dumas](/pc/dante_dumas.md)
  * [Dawe, the Werewolf Barbarian](/pc/dawe.md)
  * [Dwarf Warblade Barbarian](/pc/dwarf_warblade.md)
  * [Eduard de Coucy, the Fool King](/pc/eduard_de_coucy.md)
@@ -142,11 +149,13 @@ Character sheets and backstories.
  * [Gavroche, Marked of Wrath, the Razor Runner](/pc/gavroche_razor_runner.md)
  * [Giggles](/pc/giggles.md)
  * [Gonji Galchin](/pc/gonji_galchin.md)
+ * [Guy Norman](/pc/guy_norman.md)
  * [Halfdan Harbard](/pc/halfdan_harbard.md)
  * [Hugh de Payens, Knight Episcopal](/pc/hugh_de_payens.md)
  * [Human Bard/Urban Ranger (early sheet, unnamed)](/pc/bard_urban_ranger.md)
  * [Iostian League Daggerspell Mage](/pc/iostian_daggerspell_mage.md)
  * [Ithunn](/pc/ithunn.md)
+ * [Jaque de Verre](/pc/jaque_de_verre.md)
  * [Jargal of Dust](/pc/jargal_of_dust.md)
  * [Joachim Chain Azrai, Black Abbot of Am'Zagga](/pc/joachim_chain_azrai.md)
  * [Jolie, Star Elf Dread Necromancer](/pc/jolie.md)
@@ -173,6 +182,7 @@ Character sheets and backstories.
  * [Riswynn](/pc/riswynn.md)
  * [Rollo, Mountain Dwarf Fighter 3 / Rogue 16, Arcane Trickster](/pc/rollo.md)
  * [Rolls Eyes Dramatically](/pc/rolls_eyes_dramatically.md)
+ * [Sabine](/pc/sabine.md)
  * [Scriniarii the Archivist (a.k.a. "Stan the Soulless")](/pc/scriniarii_the_archivist.md)
  * [Senatora Isabella di Speranza](/pc/isabella_di_speranza.md)
  * [Shama La](/pc/shama_la.md)
@@ -215,6 +225,7 @@ NPCs.
 
 Orders, churches, guilds, peoples.
 
+ * [Factions of Rhidalia](/f/rhidalia_factions.md)
  * [Gallows Affiliations: Snakebloods, Blue Cranes, Resurrectionists](/f/gallows_affiliations.md)
  * [Kingsport Academy](/f/kingsport_academy.md)
  * [Knightly orders and organizations](/f/orders_and_organizations.md)
@@ -243,16 +254,19 @@ Cities, nations, regions.
 
  * [Braye and Heiligejakobsberg](/l/braye_heiligejakobsberg.md)
  * [City of Selene: districts](/l/selene_city_districts.md)
+ * [Garroten](/l/garroten.md)
  * [Gazetteer of Arva: peoples, places and powers](/l/arva_gazetteer.md)
  * [Kingsport](/l/kingsport.md)
  * [Northern Marches, Southmarch, Messian and the clans](/l/northern_marches_southmarch_messian.md)
  * [Northmarch, Eastmarch and Westmarch](/l/northmarch_eastmarch_westmarch.md)
  * [Places of Kal K'thon](/l/kal_kthon_places.md)
  * [Republics of South Selene (Introduction)](/l/republics_of_south_selene_intro.md)
+ * [Restenford](/l/restenford.md)
  * [South Selene Places: University of Rienzi, Bevre, Bonbolge, Arsenal of Reale](/l/south_selene_places.md)
  * [Speranza](/l/speranza.md)
  * [Starnym](/l/starnym.md)
  * [The City of Selene and Its Laws](/l/city_of_selene_and_laws.md)
+ * [The Court of Glass's Bastion in Restenford](/l/restenford_bastion.md)
  * [The Drowned Throne](/l/drowned_throne.md)
  * [The Republics of South Selene](/l/republics_of_south_selene.md)
  * [The Selenid Empire](/l/selenid_empire.md)
@@ -299,6 +313,8 @@ Treasure and loot.
  * [Innocents Pures treasure tally](/i/innocents_pures_treasure.md)
  * [Loot by location](/i/loot_by_location.md)
  * [Party Loot, Vault 314 and Experience Log (2009)](/i/party_loot_and_xp_log_2009.md)
+ * [Rhidalia Loot](/i/rhidalia_loot.md)
+ * [Rhidalia Recipes](/i/rhidalia_recipes.md)
 
 #### /x *Exile wiki*
 
