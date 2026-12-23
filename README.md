@@ -136,6 +136,7 @@ Character sheets and backstories.
  * [Cloistered Cleric / Radiant Servant of Ymris](/pc/cloistered_cleric_radiant_servant.md)
  * [Dawe, the Werewolf Barbarian](/pc/dawe.md)
  * [Dwarf Warblade Barbarian](/pc/dwarf_warblade.md)
+ * [Eduard de Coucy, the Fool King](/pc/eduard_de_coucy.md)
  * [Elondyr](/pc/elondyr.md)
  * [Erisichton (Eric), Mystic Theurge](/pc/erisichton.md)
  * [Gavroche, Marked of Wrath, the Razor Runner](/pc/gavroche_razor_runner.md)
