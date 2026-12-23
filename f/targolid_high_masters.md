@@ -9,7 +9,7 @@
 | Title | Who | Their people | Status | Source |
 |---|---|---|---|---|
 | Master of Chains | unknown: the master behind Jonny Wild, who was only a thug for hire | the Snakebloods | confirmed | seed-0007, seed-0012 |
-| Master of Masks, also **Pride** | Jean Forgeron (now the shard, Palim's big bad; see [the Seven](/f/the_seven.md)) | unknown (the nuns' cult?) | confirmed | seed-0007 |
+| Master of Masks, also **Pride** | Jean Forgeron (now the shard; see [the Seven](/f/the_seven.md)) | unknown (the nuns' cult?) | confirmed | seed-0007 |
 | Master of Flowers | unknown (not Louis de Fleur) | unknown | confirmed | seed-0016 |
 
 ## The Seven are not the masters
