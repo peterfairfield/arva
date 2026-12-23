@@ -450,4 +450,4 @@ Rules text for this build comes from non-SRD books and is summarised by name onl
 
 ---
 
-Lust of [the Seven](/f/the_seven.md). Son of [Zera Ahashtyn](/p/zera_ahashtyn.md); mother and son are very different people. *(seed-0031)*
+Lust of [the Seven](/f/the_seven.md). Son of [Zera Ahashtyn](/p/zera_ahashtyn.md); mother and son are very different people. *(seed-0031)* Grandson of Mellingor the Betrayer, Zera's father. *(seed-0093)*
