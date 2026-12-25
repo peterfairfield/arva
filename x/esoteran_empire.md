@@ -11,3 +11,7 @@ The most powerful polity in the world, something is nevertheless not right. The 
 ---
 
 Esotera is the elven empire, from and for all time, behind the veil of the [rakshasa](/x/rakshasa.md). *(seed-0050)*
+
+**The second tearing of the veil.** The rakshasa lowered a veil of illusion to keep the Empire isolated from the rest of Palim. It broke when the [Altan Ordu](/x/altan_ordu.md), the Golden Horde, drove [the Golden Nail](/x/the_golden_nail.md) through all three worlds at the Battle of [Arivan](/x/arivan.md). The horde eventually captured the city of [Bastion](/x/bastion.md), breaching the Empire's borders. *(seed-0098)* The first tearing, in old Arva, was [a different veil](/t/timeline_westros_messian.md).
+
+*Open question: which three worlds? Perhaps [the Fade, the Verge and the Cusp](/g/fade_verge_cusp.md).*

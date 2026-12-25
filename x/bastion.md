@@ -5,3 +5,7 @@
 The walls outside of Bastion.
 
 The city in a spiral layout.
+
+---
+
+Eventually captured by the [Altan Ordu](/x/altan_ordu.md), breaching the borders of the [Esoteran Empire](/x/esoteran_empire.md). *(seed-0098)*

@@ -201,3 +201,7 @@ Hide in Plain Sight
 Bonuses to Hide, Move Silently
 
 Grants +1 LA
+
+---
+
+Sloth, as Despair, of [the Seven](/f/the_seven.md). He blocked Eric from eating the new world *(seed-0017)*, and continues to protect [Hope Meltides](/g/hope_meltides.md), its hidden goddess. *(seed-0102)*

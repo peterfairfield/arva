@@ -280,6 +280,7 @@ Religion and cosmology.
  * [Church of Tzaluth](/g/church_of_tzaluth.md)
  * [Church of Ymris](/g/church_of_ymris.md)
  * [Dwarven Lore (Kal K'thon)](/g/dwarven_lore_kal_kthon.md)
+ * [Hope Meltides](/g/hope_meltides.md)
  * [Sayings on Love](/g/sayings_on_love.md)
  * [Temple of Esh'la](/g/temple_of_eshla.md)
  * [The Fade, the Verge and the Cusp](/g/fade_verge_cusp.md)

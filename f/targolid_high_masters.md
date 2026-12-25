@@ -11,6 +11,11 @@
 | Master of Chains | unknown: the master behind Jonny Wild, who was only a thug for hire | the Snakebloods | confirmed | seed-0007, seed-0012 |
 | Master of Masks, also **Pride** | Jean Forgeron (now the shard; see [the Seven](/f/the_seven.md)) | unknown (the nuns' cult?) | confirmed | seed-0007 |
 | Master of Flowers | unknown (not Louis de Fleur) | unknown | confirmed | seed-0016 |
+| The Hollow King | destroyer of the dwarves of Angbar, under the mountains of the Northern Marches ([Gazetteer](/l/arva_gazetteer.md)) | unknown | confirmed | seed-0034 |
+
+## In Palim
+
+Jean Forgeron, Pride, is still a High Master. Other **mimetic chains** survive too: memories, and echoes of memories. *(seed-0105)*
 
 ## The Seven are not the masters
 
@@ -26,4 +31,4 @@ Other sin-titled figures in the wiki, whose link to the masters is unknown:
 The sin-named monks of St. Ignatius (Father, later Abbot, Arrogance; Brother Avarice; Brother Insolence; Brother Addiction) are **not** Targolid masters. Brothers of the Order are named for their greatest sin, so it can't be used against them ([Orders and Organizations](/f/orders_and_organizations.md)), and the Order is the renamed remnant of the Ymric Heresy. See [Order of St. Ignatius](/f/order_of_st_ignatius.md). *(seed-0009)*
 
 ---
-*Open questions: who is the Master of Chains? Who is the Master of Flowers? (The [Flowers](/f/blossoms_of_the_new_world.md), the Church of Ourevel, are not theirs so far: Ourevel took them over by corrupting a Tzalite church faction. *(seed-0021)*) How many masters are in Selene? What are the Avatars, and who makes them?*
+*Open questions: what is a mimetic chain, and who carries one in Palim? Is the Hollow King also one of the titled masters above? Who is the Master of Chains? Who is the Master of Flowers? (The [Flowers](/f/blossoms_of_the_new_world.md), the Church of Ourevel, are not theirs so far: Ourevel took them over by corrupting a Tzalite church faction. *(seed-0021)*) How many masters are in Selene? What are the Avatars, and who makes them?*

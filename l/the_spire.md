@@ -7,5 +7,7 @@ There is more than one Spire. *(seed-0037)* [Tyr Aura](/l/tyr_aura.md) itself is
 
 **In Exile.** The Exile wiki's [Spire](/x/the_spire.md) is "a large stone tower which supposedly fell from the heavens some ages ago", retrieved by the Altan Ordu from the Fade, guarded there by a great black serpent; [Angels](/x/angels_of_the_spire.md) came out of it during a battle with a sand kraken. At the end of the campaign the horde carried it into [Arivan](/x/arivan.md) on the back of the Holy Mountain Beast, and it dropped onto the fountain of the [Paper King](/pc/eduard_de_coucy.md). *(seed-0069)*
 
+**What the Angels are.** Guardians of Tyr Aura: remnants of the **Monoliths**, carved spires that the elves of Tyr Aura used "to weaponize the mortality of their human allies against the Targolid invasion". *(seed-0065)*
+
 ---
-*Seeds: seed-0036, seed-0037, seed-0038, seed-0090. Open questions: how many Spires are there, and which one do the Angels hold? How did a chunk of Tyr Aura become a Spire? What are the Angels (queued, seed-0065)?*
+*Seeds: seed-0036, seed-0037, seed-0038, seed-0065, seed-0090. Open questions: how many Spires are there, and is the Exile Spire itself one of the Monoliths? How did the Monoliths use the humans' mortality, and did the humans know?*

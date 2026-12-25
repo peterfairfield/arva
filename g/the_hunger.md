@@ -13,6 +13,6 @@
 **Now.** The current campaign is set in Palim, "the new world, uneaten (yet!) by the Hunger". *(seed-0020)*
 
 ---
-*Seeds: seed-0015, seed-0017, seed-0020, seed-0029. Open questions: what does "Kal" mean in Kal K'thon (the blog calls it the Forge City)? Is Greznek's worm-folk the Worm that Walks? What happened in that campaign (mine the blog)? How did Louis block him, and where is Louis now?*
+*Seeds: seed-0015, seed-0017, seed-0020, seed-0029. Open questions: what does "Kal" mean in Kal K'thon (the blog calls it the Forge City)? Is Greznek's worm-folk the Worm that Walks? What happened in that campaign (mine the blog)? How did Louis block him? (Louis now protects [Hope Meltides](/g/hope_meltides.md). *(seed-0102)*)*
 
 **Gone.** A shard of the Mirror of Masks is the one thing Eric won't eat. With it, a child was got through the barrier into Palim; Eric shut his mouth, and he is now gone: there are six days to the week, one for each of the Seven who remain. *(seed-0054, seed-0057)* He has gone back to his prison, [Kal K'thon](/a/kal_kthon/00_kal_kthon.md). *(seed-0049, seed-0060)* See [The Seven](/f/the_seven.md).

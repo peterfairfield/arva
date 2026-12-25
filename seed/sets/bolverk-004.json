@@ -1,0 +1,535 @@
+{
+  "slug": "bolverk-004",
+  "title": "Questions for Bolverk, set 4",
+  "expert": "Bolverk",
+  "intro": "",
+  "questions": [
+    {
+      "number": 61,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Zera Ahashtyn",
+        "Thousand Bones"
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "Who is Thousand Bones, the Rom witch who leads the Warrenfolk?",
+      "context": "The Selene cast list runs her entry together with Zera’s. She read the cards for the Knackers. See [Selene NPCs](/p/selene_npcs_a_to_h.md).",
+      "options": [
+        {
+          "label": "Zera again",
+          "description": "Another of her names."
+        },
+        {
+          "label": "Her own person",
+          "description": "The two entries were only run together."
+        },
+        {
+          "label": "What is left of a daughter",
+          "description": "One of Zera’s line."
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Zera Ahashtyn",
+        "Bone Mines"
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "Who was Zera’s daughter, the rotted tree at the end of the tomb?",
+      "context": "The Knackers killed her in the Bone Mines, among mind-eels and their own fallen friends. See [The Bone Mines](/a/knackers/01_bone_mines.md).",
+      "options": [
+        {
+          "label": "Ourevel’s full sister",
+          "description": "Say what happened to her below."
+        },
+        {
+          "label": "Made, not born",
+          "description": "Something the Targolids grew from Zera."
+        },
+        {
+          "label": "A guard",
+          "description": "Zera left her there on purpose."
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Bone Mines"
+      ],
+      "after": [
+        32
+      ],
+      "target": "f/targolids.md",
+      "question": "Which Targolid master did the nuns and their orphans serve?",
+      "context": "They kept the nunnery over the tomb, and were breeding in it. Selene’s masters hate each other. See [Targolids](/f/targolids.md).",
+      "options": [
+        {
+          "label": "Master of Masks",
+          "description": "They were Jean’s from the start."
+        },
+        {
+          "label": "Master of Chains",
+          "description": "The same as the Snakebloods."
+        },
+        {
+          "label": "Master of Flowers",
+          "description": "Say more below."
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Master of Flowers"
+      ],
+      "after": [
+        32
+      ],
+      "target": "f/targolid_high_masters.md",
+      "question": "Who is the Master of Flowers?",
+      "context": "A Targolid High Master, and not Louis de Fleur. No page says more. See [Targolid High Masters](/f/targolid_high_masters.md).",
+      "options": [
+        {
+          "label": "Someone in the cast",
+          "description": "Name them below."
+        },
+        {
+          "label": "Never seen in Selene",
+          "description": "A master of some other city."
+        },
+        {
+          "label": "Dead before the end",
+          "description": "Eaten by a rival."
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Sinforge",
+        "The Seven"
+      ],
+      "target": "a/knackers/02_meat_and_mobs_to_the_bridge.md",
+      "question": "Who made the sinforge under the nunnery?",
+      "context": "“There we find the sinforge waiting, like we always knew it would be.” It had something for each of the Knackers, and Lust wanted payment. See [Knackers log 2](/a/knackers/02_meat_and_mobs_to_the_bridge.md).",
+      "options": [
+        {
+          "label": "Ramael",
+          "description": "It is from the Pit."
+        },
+        {
+          "label": "The sins themselves",
+          "description": "It made its own bearers."
+        },
+        {
+          "label": "The Targolids",
+          "description": "A tool of the masters."
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Avatars",
+        "The Seven"
+      ],
+      "after": [
+        65
+      ],
+      "target": "f/targolid_high_masters.md",
+      "question": "What is an Avatar, such as Wild’s Avatar of Greed or Zera’s Avatar of Betrayal?",
+      "context": "There were Avatars of Gluttony and Rage as well, whose spellbooks Eric took. See [Targolid High Masters](/f/targolid_high_masters.md).",
+      "options": [
+        {
+          "label": "The sins’ earlier holders",
+          "description": "The Seven replaced them."
+        },
+        {
+          "label": "A rank",
+          "description": "Given by one power; say whose below."
+        },
+        {
+          "label": "A title people take",
+          "description": "Nobody grants it."
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "The Peeler"
+      ],
+      "target": "a/knackers/03_peeler_prophecies_and_plans.md",
+      "question": "Who was speaking through the Peeler?",
+      "context": "A student of Dr. Knox, known as AD, who wrote prophecies on skins and cut seven symbols of Chaos into Daisy. See the [notes](/a/knackers/03_peeler_prophecies_and_plans.md).",
+      "options": [
+        {
+          "label": "The Seven to come",
+          "description": "They were calling to themselves."
+        },
+        {
+          "label": "Ramael",
+          "description": "The Apostate."
+        },
+        {
+          "label": "Nobody",
+          "description": "He was mad, and right by accident."
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "The Peeler",
+        "Tzaluth"
+      ],
+      "after": [
+        15,
+        67
+      ],
+      "target": "a/knackers/03_peeler_prophecies_and_plans.md",
+      "question": "The Peeler foretold “the return of Tzaluth” and a “seed of resurrection”. Has that happened?",
+      "context": "The Seven killed Tzaluth and the old world ended. See the [notes](/a/knackers/03_peeler_prophecies_and_plans.md) and [The Seven](/f/the_seven.md).",
+      "options": [
+        {
+          "label": "Not yet",
+          "description": "Something of him is still waiting."
+        },
+        {
+          "label": "It meant the Ascension",
+          "description": "It was about what he tried before he died."
+        },
+        {
+          "label": "False prophecy",
+          "description": "He is gone."
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Rack and Ruin",
+        "Tzaluth"
+      ],
+      "target": "i/glossary_artifacts_and_lore.md",
+      "question": "Were Rack and Ruin the blades that killed Tzaluth?",
+      "context": "They are the snapped teeth of Ouroboros, also called the Godslayers. The Knackers sailed to Entropy’s Edge to find them. See the [Glossary](/i/glossary_artifacts_and_lore.md).",
+      "options": [
+        {
+          "label": "Yes",
+          "description": "Say who held them, below."
+        },
+        {
+          "label": "No, he was killed another way",
+          "description": "Say how below."
+        },
+        {
+          "label": "They were needed for something else",
+          "description": "Such as ending the world."
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Jonny Wild",
+        "Rack and Ruin"
+      ],
+      "after": [
+        69
+      ],
+      "target": "f/targolid_high_masters.md",
+      "question": "What became of Jonny Wild?",
+      "context": "He betrayed the Knackers, went after Rack and Ruin, and is listed as Death Knight of Jormungand’s Maw. See [Selene NPCs](/p/selene_npcs_i_to_y.md).",
+      "options": [
+        {
+          "label": "The Knackers killed him",
+          "description": "At the end of the chase."
+        },
+        {
+          "label": "His master took him",
+          "description": "The Master of Chains wanted payment."
+        },
+        {
+          "label": "He guards the Maw",
+          "description": "Dead, and still there."
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Ramael"
+      ],
+      "target": "g/church_of_tzaluth.md",
+      "question": "Who is Ramael the Apostate?",
+      "context": "The church says all magic comes from Tzaluth, or from Ramael and the Pit. A cathedral of “St. Ramael” stood hidden under the river in Selene. See [Church of Tzaluth](/g/church_of_tzaluth.md).",
+      "options": [
+        {
+          "label": "A fallen servant of Tzaluth",
+          "description": "Cast out for something he knew."
+        },
+        {
+          "label": "Another god of the Triune",
+          "description": "Renamed by the church."
+        },
+        {
+          "label": "A saint slandered",
+          "description": "He was right."
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Triune",
+        "Instruments of Destiny"
+      ],
+      "after": [
+        1,
+        35
+      ],
+      "target": "g/triune_godhead_pantheons.md",
+      "question": "Were Kalek and Tzaluth ever mortal, as Ymris was?",
+      "context": "The Ymric faith makes Ymris the Sustainer, Kalek the Destroyer and Tzaluth the Creator. You named the other Instruments: Gilla, Kyr and Sarrak. See the [Triune Godhead](/g/triune_godhead_pantheons.md).",
+      "options": [
+        {
+          "label": "Older than people",
+          "description": "Ymris joined them."
+        },
+        {
+          "label": "Mortals once",
+          "description": "From before the Instruments."
+        },
+        {
+          "label": "One of the Instruments renamed",
+          "description": "Say who below."
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Church of Tzaluth"
+      ],
+      "target": "f/the_tetrarch.md",
+      "question": "Which four sees were united to make the Tetrarch’s throne?",
+      "context": "The title dates from then. See [The Tetrarch](/f/the_tetrarch.md).",
+      "options": [
+        {
+          "label": "I’ll name them",
+          "description": "Write the four below."
+        },
+        {
+          "label": "Four cities",
+          "description": "Selene, Messian and two more; name them below."
+        },
+        {
+          "label": "Four churches",
+          "description": "Different faiths, made one."
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Church of Tzaluth",
+        "Selene"
+      ],
+      "after": [
+        39
+      ],
+      "target": "f/the_tetrarch.md",
+      "question": "What became of Emperor Var’Selene?",
+      "context": "He was excommunicated in 4189 and made himself head of the church. See [The Tetrarch](/f/the_tetrarch.md).",
+      "options": [
+        {
+          "label": "Ruled until the Godslaying",
+          "description": "He died with the world."
+        },
+        {
+          "label": "Overthrown",
+          "description": "Say by whom below."
+        },
+        {
+          "label": "Killed by the Knackers",
+          "description": "Or by one of the Seven."
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Narcissus Plague"
+      ],
+      "target": "a/knackers/01_bone_mines.md",
+      "question": "What was the Narcissus Plague?",
+      "context": "Burke loosed it at St. Agnus, where the Knackers met “nasty mirror things”. Jean was Master of Masks, and the shard is of a Mirror. See [The Bone Mines](/a/knackers/01_bone_mines.md).",
+      "options": [
+        {
+          "label": "A splinter of the Mirror of Masks",
+          "description": "It spread by reflection."
+        },
+        {
+          "label": "A Targolid weapon",
+          "description": "It softened minds for eating."
+        },
+        {
+          "label": "Only a disease",
+          "description": "The mirror things were something else."
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "The Hunger",
+        "Temple of the Worm"
+      ],
+      "target": "g/the_hunger.md",
+      "question": "Whose temple was the ancient “temple to the worm” under the cathedral in Selene?",
+      "context": "The Knackers fought there long before Eric became the Worm that Walks. See [The Bone Mines](/a/knackers/01_bone_mines.md) and [The Hunger](/g/the_hunger.md).",
+      "options": [
+        {
+          "label": "The Hunger’s",
+          "description": "It was there before Eric, and chose him."
+        },
+        {
+          "label": "Another worm’s",
+          "description": "Ouroboros, or Jormungand."
+        },
+        {
+          "label": "Eric’s own",
+          "description": "Worshipped before he existed."
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Sister Jubilee",
+        "Targolids"
+      ],
+      "target": "a/knackers/01_bone_mines.md",
+      "question": "What was Sister Jubilee?",
+      "context": "She was infected, lurked under the city “trapped in a single form”, and was behind the Green. See [The Bone Mines](/a/knackers/01_bone_mines.md).",
+      "options": [
+        {
+          "label": "A nun who was taken over",
+          "description": "By the mould or the worm."
+        },
+        {
+          "label": "A Targolid shapeshifter",
+          "description": "One of the nuns from the tomb."
+        },
+        {
+          "label": "A slime lord’s bride",
+          "description": "Say more below."
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Speranza",
+        "The Seven"
+      ],
+      "after": [
+        66
+      ],
+      "target": "l/speranza.md",
+      "question": "Who holds each of the seven spires over Speranza?",
+      "context": "The [Psalm to the Seven](/s/psalm_to_the_seven.md) praises them. See [Speranza](/l/speranza.md).",
+      "options": [
+        {
+          "label": "One each for the Seven",
+          "description": "The Knackers took them."
+        },
+        {
+          "label": "Older lords of sin",
+          "description": "The Seven only borrowed the names."
+        },
+        {
+          "label": "Empty now",
+          "description": "Since the Godslaying."
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Rose Sword",
+        "Tzaluth"
+      ],
+      "after": [
+        15
+      ],
+      "target": "f/brothers_of_the_rose_sword.md",
+      "question": "Did the Brothers of the Rose Sword ever learn who was trying to end the world?",
+      "context": "Rosenklinge founded them to find out, sure that Tzaluth would not destroy his own creation. You have said that Tzaluth meant to end the cycle of worlds. See [the Brothers](/f/brothers_of_the_rose_sword.md).",
+      "options": [
+        {
+          "label": "Yes: Tzaluth himself",
+          "description": "It broke them."
+        },
+        {
+          "label": "They blamed the Seven",
+          "description": "And missed the truth."
+        },
+        {
+          "label": "They were part of it",
+          "description": "They helped without knowing."
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "New Dawn"
+      ],
+      "after": [
+        15
+      ],
+      "target": "p/selene_npcs_a_to_h.md",
+      "question": "What was the New Dawn, that William Burke served?",
+      "context": "He was its cleric; its people burned the plague dead, and the Knackers “received the New Dawn” over his blood. See [Selene NPCs](/p/selene_npcs_a_to_h.md).",
+      "options": [
+        {
+          "label": "A Tzalite sect",
+          "description": "Waiting for the Ascension."
+        },
+        {
+          "label": "A front",
+          "description": "Say whose below."
+        },
+        {
+          "label": "A power of its own",
+          "description": "The Knackers took it from him."
+        }
+      ]
+    }
+  ]
+}

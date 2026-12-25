@@ -1,0 +1,533 @@
+{
+  "slug": "bolverk-003",
+  "title": "Questions for Bolverk, set 3",
+  "expert": "Bolverk",
+  "intro": "",
+  "questions": [
+    {
+      "number": 41,
+      "topic": "War of Naming",
+      "tags": [
+        "Zera Ahashtyn"
+      ],
+      "after": [
+        13,
+        38
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "What did Zera do at the end of the War of Naming, to have “both destroyed and saved the West”?",
+      "context": "The [Chronicle](/a/war_of_naming/00_introduction.md) says so and stops there. See [Zera Ahashtyn](/p/zera_ahashtyn.md).",
+      "options": [
+        {
+          "label": "Turned on the Leviathan",
+          "description": "She betrayed the Targolids at the last moment."
+        },
+        {
+          "label": "Tore the Veil",
+          "description": "The Tearing was her work."
+        },
+        {
+          "label": "Gave herself up",
+          "description": "It cost her what she had been."
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "topic": "War of Naming",
+      "tags": [
+        "Zera Ahashtyn",
+        "Ahashtic Ritual"
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "What does it mean that Zera was “not Ahashtyn for a moment” when she appeared at Flame Keep?",
+      "context": "She told the Knights she was going north to Thresh Krul. See [The Deeps of Thresh K’rul](/a/war_of_naming/07_thresh_krul.md).",
+      "options": [
+        {
+          "label": "An older self spoke",
+          "description": "Someone she had been before the ritual."
+        },
+        {
+          "label": "She dropped the mask",
+          "description": "For once she told the plain truth."
+        },
+        {
+          "label": "Something wore her",
+          "description": "It was not Zera speaking."
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "topic": "War of Naming",
+      "tags": [
+        "Zera Ahashtyn",
+        "Mellingor"
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "When was Mellingor the Betrayer an ally of the Knights of Mar Angor?",
+      "context": "He broke the wards of Mar Angor and is remembered as both their “primary antagonist and ally”. See [Part I](/a/war_of_naming/01_knights_of_mar_angor.md).",
+      "options": [
+        {
+          "label": "At the very end",
+          "description": "Against the Horror or the Leviathan."
+        },
+        {
+          "label": "As a spirit",
+          "description": "Long dead, he helped them."
+        },
+        {
+          "label": "Without their knowing",
+          "description": "He was behind some help they got."
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Zera Ahashtyn",
+        "Ahashtic Ritual"
+      ],
+      "after": [
+        43
+      ],
+      "target": "p/zera_ahashtyn.md",
+      "question": "Who was Zera before the Ahashtic Ritual?",
+      "context": "The ritual wipes a past life so that a new mind can grow, and was first used to make spies the Targolids could not read. See the [Glossary](/i/glossary_artifacts_and_lore.md).",
+      "options": [
+        {
+          "label": "Mellingor’s dutiful child",
+          "description": "An elf of Mar Angor."
+        },
+        {
+          "label": "Someone we know by another name",
+          "description": "Name them below."
+        },
+        {
+          "label": "Nobody can say",
+          "description": "That is what the ritual is for."
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "topic": "War of Naming",
+      "tags": [
+        "Tasse",
+        "Esh’la"
+      ],
+      "target": "a/war_of_naming/04_hellcircle_hags.md",
+      "question": "What is Tasse’s Stop Watch, the pocketwatch with missing cogs?",
+      "context": "An escaped prisoner in Indra slipped it to Tasse, and a devil came to kill whoever held it. In the final battles Tasse “stopped time itself”. See [Part IV](/a/war_of_naming/04_hellcircle_hags.md).",
+      "options": [
+        {
+          "label": "A piece of time",
+          "description": "A part of the world’s own clockwork."
+        },
+        {
+          "label": "A Noldish weapon",
+          "description": "Built by the empire and stolen."
+        },
+        {
+          "label": "A prison",
+          "description": "Someone or something is kept in it."
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "topic": "War of Naming",
+      "tags": [
+        "Tasse",
+        "Unnamed Horror"
+      ],
+      "after": [
+        25,
+        45
+      ],
+      "target": "p/dramatis_personae.md",
+      "question": "What became of Tasse after naming the Unnamed Horror?",
+      "context": "Tasse di Montecarlo, the Terror of East Truffleton, Irregular Admiral to the Empire of Nold. See [Dramatis Personae](/p/dramatis_personae.md).",
+      "options": [
+        {
+          "label": "Went back to Esh’la",
+          "description": "An admiral among the Nolds."
+        },
+        {
+          "label": "Paid for the Naming",
+          "description": "Lost a name, a life or a mind."
+        },
+        {
+          "label": "Stopped between moments",
+          "description": "Still inside the stopped time."
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "topic": "War of Naming",
+      "tags": [
+        "Ayla Flamehair",
+        "Mara"
+      ],
+      "target": "p/ayla_flamehair.md",
+      "question": "What became of Ayla Flamehair, and of Mara?",
+      "context": "Ayla ended the war as Baroness and Witch-Queen of Northmarch, bearing the Sobbing Sword. See [Ayla Flamehair](/p/ayla_flamehair.md).",
+      "options": [
+        {
+          "label": "Ruled until old",
+          "description": "She died in Northmarch and the sword was kept there."
+        },
+        {
+          "label": "Died with the sword",
+          "description": "It was lost with her."
+        },
+        {
+          "label": "Lived to the Godslaying",
+          "description": "Say what she did below."
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "topic": "War of Naming",
+      "tags": [
+        "Delphos",
+        "Iyr Tsil"
+      ],
+      "target": "p/delphos.md",
+      "question": "What became of Delphos and the bow Iyr Tsil?",
+      "context": "He was last known as Commandant General of the Marchwardens. See [Delphos](/p/delphos.md).",
+      "options": [
+        {
+          "label": "Kept the Marches",
+          "description": "He grew old as a Marchwarden."
+        },
+        {
+          "label": "Walked into the north",
+          "description": "He and the bow were not seen again."
+        },
+        {
+          "label": "The bow has a new bearer",
+          "description": "Name them below."
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Iyr Tsil",
+        "Mara",
+        "Tyr Aura"
+      ],
+      "target": "l/tyr_aura.md",
+      "question": "Why are Tyr Aura’s two great weapons called Hatred and Sorrow?",
+      "context": "The bow Iyr Tsil is Hatred; the sword Mara is Sorrow. Mara holds the spirit of Sarai Silverleaf. See the [Glossary](/i/glossary_artifacts_and_lore.md).",
+      "options": [
+        {
+          "label": "Named after the fall",
+          "description": "For what the survivors felt."
+        },
+        {
+          "label": "Each holds a spirit",
+          "description": "Hatred has someone in it too."
+        },
+        {
+          "label": "There was a third",
+          "description": "Say what it was below."
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "topic": "War of Naming",
+      "tags": [
+        "Cephalos",
+        "Theodring",
+        "World before Arva"
+      ],
+      "after": [
+        9,
+        24
+      ],
+      "target": "i/glossary_artifacts_and_lore.md",
+      "question": "Was the “dead world” where Cephalos was found the world before Arva?",
+      "context": "It lay on top of a pyramid in the last city of a dead world. You have said that two monstrosities survived the destruction of an earlier world. See the [Glossary](/i/glossary_artifacts_and_lore.md).",
+      "options": [
+        {
+          "label": "Yes, that world",
+          "description": "The sword is another survivor of it."
+        },
+        {
+          "label": "A different dead world",
+          "description": "There have been many."
+        },
+        {
+          "label": "Our own future",
+          "description": "It was Arva after its end."
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "topic": "War of Naming",
+      "tags": [
+        "Cephalos"
+      ],
+      "after": [
+        50
+      ],
+      "target": "i/glossary_artifacts_and_lore.md",
+      "question": "What does Cephalos want?",
+      "context": "It has “a vast, alien, and evil intelligence”, and turned up again in Kal K’thon beside Zera. See [Theodring](/p/theodring_gusfaelen.md).",
+      "options": [
+        {
+          "label": "Its world back",
+          "description": "To undo what destroyed it."
+        },
+        {
+          "label": "To be carried to the end",
+          "description": "It wants to see each world die."
+        },
+        {
+          "label": "A worthy bearer",
+          "description": "It uses people up looking for one."
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "topic": "War of Naming",
+      "tags": [
+        "Theodring",
+        "Cephalos"
+      ],
+      "after": [
+        51
+      ],
+      "target": "p/theodring_gusfaelen.md",
+      "question": "How did Theodring become the Tattered Man, whose spirit can’t rest?",
+      "context": "He was the symbiont of Cephalos. His cursed cloak turned up in Kal K’thon, tied to his spirit until each of his items has completed a quest. See [Theodring](/p/theodring_gusfaelen.md).",
+      "options": [
+        {
+          "label": "The sword ate him",
+          "description": "Bearing Cephalos wore him away."
+        },
+        {
+          "label": "He chose it",
+          "description": "It was the price of the victory at Starnym."
+        },
+        {
+          "label": "He crossed the end of the world",
+          "description": "He was never properly dead."
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "topic": "War of Naming",
+      "tags": [
+        "Kalpesh",
+        "Janus"
+      ],
+      "target": "p/dramatis_personae.md",
+      "question": "What became of Kalpesh Ironoak?",
+      "context": "High Priest of Enla. Theodring talked the dead of Mar Angor out of taking him to Arvandor, and he bore the Torc of Janus. See [Part I](/a/war_of_naming/01_knights_of_mar_angor.md).",
+      "options": [
+        {
+          "label": "Led the Old Believers",
+          "description": "Until he died in peace."
+        },
+        {
+          "label": "Went with the four at last",
+          "description": "The guardians came back for him."
+        },
+        {
+          "label": "Gave his life",
+          "description": "In the last battles."
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "topic": "War of Naming",
+      "tags": [
+        "Jing Bao",
+        "Janus"
+      ],
+      "target": "p/dramatis_personae.md",
+      "question": "What gate does Jing Bao, the “Gatekeeper”, keep?",
+      "context": "Founder of the Janusite Order, Abbess of the Grey Monastery, Dragonlord of Tyr Aura. See [Dramatis Personae](/p/dramatis_personae.md).",
+      "options": [
+        {
+          "label": "The way to Tyr Aura",
+          "description": "The road to the city in the air."
+        },
+        {
+          "label": "Between life and death",
+          "description": "Janus’s own door."
+        },
+        {
+          "label": "Between the worlds",
+          "description": "Something must not come through."
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "topic": "War of Naming",
+      "tags": [
+        "Janus"
+      ],
+      "target": "a/war_of_naming/02_marcher_war.md",
+      "question": "Who left the double rose, one blossom white and one black, in place of the Abbot’s body?",
+      "context": "Abbot Janus was murdered during the siege of Westmarch and his body taken to the Plane of Air. A Solar named Janus later answered Kalpesh’s torc. See [Part II](/a/war_of_naming/02_marcher_war.md).",
+      "options": [
+        {
+          "label": "Zera",
+          "description": "It was her signature."
+        },
+        {
+          "label": "Janus himself",
+          "description": "A sign that he was not wholly dead."
+        },
+        {
+          "label": "The Soulmerchants",
+          "description": "A receipt."
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "topic": "War of Naming",
+      "tags": [
+        "Dark Army"
+      ],
+      "target": "a/war_of_naming/02_marcher_war.md",
+      "question": "What were the “penitents”, the four-armed, dark-robed creatures that travelled with the Dark Army?",
+      "context": "They had insect mandibles, paralysed Tasse, and escaped by shifting between planes. See [Part II](/a/war_of_naming/02_marcher_war.md).",
+      "options": [
+        {
+          "label": "Servants of the Horror",
+          "description": "They came from outside Arva."
+        },
+        {
+          "label": "A Targolid creation",
+          "description": "Bred by a High Master."
+        },
+        {
+          "label": "From Speranza",
+          "description": "Hired from the Lower Planes."
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Leviathan",
+        "Thresh Krul"
+      ],
+      "after": [
+        11,
+        24
+      ],
+      "target": "l/tyr_aura.md",
+      "question": "What happened to the Leviathan when it was defeated at the end of the War of Naming?",
+      "context": "The Knights’ quest ended with an act called “The Leviathan”, under the sea at Thresh Krul. See [Part VII](/a/war_of_naming/07_thresh_krul.md).",
+      "options": [
+        {
+          "label": "Killed",
+          "description": "It is gone."
+        },
+        {
+          "label": "Chained again",
+          "description": "It lies under the Maw still."
+        },
+        {
+          "label": "Took another shape",
+          "description": "Say what below."
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Hidden cities"
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "What are the names of the elven cities of Earth, Fire and Spirit?",
+      "context": "Air was Tyr Aura and Water was Thresh Krul. The other three were hidden behind the Veil, and no page names them. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "I’ll name them",
+          "description": "Write the three names below."
+        },
+        {
+          "label": "Named only in part",
+          "description": "Give the ones you have."
+        },
+        {
+          "label": "Their names were taken",
+          "description": "Lost when memory of them was erased."
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Hidden cities",
+        "Tearing of the Veil"
+      ],
+      "after": [
+        58
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "Where did the three hidden cities come back to, when the Veil was torn?",
+      "context": "“Now the Eldar have returned, though few can find them.” It would help with the [map](/site/map.html). See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "Where they once stood",
+          "description": "On top of whatever was there since."
+        },
+        {
+          "label": "Still half hidden",
+          "description": "Only some can find the way."
+        },
+        {
+          "label": "Scattered",
+          "description": "Each in its own element."
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Blacksand",
+        "Phratries"
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "What do the elves of the Blacksand Phratry know, that they say they do not exist?",
+      "context": "They live in the desert made by the Blacksand Curse, and count themselves neither Exile nor Eldar. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "They died in the Curse",
+          "description": "They are what it left."
+        },
+        {
+          "label": "It is how they survive",
+          "description": "The Waste only kills those who are someone."
+        },
+        {
+          "label": "They are right",
+          "description": "Arva itself is the dream."
+        }
+      ]
+    }
+  ]
+}

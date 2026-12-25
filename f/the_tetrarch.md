@@ -17,4 +17,4 @@ Head of the Church of Tzaluth and, until recently, of the Selenid church-state. 
 **The schism.** Emperor Var'Selene has disestablished the Tetrarchy and made himself direct head of the church; the Tetrarch answered by excommunicating the Emperor and everyone who accepts his rule. In the Republics, the doge of Rienzi has pronounced anathema on the Tetrarch and seized church property. The [Brothers of the Rose Sword](/f/brothers_of_the_rose_sword.md) count Aurelian III, the last pre-schismatic Tetrarch, among their secret members. *(seed-0005)*
 
 ---
-*Seeds: seed-0001, seed-0005. Open questions: the current Tetrarch's name; which four sees were united.*
+*Seeds: seed-0001, seed-0005. The [Dramatis Personae](/p/dramatis_personae.md) names a Tetrarch Pious XXXVII. Open question: which four sees were united?*

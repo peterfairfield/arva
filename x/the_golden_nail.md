@@ -17,3 +17,5 @@ He is served by the seven stars, the doluyan ebügen:
 ---
 
 The broken circle worship the Golden Nail. They are not in good favor with the [Yassa](/x/yassa.md), and few if any "nailers" have joined it. *(seed-0066)* There are no gods in Palim. *Open question: are the broken circle the [Empty Circle](/x/empty_circle.md), and are the seven stars that serve the Nail [the Seven](/f/the_seven.md)?*
+
+**At Arivan.** The Altan Ordu drove the Golden Nail through all three worlds at the Battle of [Arivan](/x/arivan.md), and broke the veil around the [Esoteran Empire](/x/esoteran_empire.md). *(seed-0098)*
