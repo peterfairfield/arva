@@ -6,6 +6,14 @@ The elven City of Air: a flying city of crystal *(seed-0038)*, one of the five c
 
 The Eldar had cities of Air (Tyr Aura), Water (Thresh Krul), Earth, Fire and Spirit ([Gazetteer](/l/arva_gazetteer.md)). Tyr Aura flew by the power of the **Khyldrion**, its Skystone and heart, an ice diamond of incredible size that has never touched the ground ([Glossary](/i/glossary_artifacts_and_lore.md)).
 
+## The Monoliths
+
+Carved spires with which the elves of Tyr Aura "weaponize[d] the mortality of their human allies against the Targolid invasion". Their remnants are the Angels of [the Spire](/l/the_spire.md). *(seed-0065)*
+
+## The Unnamed Horror
+
+One of two world-ending monstrosities that survived the destruction of the world before Arva. Tasse, of the Knights of Mar Angor, named it, and so constrained its power. *(seed-0094)* That was [the Naming](/t/timeline_westros_messian.md) of 4161. *(seed-0097)*
+
 ## The fall
 
 - **2435.** The Second Targolid War begins: the Imperium strikes at the western heartlands.
@@ -22,7 +30,7 @@ Dates are from the [Timeline of Westros and Holy Messian](/t/timeline_westros_me
 
 The Horror wanted the Khyldrion. The elves of Mar Angor buried the dead of Tyr Aura in a cemetery deep below their city, and the Skystone was kept there for a time. Mellingor the Betrayer destroyed Mar Angor looking for it, but it had been moved to "the last place he would think to look for it" ([War of Naming, Part I](/a/war_of_naming/01_knights_of_mar_angor.md), [Glossary](/i/glossary_artifacts_and_lore.md)).
 
-That may be a sword: the pommel of Mara is the heart of Tyr Aura. *(seed-0048)*
+That place was a sword. The Khyldrion is the sky-sapphire pommel of Mara, the Sobbing Sword. *(seed-0048, seed-0095)* (The Glossary calls the stone an ice diamond.)
 
 ## In the War of Naming
 
@@ -30,17 +38,19 @@ The last part of the Knights of Mar Angor's chronicle is [The Quest for Tyr Aura
 
 ## What remains
 
-- **Mara**, the Sobbing Sword of Tyr Aura, "Sorrow", last borne by Ayla. It is inhabited by Sarai Silverleaf, a guardian of the Khyldrion and the city. It wakes to the words *Tyr Aura, melometh y'chwar iam velim trissaneth*: "Tyr Aura, as I cry for you so shall your enemies bleed" ([Glossary](/i/glossary_artifacts_and_lore.md)).
+- **Mara**, the Sobbing Sword of Tyr Aura, "Sorrow", last borne by Ayla, with the Khyldrion as its pommel. *(seed-0095)* It is inhabited by Sarai Silverleaf, a guardian of the Khyldrion and the city. It wakes to the words *Tyr Aura, melometh y'chwar iam velim trissaneth* (Bolverk writes *velin*): "Tyr Aura, as I cry for you so shall your enemies bleed" ([Glossary](/i/glossary_artifacts_and_lore.md)).
 - **Iyr Tsil**, "Icewind" or "Hatred", a bow that seems carved of pure ice, last borne by [Delphos](/p/delphos.md).
 - **Chunks of the city.** One is among [the Spires](/l/the_spire.md). *(seed-0037, seed-0090)*
 
 ## The elves return
 
-The Veil was torn in 4163, just after the War of Naming, and the three hidden cities were forced back into Arva ([Gazetteer](/l/arva_gazetteer.md)). By 4191 elves were attacking [Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md): white-robed Amharics, and Ahashtyn, crossing from a siege tower. Whether Tyr Aura had a part in their return is unsettled. *(seed-0090, seed-0091)*
+The Veil was torn in 4163, just after the War of Naming, and the three hidden cities were forced back into Arva ([Gazetteer](/l/arva_gazetteer.md)). By 4191 elves were attacking [Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md): white-robed Amharics, and Ahashtyn, crossing from a siege tower.
+
+Tyr Aura came back with them. The Tearing of the Veil was a mystical union of worlds that returned the city from the Elemental Plane of Air, fully, to Arva. It joined the Elves of the Exile with [the Drowned Throne](/l/drowned_throne.md) and the freedom factions in Holy Messian. *(seed-0098)*
 
 ## A voice from the Verge
 
 Jaques de Vere, a PC of the Palim campaign *(seed-0058)* who grew up in the [Verge](/g/fade_verge_cusp.md), the future, says of the Leviathan: "I believe it is yet to be chained." *(seed-0053)*
 
 ---
-*Seeds: seed-0037, seed-0038, seed-0048, seed-0053, seed-0090, seed-0091. Open questions: how could the city's heart chain the Leviathan in 2715 if the city flew until 2827? What did Zera betray at Tyr Aura? Did the city rise again in the War of Naming, and what became of it? Did it bring the elves back? If the chaining is yet to come, when?*
+*Seeds: seed-0037, seed-0038, seed-0048, seed-0053, seed-0065, seed-0090, seed-0091, seed-0094, seed-0095, seed-0097, seed-0098. Open questions: how could the city's heart chain the Leviathan in 2715 if the city flew until 2827? What did Zera betray at Tyr Aura? What was the second monstrosity that survived the world before? What became of the city after it returned? Bolverk says the Tearing let the forces of good win the War of Naming, but the timeline dates it to 4163, after the war: which is right? If the chaining is yet to come, when?*

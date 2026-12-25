@@ -15,3 +15,9 @@ Throne ships are as likely to be privateers as merchants, and its battlemages ar
 Geographical boundaries
 
 Recently the Throne has sent groups of Royal Marines up the Vray river to lay claim to the large tracts of woodlands necessary to support Throne shipbuilding. Further, the Countess Juliana Wester, self-styled the Duchess D'Anjou, has raised a mercenary army to lay seige to Kingsbridge, the ancestral Angevin seat, in northern Selene. This threatens to continue the long tradition of internecine wars between claimants born from the Selenid noble houses.
+
+---
+
+**Why it is the Drowned Throne.** In Bolverk's words: "The Throne was drowned upon Landing, and the Drowned Throne has been a naval mercantile republic with overtones of aristocratic / meritocratic oligarchy and reformist religion since." *(seed-0047)*
+
+*Open questions: was the Throne drowned on purpose, or lost? Which Landing: the Westrons' Landfall (786), or the Ymric exiles' (after 3421)? And if it has been a republic since, who were the kings whose last line died in the Rending Wars?*

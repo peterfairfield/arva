@@ -12,6 +12,8 @@ Angbar 
 
 Angbar, or the Deep Kingdom of the Iron Pass, is the only one of the Dwarven Deep Kingdoms to have made contact with the outside world, and then only under duress. Angbar once extended from the mountains of the Iron Pass to the ancient halls of Meth Ingol. The dwarves of Angbar fought, and lost, a vicious battle under the mountains of the Northern Marches against the Hollow King. Angbar was completely annihilated, and only dispossessed groups of refugees on the surface survive.
 
+*The Hollow King is one of the [Targolid High Masters](/f/targolid_high_masters.md). (seed-0034)*
+
 Blacksand Phratry
 
 An elven phratry that lives in the Blacksand Wastes, these black-swathed dervishes survive the Waste only by adherence to a strict ecstatic mental discipline that annihilates a Blacksander’s sense of self. They are unique, in that they consider themselves neither Exile nor Eldar. In fact, they don't consider themselves to exist at all.
@@ -19,6 +21,8 @@ An elven phratry that lives in the Blacksand Wastes, these black-swathed dervish
 Blacksand Waste
 
 The black-sanded desert that resulted from the Blacksand Curse, the Waste separates Westros from the Glass Sea states, except for the Northern Passage, kept open by the Tzalite Knights of the Passage and the Monastery of the Order of St. Ignatius at Am Zagga.
+
+*Holy Messian lies due east of Selene, across the Waste. (seed-0104)*
 
 Bloodwood Phratry 
 
@@ -117,3 +121,5 @@ A race of humans not originally from Arva, Westrons made Landfall late in the fi
 Thresh Krul
 
 The elven City of Water, Thresh Krul was successfully used to trap the Leviathan, leader of the Targolid forces during the Second Targolid War. The location of Thresh Krul is now no longer known.
+
+*Bolverk: it is hidden under the Maw, the maelstrom of the Sea of Grinding Teeth. (seed-0096) See [Valknut](/a/valknut/00_overview.md).*

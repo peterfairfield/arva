@@ -1,0 +1,410 @@
+{
+  "slug": "bolverk-002",
+  "title": "Questions for Bolverk, set 2",
+  "expert": "Bolverk",
+  "intro": "Thank you for set 1: your answers are in the wiki now. Most of these follow from what you said there, and two are carried over. Pick the closest answer and add your own words, or write something else entirely. Skip anything with “Later”. Answers go into the public wiki pages, so leave out anything the players shouldn't read yet.",
+  "questions": [
+    {
+      "topic": "Hope Meltides",
+      "target": "g/hope_meltides.md",
+      "question": "Is the Hope Meltides who made Palim the same Hope listed among the people of the old Northern Marches?",
+      "context": "You said Louis protects Hope Meltides, the hidden goddess. The old [Dramatis Personae](/p/dramatis_personae.md) has a “Hope Meltides” in the Marches, with nothing more. See [Hope Meltides](/g/hope_meltides.md).",
+      "options": [
+        {
+          "label": "Same person",
+          "description": "A mortal of old Arva who became the maker of Palim."
+        },
+        {
+          "label": "Named for her",
+          "description": "A different being with a borrowed name."
+        },
+        {
+          "label": "Can't be said",
+          "description": "Forbidden, by her own command."
+        }
+      ]
+    },
+    {
+      "topic": "Hope Meltides",
+      "target": "g/hope_meltides.md",
+      "question": "What is Hope to Ramien Meltides?",
+      "context": "[Ramien](/pc/ramien_meltides.md) became St. Ramien of the Shield, whose order frees slaves around the Glass Sea. Her sheet ends with a child's laugh at a farmhouse.",
+      "options": [
+        {
+          "label": "Her daughter",
+          "description": "The child at the farmhouse."
+        },
+        {
+          "label": "Her sister or kin",
+          "description": "Same family, not her child."
+        },
+        {
+          "label": "Ramien herself",
+          "description": "One became the other."
+        }
+      ]
+    },
+    {
+      "seed_id": "seed-0051",
+      "topic": "Palim",
+      "target": "x/old_empire.md",
+      "question": "Who is the child who got through the barrier into Palim?",
+      "context": "Carried over from set 1. The shard of the Mirror of Masks (Jean) got the child through; Eric shut his mouth. See [The Seven](/f/the_seven.md).",
+      "options": [
+        {
+          "label": "Hope Meltides",
+          "description": "The child became the goddess, or already was."
+        },
+        {
+          "label": "A PC",
+          "description": "One of the Palim player characters."
+        },
+        {
+          "label": "From old Arva",
+          "description": "Some other survivor of the old world."
+        }
+      ]
+    },
+    {
+      "topic": "The Unnamed Horror",
+      "target": "l/tyr_aura.md",
+      "question": "The Unnamed Horror was one of two monstrosities that survived the world before Arva. What was the other?",
+      "context": "See [Tyr Aura](/l/tyr_aura.md).",
+      "options": [
+        {
+          "label": "The Leviathan",
+          "description": "It was the second survivor."
+        },
+        {
+          "label": "Still out there",
+          "description": "It has not been met or named."
+        },
+        {
+          "label": "Became something else",
+          "description": "Known now by another name; say which below."
+        }
+      ]
+    },
+    {
+      "topic": "The Unnamed Horror",
+      "target": "l/tyr_aura.md",
+      "question": "What name did Tasse give the Unnamed Horror?",
+      "context": "Tasse named it and constrained its power, in the Naming of 4161. See the [timeline notes](/t/timeline_westros_messian.md).",
+      "options": [
+        {
+          "label": "I'll give the name",
+          "description": "Write it below."
+        },
+        {
+          "label": "Never written down",
+          "description": "Saying it would undo the work."
+        },
+        {
+          "label": "Tasse's own name",
+          "description": "The naming cost Tasse something."
+        }
+      ]
+    },
+    {
+      "topic": "Tyr Aura",
+      "target": "t/timeline_westros_messian.md",
+      "question": "When was the Veil torn: during the War of Naming, or after?",
+      "context": "You said the Tearing let the forces of good win the war. The Abbot ends the war in 4160 and dates the Tearing to 4163.",
+      "options": [
+        {
+          "label": "During the war",
+          "description": "The Abbot's date is wrong."
+        },
+        {
+          "label": "After the war",
+          "description": "It won the peace, not the war."
+        },
+        {
+          "label": "The war ran on",
+          "description": "Fighting went on past 4160."
+        }
+      ]
+    },
+    {
+      "topic": "Tyr Aura",
+      "target": "l/tyr_aura.md",
+      "question": "What became of Tyr Aura after it returned to Arva?",
+      "context": "It came back from the Elemental Plane of Air. By Exile, one chunk is a [Spire](/l/the_spire.md) in the Fade.",
+      "options": [
+        {
+          "label": "It flew until the end",
+          "description": "Lost with the world at the Godslaying."
+        },
+        {
+          "label": "It broke apart",
+          "description": "Before the Godslaying; hence the chunks."
+        },
+        {
+          "label": "It stayed hidden",
+          "description": "The elves took it somewhere."
+        }
+      ]
+    },
+    {
+      "topic": "Tyr Aura",
+      "target": "l/tyr_aura.md",
+      "question": "How did the heart of Tyr Aura chain the Leviathan in 2715, when the city still flew until 2827?",
+      "context": "The Khyldrion is both the city's heart and the pommel of Mara. See [Tyr Aura](/l/tyr_aura.md).",
+      "options": [
+        {
+          "label": "Only part of it",
+          "description": "A piece was cut for the chaining."
+        },
+        {
+          "label": "Lent, then returned",
+          "description": "The city flew on something else meanwhile."
+        },
+        {
+          "label": "Time is not straight",
+          "description": "The chaining happens later than it is dated."
+        }
+      ]
+    },
+    {
+      "topic": "The Monoliths",
+      "target": "l/the_spire.md",
+      "question": "How did the Monoliths “weaponize the mortality” of the elves' human allies?",
+      "context": "The Angels of the Spire are their remnants. See [The Spires](/l/the_spire.md).",
+      "options": [
+        {
+          "label": "Fed by their deaths",
+          "description": "Each human who died powered them."
+        },
+        {
+          "label": "Took their years",
+          "description": "The living aged to feed them."
+        },
+        {
+          "label": "Bound their souls",
+          "description": "The dead became the Angels."
+        }
+      ]
+    },
+    {
+      "topic": "The Drowned Throne",
+      "target": "l/drowned_throne.md",
+      "question": "How did the Throne come to be drowned?",
+      "context": "You said it was drowned upon Landing, and the realm has been a republic since. See [The Drowned Throne](/l/drowned_throne.md).",
+      "options": [
+        {
+          "label": "On purpose",
+          "description": "They sank it so nobody would be king."
+        },
+        {
+          "label": "Lost at sea",
+          "description": "It went down with a ship."
+        },
+        {
+          "label": "The sea took it",
+          "description": "Something in the sea claimed it."
+        }
+      ]
+    },
+    {
+      "topic": "The Drowned Throne",
+      "target": "l/drowned_throne.md",
+      "question": "If the Drowned Throne has been a republic since the Landing, who were the kings whose last line died in the Rending Wars?",
+      "context": "The old page says a Regent rules because “the last line of kings was destroyed in the Rending Wars, hundreds of years ago”.",
+      "options": [
+        {
+          "label": "Kings before Landing",
+          "description": "The line died before the republic."
+        },
+        {
+          "label": "Pretenders",
+          "description": "They claimed a throne that was already gone."
+        },
+        {
+          "label": "The page is wrong",
+          "description": "There were no such kings."
+        }
+      ]
+    },
+    {
+      "topic": "The Hollow King",
+      "target": "f/targolid_high_masters.md",
+      "question": "Is the Hollow King also one of the titled High Masters?",
+      "context": "You said he is a Targolid master. The named titles so far are Chains, Masks (Jean) and Flowers. See [Targolid High Masters](/f/targolid_high_masters.md).",
+      "options": [
+        {
+          "label": "Master of Chains",
+          "description": "The one behind Jonny Wild."
+        },
+        {
+          "label": "Master of Flowers",
+          "description": ""
+        },
+        {
+          "label": "A different master",
+          "description": "His own title; say it below if he has one."
+        }
+      ]
+    },
+    {
+      "topic": "Targolids",
+      "target": "f/targolid_high_masters.md",
+      "question": "What is a “mimetic chain”?",
+      "context": "You said other mimetic chains survive in Palim, as memories and echoes of memories. High Masters grow by eating brains and keeping the memories.",
+      "options": [
+        {
+          "label": "A line of eaten minds",
+          "description": "Each host's memories, linked back to the first."
+        },
+        {
+          "label": "A memory that spreads",
+          "description": "It passes between people without a Targolid."
+        },
+        {
+          "label": "Tied to the Master of Chains",
+          "description": "His particular art."
+        }
+      ]
+    },
+    {
+      "topic": "Targolids",
+      "target": "f/targolid_high_masters.md",
+      "question": "Who in Palim carries one of the surviving chains?",
+      "context": "See [Targolid High Masters](/f/targolid_high_masters.md).",
+      "options": [
+        {
+          "label": "Someone we have met",
+          "description": "Name them below."
+        },
+        {
+          "label": "They don't know it",
+          "description": "The carrier has no idea."
+        },
+        {
+          "label": "Players shouldn't know yet",
+          "description": "Leave it unwritten."
+        }
+      ]
+    },
+    {
+      "topic": "Instruments of Destiny",
+      "target": "g/instruments_of_destiny.md",
+      "question": "What did Gilla de Caire, Kyr Dragonsbane and Sarrak Kryptis become as demigods?",
+      "context": "You named them as Ymris's companions. See [Instruments of Destiny](/g/instruments_of_destiny.md).",
+      "options": [
+        {
+          "label": "I'll say what each became",
+          "description": "A line for each, below."
+        },
+        {
+          "label": "Forgotten powers",
+          "description": "They ascended, but nobody worships them now."
+        },
+        {
+          "label": "Known by other names",
+          "description": "They are in the pantheon under new names."
+        }
+      ]
+    },
+    {
+      "topic": "The Golden Nail",
+      "target": "x/the_golden_nail.md",
+      "question": "Which three worlds did the Golden Nail go through at the Battle of Arivan?",
+      "context": "See the [Esoteran Empire](/x/esoteran_empire.md) and [Fade, Verge and Cusp](/g/fade_verge_cusp.md).",
+      "options": [
+        {
+          "label": "Fade, Verge and Cusp",
+          "description": "The three aspects of time."
+        },
+        {
+          "label": "Fade, Palim and Verge",
+          "description": "Past, present and future."
+        },
+        {
+          "label": "Sky, earth and underworld",
+          "description": "The worlds of the Steppes' own belief."
+        }
+      ]
+    },
+    {
+      "topic": "Bastion",
+      "target": "x/bastion.md",
+      "question": "Did the Altan Ordu take Bastion before or after Arivan?",
+      "context": "Exile ended with the horde stopping at [Arivan](/x/arivan.md); you said it eventually captured [Bastion](/x/bastion.md) too.",
+      "options": [
+        {
+          "label": "Before Arivan",
+          "description": "Bastion fell on the way."
+        },
+        {
+          "label": "After Exile ended",
+          "description": "The horde moved again later."
+        },
+        {
+          "label": "A part of the horde",
+          "description": "Some went on while the rest stopped."
+        }
+      ]
+    },
+    {
+      "topic": "Zera Ahashtyn",
+      "target": "p/zera_ahashtyn.md",
+      "question": "What did Zera do to be called the Traitor of Tyr Aura?",
+      "context": "Her father Mellingor destroyed Mar Angor hunting the Khyldrion. See [Zera Ahashtyn](/p/zera_ahashtyn.md).",
+      "options": [
+        {
+          "label": "Stole the Khyldrion",
+          "description": "She is why the trap failed."
+        },
+        {
+          "label": "Opened the city",
+          "description": "She let the enemy in."
+        },
+        {
+          "label": "Blamed for another's crime",
+          "description": "She took the name for someone else."
+        }
+      ]
+    },
+    {
+      "topic": "Timeline",
+      "target": "t/timeline_westros_messian.md",
+      "question": "Why was the Selenid Emperor excommunicated in 4189?",
+      "context": "Two years before the church split from the crown. The Order of Shadows had already reported an “insane emperor”.",
+      "options": [
+        {
+          "label": "Heresy",
+          "description": "He turned to Ymris, or worse."
+        },
+        {
+          "label": "Power",
+          "description": "He tried to rule the church."
+        },
+        {
+          "label": "Madness",
+          "description": "He was unfit, and they said so."
+        }
+      ]
+    },
+    {
+      "seed_id": "seed-0081",
+      "topic": "Exile",
+      "target": "x/machek.md",
+      "question": "What did Ma'Chek lose of incalculable value?",
+      "context": "Carried over from set 1. See [Ma'Chek](/x/machek.md).",
+      "options": [
+        {
+          "label": "Her people",
+          "description": "Clan, tribe or followers."
+        },
+        {
+          "label": "Her soul",
+          "description": "Or some part of it."
+        },
+        {
+          "label": "A child",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

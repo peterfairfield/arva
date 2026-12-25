@@ -35,4 +35,6 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 **Echoes.** The other five (Ourevel, Charles, Louis, Gavroche, Jasper) are in the shard, but echoes of them walk Palim. *(seed-0061)*
 
-*Open questions: who is the child (queued, seed-0051)? Which day was Eric's?*
+**Louis.** Louis continues to protect [Hope Meltides](/g/hope_meltides.md), the hidden goddess of Palim, who created a world without gods. *(seed-0102)*
+
+*Open questions: does Louis himself still walk, or is it his echo that guards her? Who is the child (queued, seed-0051)? Which day was Eric's?*

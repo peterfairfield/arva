@@ -8,6 +8,7 @@
     "db:migrate": "node --env-file-if-exists=.env db/migrate.js",
     "questions:load": "node --env-file-if-exists=.env scripts/load-questions.js",
     "answers:export": "node --env-file-if-exists=.env scripts/export-answers.js",
+    "answers:record": "node scripts/record-answers.js",
     "deploy": "gcloud run deploy arva --source . --project games-509715 --region us-east4"
   },
   "dependencies": {

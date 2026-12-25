@@ -99,3 +99,17 @@ Siege of Kingsbridge 4192-94
 The Ascension of Tzaluth Begins 4195
 
 Current Date: 4199
+
+---
+
+## Notes on the Abbot's timeline
+
+The Abbot gives only names and dates. These notes are Bolverk's.
+
+- **The Naming (4161).** The Naming of the [Unnamed Horror](/l/tyr_aura.md) and the defeat of the Leviathan. The Knights of Mar Angor saved Arva from the return of the Targolid Empire, and from the deeper threat of the survivors of a world destroyed when Arva was born. *(seed-0097)* Tasse did the naming. *(seed-0094)*
+- **The Tearing of the Veil (4163).** A mystical union of worlds that returned [Tyr Aura](/l/tyr_aura.md) from the Elemental Plane of Air. It united the Elves of the Exile with [the Drowned Throne](/l/drowned_throne.md) and the freedom factions in Holy Messian. A second, separate veil was torn in Palim, long after: see the [Esoteran Empire](/x/esoteran_empire.md). *(seed-0098)*
+- **The Storm Blessing (4185).** A blessing of [Esh'la](/g/temple_of_eshla.md), Lady of Storms. Renegade factions seized Holy Messian, abolished slavery and took the war to the Targolid Empire, while fending off Selene's crusading expeditions. It ended the Messene Crusades. *(seed-0099)*
+- **The Selenid Schism (4191).** The [Tzalite church](/g/church_of_tzaluth.md) split from the crown. *(seed-0101)*
+- **The Ascension of Tzaluth (begins 4195).** Tzaluth's own plan: to end the cycle of death and rebirth of worlds and become the single god of Arva, "power without end and world without end". *(seed-0100)* [The Seven](/f/the_seven.md) killed him first.
+
+*Open question: Bolverk says the Tearing helped win the War of Naming, which the Abbot ends in 4160. Is the Abbot's 4163 wrong, or did the fighting go on?*

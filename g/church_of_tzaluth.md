@@ -11,3 +11,7 @@ The Tzalite Church has many sub-organizations. The Knights Episcopal answer to t
 Politics within the Tzalite Church
 
 The major factions currently within the Tzalite Church correspond with the political division of the land. Since Tzalism is not only a state religion, but is a religion centered around the administration of the state (Tzaluth is the Lawgiver, and the King of Kings), the ailments of the body politic strike to the center of the church. Currently the Tetrarchy (as opposed to the church proper) has been disestablished by Emperor Var'Selene, who has become the direct head of the church. The Tetrarch has excommunicated the Emperor, as well as those who accept his rule. As chaos grows in the body politic, so the Tzalite Church finds itself sorely tested to re-forge unity, order, and rightful rule.
+
+---
+
+**The Ascension.** From 4195 Tzaluth set out to end the cycle of death and rebirth of worlds and to become the one god of Arva, "power without end and world without end". *(seed-0100)* It ended with the Godslaying: see [The Seven](/f/the_seven.md). Four years earlier the church had split from the Selenid crown. *(seed-0101)*

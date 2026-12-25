@@ -1,6 +1,6 @@
 # Starnym
 
-"The Star of the East": the premier city of the Northeast and a city of the **Drowned Throne**, Arva's cypher for England. Expect rival noble houses and court politics. *(seed-0004)* The throne itself stands empty: the realm is run by a regent, who favours House Vorhees over House Wester. *(seed-0006)*
+"The Star of the East": the premier city of the Northeast and a city of the **Drowned Throne**, Arva's cypher for England. Expect rival noble houses and court politics. *(seed-0004)* The throne itself stands empty: the realm is run by a regent, who favours House Vorhees over House Wester. *(seed-0006)* The throne in question is the realm's, not the city's: see [why it is empty](/l/drowned_throne.md). *(seed-0047)*
 
 **Place.** Wrested from Selene by the Throne during the Second Selenid Interregnum. It straddles the great trade road from the Iostian League to Messian and sits on the Vray river at the centre of the Throne's landward holdings: the crossroads of the Northeast ([Northmarch, Eastmarch, Westmarch](/l/northmarch_eastmarch_westmarch.md)). Fertile farmland lies to the east.
 
@@ -11,4 +11,4 @@
 - The Siege and Battle of Starnym turned the war: the Knights of Mar Angor and the forces of Westros shattered the Targolid army there, and Theodring Gusfaelen wielded Cephalos in the skies above the city ([Introduction](/a/war_of_naming/00_introduction.md)).
 
 ---
-*Seeds: seed-0004, seed-0006. Open questions: who is the regent? Why is the throne empty?*
+*Seeds: seed-0004, seed-0006, seed-0047. Open questions: who is the regent?*
