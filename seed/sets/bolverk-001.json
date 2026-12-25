@@ -5,8 +5,13 @@
   "intro": "The Seed Machine has been mining the old pages and the campaign logs, and these are the gaps only the GM can fill. Pick the closest answer and add your own words, or write something else entirely. Skip anything with “Later”. Each answer goes into the wiki pages, with a note that it came from you. Links open the page as it stands now.",
   "questions": [
     {
+      "number": 1,
       "seed_id": "seed-0018",
-      "topic": "Instruments of Destiny",
+      "topic": "Gods and Churches",
+      "tags": [
+        "Instruments of Destiny",
+        "Ymris"
+      ],
       "target": "g/instruments_of_destiny.md",
       "question": "Who else was in the Instruments of Destiny with Ymris, and what demigods did they become?",
       "context": "Ymris's player stopped at 12th level; the party went past 20th and its members became demigods (by the AD&D DMG divine ranks). See [Instruments of Destiny](/g/instruments_of_destiny.md).",
@@ -26,8 +31,13 @@
       ]
     },
     {
+      "number": 2,
       "seed_id": "seed-0022",
-      "topic": "Order of St. Ignatius",
+      "topic": "Gods and Churches",
+      "tags": [
+        "Order of St. Ignatius",
+        "Ymris"
+      ],
       "target": "f/order_of_st_ignatius.md",
       "question": "Who was St. Ignatius?",
       "context": "The Order hides the survivors of the Ymric Reform inside the Tzalite church, and holds the Monastery at Am Zagga on the Northern Passage. See [Order of St. Ignatius](/f/order_of_st_ignatius.md).",
@@ -47,8 +57,13 @@
       ]
     },
     {
+      "number": 3,
       "seed_id": "seed-0026",
-      "topic": "Valknut",
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Valknut",
+        "Thresh Krul"
+      ],
       "target": "a/valknut/00_overview.md",
       "question": "What was the secret of the Sea of Gnashing Teeth?",
       "context": "Halfdan Harbard and the crew of the Naglfar knew it. See [Valknut](/a/valknut/00_overview.md).",
@@ -68,8 +83,13 @@
       ]
     },
     {
+      "number": 4,
       "seed_id": "seed-0034",
-      "topic": "The Hollow King",
+      "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Hollow King"
+      ],
       "target": "f/order_of_shadows.md",
       "question": "Who is the Hollow King?",
       "context": "He annihilated the dwarves of Angbar under the mountains of the Northern Marches ([Gazetteer](/l/arva_gazetteer.md)), and the [Order of Shadows](/f/order_of_shadows.md) reports his plans “laid for a long time”, with opponents switching sides.",
@@ -89,8 +109,13 @@
       ]
     },
     {
+      "number": 5,
       "seed_id": "seed-0047",
-      "topic": "Starnym",
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Starnym",
+        "Drowned Throne"
+      ],
       "target": "l/starnym.md",
       "question": "Why is Starnym's throne empty, and who is the regent who favours House Vorhees?",
       "context": "You said the throne is empty, with a regent favouring Vorhees. See [Starnym](/l/starnym.md).",
@@ -110,8 +135,13 @@
       ]
     },
     {
+      "number": 6,
       "seed_id": "seed-0051",
-      "topic": "Palim",
+      "topic": "Palim and Exile",
+      "tags": [
+        "The Seven",
+        "Hope Meltides"
+      ],
       "target": "x/old_empire.md",
       "question": "Who is the child who got through the barrier into Palim?",
       "context": "The shard of the Mirror of Masks (Jean) got the child through; Eric shut his mouth. See [The Seven](/f/the_seven.md) and [Old Empire](/x/old_empire.md).",
@@ -131,8 +161,13 @@
       ]
     },
     {
+      "number": 7,
       "seed_id": "seed-0065",
-      "topic": "The Spire",
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "The Spire",
+        "Monoliths"
+      ],
       "target": "l/the_spire.md",
       "question": "What are the Angels of the Spire?",
       "context": "Several Spires: Eric raised the Selene ones; one is a chunk of Tyr Aura, carried into Arivan at the end of Exile. See [The Spire](/l/the_spire.md).",
@@ -152,8 +187,12 @@
       ]
     },
     {
+      "number": 8,
       "seed_id": "seed-0081",
-      "topic": "Exile",
+      "topic": "Palim and Exile",
+      "tags": [
+        "Ma'Chek"
+      ],
       "target": "x/machek.md",
       "question": "What did Ma'Chek lose of incalculable value?",
       "context": "See [Ma'Chek](/x/machek.md).",
@@ -173,8 +212,13 @@
       ]
     },
     {
+      "number": 9,
       "seed_id": "seed-0082",
-      "topic": "Tyr Aura",
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Tyr Aura",
+        "Unnamed Horror"
+      ],
       "target": "l/tyr_aura.md",
       "question": "What was the Unnamed Horror that Tyr Aura was sacrificed to trap?",
       "context": "The Bloodstone curse was part of the trap; the trap failed and the Khyldrion, the Skystone, was stolen. See [Tyr Aura](/l/tyr_aura.md).",
@@ -194,8 +238,13 @@
       ]
     },
     {
+      "number": 10,
       "seed_id": "seed-0083",
-      "topic": "Tyr Aura",
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Tyr Aura",
+        "Khyldrion"
+      ],
       "target": "l/tyr_aura.md",
       "question": "Where is the Khyldrion now, “the last place he would think to look for it”?",
       "context": "Angil told the Knights of Mar Angor it had been moved from Mar Angor. See [War of Naming, Part I](/a/war_of_naming/01_knights_of_mar_angor.md).",
@@ -215,8 +264,13 @@
       ]
     },
     {
+      "number": 11,
       "seed_id": "seed-0084",
-      "topic": "Thresh Krul",
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Thresh Krul",
+        "Leviathan"
+      ],
       "target": "l/arva_gazetteer.md",
       "question": "Is Thresh K'rul under the Sea of Grinding Teeth, and is that Valknut's Sea of Gnashing Teeth?",
       "context": "The Gazetteer says its place is no longer known, but [War of Naming, Part VII](/a/war_of_naming/07_thresh_krul.md) sends the party to “the far north”, past Wotanskeld and the Sea of Grinding Teeth, then “Under the Sea” to the Leviathan. Helps place it on the [map](/site/map.html).",
@@ -236,8 +290,13 @@
       ]
     },
     {
+      "number": 12,
       "seed_id": "seed-0085",
-      "topic": "Timeline",
+      "topic": "War of Naming",
+      "tags": [
+        "Timeline",
+        "Unnamed Horror"
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "What was the Naming of 4161, that ended the War of Naming?",
       "context": "Abbot Rolf Storil's timeline lists the War of Naming (4150–60), then “The Naming 4161” with no more. See the [timeline](/site/timeline.html).",
@@ -257,8 +316,14 @@
       ]
     },
     {
+      "number": 13,
       "seed_id": "seed-0086",
-      "topic": "Timeline",
+      "topic": "War of Naming",
+      "tags": [
+        "Timeline",
+        "Tearing of the Veil",
+        "Tyr Aura"
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "What was the Tearing of the Veil in 4163?",
       "context": "Two years after the Naming. The Esoteran Empire lies behind the veil of the rakshasa; the Yassans later saw through a veil at Arivan.",
@@ -278,8 +343,13 @@
       ]
     },
     {
+      "number": 14,
       "seed_id": "seed-0087",
-      "topic": "Timeline",
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Timeline",
+        "Storm Blessing"
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "What was the Storm Blessing of 4185?",
       "context": "The same year Imrahil was rebuilt. The Gathering Storm campaign ran in Messian under the Lord and Lady Zohar and Esh'la. See [Gathering Storm](/a/gathering_storm/00_introduction.md).",
@@ -299,8 +369,13 @@
       ]
     },
     {
+      "number": 15,
       "seed_id": "seed-0088",
-      "topic": "Timeline",
+      "topic": "Gods and Churches",
+      "tags": [
+        "Timeline",
+        "Tzaluth"
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "What was the Ascension of Tzaluth, that began in 4195?",
       "context": "Four years before the Godslaying, when the merged Seven killed Tzaluth. See [The Seven](/f/the_seven.md).",
@@ -320,8 +395,13 @@
       ]
     },
     {
+      "number": 16,
       "seed_id": "seed-0089",
-      "topic": "Timeline",
+      "topic": "Gods and Churches",
+      "tags": [
+        "Timeline",
+        "Church of Tzaluth"
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "What split in the Selenid Schism of 4191?",
       "context": "After the Emperor was excommunicated (4189) and the Tetrarchy disestablished (4190). See [The Tetrarch](/f/the_tetrarch.md).",
@@ -341,8 +421,13 @@
       ]
     },
     {
+      "number": 17,
       "seed_id": "seed-0090",
-      "topic": "The Seven",
+      "topic": "Palim and Exile",
+      "tags": [
+        "The Seven",
+        "Hope Meltides"
+      ],
       "target": "f/the_seven.md",
       "question": "What became of Louis, after he blocked Eric from eating the new world?",
       "context": "Louis de Fleur held Sloth as Despair. Now there are six days to the week and echoes of the Seven walk. See [Louis de Fleur](/pc/louis_de_fleur.md).",
@@ -362,8 +447,12 @@
       ]
     },
     {
+      "number": 18,
       "seed_id": "seed-0091",
-      "topic": "Palim",
+      "topic": "Palim and Exile",
+      "tags": [
+        "Map"
+      ],
       "target": "t/campaigns.md",
       "question": "Where does Palim lie, compared with the old Arva?",
       "context": "Palim is the new world born after the Godslaying. Rhidalia lies mostly on old Deverre land. Helps with the [map](/site/map.html).",
@@ -383,8 +472,13 @@
       ]
     },
     {
+      "number": 19,
       "seed_id": "seed-0092",
-      "topic": "Map",
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Map",
+        "Holy Messian"
+      ],
       "target": "l/arva_gazetteer.md",
       "question": "From Selene, which way is Holy Messian?",
       "context": "The draft [map](/site/map.html) puts Westros west, the Blacksand Waste in the middle, and Messian on the Glass Sea to the east. Is that right?",
@@ -404,8 +498,12 @@
       ]
     },
     {
+      "number": 20,
       "seed_id": "seed-0093",
       "topic": "Targolids",
+      "tags": [
+        "High Masters"
+      ],
       "target": "f/targolid_high_masters.md",
       "question": "Are any of the Targolid High Masters still at large in Palim?",
       "context": "The Master of Chains was Jonny Wild's master; only Jean of the Seven was a Targolid. See [Targolid High Masters](/f/targolid_high_masters.md).",

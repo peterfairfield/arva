@@ -1,0 +1,536 @@
+{
+  "slug": "bolverk-005",
+  "title": "Questions for Bolverk, set 5",
+  "expert": "Bolverk",
+  "intro": "",
+  "questions": [
+    {
+      "number": 81,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Storm Blessing",
+        "Gathering Storm"
+      ],
+      "after": [
+        14
+      ],
+      "target": "t/timeline_westros_messian.md",
+      "question": "Who led the renegade factions that seized Holy Messian in the Storm Blessing?",
+      "context": "You said they abolished slavery and took the war to the Targolids. See the [timeline notes](/t/timeline_westros_messian.md) and [The Gathering Storm](/a/gathering_storm/00_introduction.md).",
+      "options": [
+        {
+          "label": "The Gathering Storm",
+          "description": "The player characters led it."
+        },
+        {
+          "label": "The Order of St. Meltides",
+          "description": "With Ramien at its head."
+        },
+        {
+          "label": "Many leaders",
+          "description": "Say who mattered most, below."
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Zia Rahman",
+        "Holy Messian"
+      ],
+      "after": [
+        81
+      ],
+      "target": "pc/zia_rahman.md",
+      "question": "What became of Prince Zia Rahman and the Republic of Messian?",
+      "context": "He led the Republic with the Council, and gave the scythe Nomos to the Temple of Zohar. See [Zia Rahman](/pc/zia_rahman.md).",
+      "options": [
+        {
+          "label": "The Republic outlived him",
+          "description": "It stood until the Godslaying."
+        },
+        {
+          "label": "He became a king after all",
+          "description": "The Republic did not last."
+        },
+        {
+          "label": "He died for it",
+          "description": "Say how below."
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Imrahil",
+        "Blacksand"
+      ],
+      "after": [
+        14
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "How was Imrahil rebuilt, on ground the Blacksand Curse had killed?",
+      "context": "The Curse destroyed the city in 1312; it was rebuilt in 4185, the year of the Storm Blessing. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "Esh’la’s gift",
+          "description": "The Blessing lifted the Curse there."
+        },
+        {
+          "label": "The Eldar undid it",
+          "description": "They owed the city that much."
+        },
+        {
+          "label": "Built beside the ruin",
+          "description": "The old ground is still dead."
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Esh’la",
+        "Hope Meltides"
+      ],
+      "after": [
+        17,
+        21,
+        22
+      ],
+      "target": "g/temple_of_eshla.md",
+      "question": "Who was the girl child whose birth the Esh’lics foretold, the one to bring their people freedom?",
+      "context": "Agents of the Order of St. Meltides stirred the unrest. Hope Meltides shares that name. See [Temple of Esh’la](/g/temple_of_eshla.md).",
+      "options": [
+        {
+          "label": "Hope Meltides",
+          "description": "The prophecy was about her."
+        },
+        {
+          "label": "Ramien",
+          "description": "It had already come true."
+        },
+        {
+          "label": "She was never found",
+          "description": "Or never born."
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Joachim Chain Azrai",
+        "Speranza"
+      ],
+      "target": "pc/joachim_chain_azrai.md",
+      "question": "Are Joachim Chain Azrai, Black Abbot of Am’Zagga, and Azrai Chain Joachim of Speranza the same man?",
+      "context": "The cast list has one in each city, with the name turned round. See [Joachim](/pc/joachim_chain_azrai.md) and [Dramatis Personae](/p/dramatis_personae.md).",
+      "options": [
+        {
+          "label": "The same man",
+          "description": "He led two lives."
+        },
+        {
+          "label": "A mirror of him",
+          "description": "One was made from the other."
+        },
+        {
+          "label": "Father and son",
+          "description": "Or some other kin."
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Esh’la",
+        "Nolds"
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "How did the war between the Noldarin Empire and the Te’hran end?",
+      "context": "Machines and warships against flying Hives, in the sky of Esh’la. The Knights fought in it. See [Part III](/a/war_of_naming/03_adventures_on_the_planes.md).",
+      "options": [
+        {
+          "label": "The Nolds won",
+          "description": "At a price."
+        },
+        {
+          "label": "The Hives won",
+          "description": "The empire fell out of the sky."
+        },
+        {
+          "label": "It never ended",
+          "description": "It went on until the world did."
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Blacksand",
+        "Blacksand Sickness"
+      ],
+      "target": "i/glossary_artifacts_and_lore.md",
+      "question": "What causes the Blacksand Sickness, the “soulrot” that empties a mind?",
+      "context": "It can’t be cured by magic; the eyes fill with black and the victim weeps black tears. See the [Glossary](/i/glossary_artifacts_and_lore.md).",
+      "options": [
+        {
+          "label": "The Curse is still working",
+          "description": "It has never stopped killing."
+        },
+        {
+          "label": "Something lives in the sand",
+          "description": "It eats what people are."
+        },
+        {
+          "label": "It comes from Esh’la’s enemies",
+          "description": "Say who below."
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "topic": "Messian and the Glass Sea",
+      "tags": [
+        "Yamash",
+        "Gathering Storm"
+      ],
+      "target": "pc/yamash_gashall_avarn.md",
+      "question": "What “Way” did Yamash Gashall Avarn sunder?",
+      "context": "He is called Sunderer of the Way, one of the Gathering Storm. See [Yamash](/pc/yamash_gashall_avarn.md).",
+      "options": [
+        {
+          "label": "The slavers’ road",
+          "description": "He broke their trade."
+        },
+        {
+          "label": "His own order’s teaching",
+          "description": "He split it in two."
+        },
+        {
+          "label": "A road between worlds",
+          "description": "Say which below."
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Valknut",
+        "Naglfar"
+      ],
+      "target": "a/valknut/00_overview.md",
+      "question": "How did Valknut win the Naglfar, the ship of dead nails?",
+      "context": "It is listed as loot from the jarl Skaldaspillir. See [Valknut](/a/valknut/00_overview.md).",
+      "options": [
+        {
+          "label": "Killed him for it",
+          "description": "Took it from his hall."
+        },
+        {
+          "label": "Won it in a wager",
+          "description": "Or a contest of songs."
+        },
+        {
+          "label": "The ship chose them",
+          "description": "It would not sail for him."
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Valknut",
+        "Skaldaspillir"
+      ],
+      "target": "a/valknut/00_overview.md",
+      "question": "Why did the jarl Skaldaspillir kill skalds?",
+      "context": "His gory sword lay across his knees because it could not be sheathed. See [Valknut](/a/valknut/00_overview.md).",
+      "options": [
+        {
+          "label": "The sword wanted them",
+          "description": "It would only drink a singer’s blood."
+        },
+        {
+          "label": "A verse he feared",
+          "description": "One of them knew something true."
+        },
+        {
+          "label": "A curse on his name",
+          "description": "A skald had laid it."
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Valknut",
+        "Rack and Ruin"
+      ],
+      "after": [
+        69
+      ],
+      "target": "a/valknut/00_overview.md",
+      "question": "What did Valknut find on the Island of Ouroboros?",
+      "context": "They came away with an Eldar rapier and the Jarn Griepr gauntlets. The blades Rack and Ruin are said to be teeth of Ouroboros. See [Valknut](/a/valknut/00_overview.md).",
+      "options": [
+        {
+          "label": "The serpent itself",
+          "description": "Asleep, or dead."
+        },
+        {
+          "label": "An Eldar ruin",
+          "description": "Someone had come before them."
+        },
+        {
+          "label": "The gap where the teeth were",
+          "description": "The blades had been taken."
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Troll Pacts",
+        "Nordmenn"
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "What did the Nordmenn promise in the Troll Pacts?",
+      "context": "The pacts with “the ancient entities inhabiting the north” let them live there. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "Lives",
+          "description": "So many each winter."
+        },
+        {
+          "label": "To keep something asleep",
+          "description": "They are guards as much as settlers."
+        },
+        {
+          "label": "To forget the Dying God",
+          "description": "That was the price."
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Dying God",
+        "Landfall"
+      ],
+      "target": "g/old_believers.md",
+      "question": "Who is the Dying God, who guided the White Ships to Arva?",
+      "context": "The Nordmenn went north to keep faith with him, and later his worship died out. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "A god of the old homeland",
+          "description": "He died bringing them across."
+        },
+        {
+          "label": "Tzaluth, before",
+          "description": "The church hides it."
+        },
+        {
+          "label": "Woden",
+          "description": "The north still worships him under that name."
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "topic": "Peoples and Lands",
+      "tags": [
+        "Westrons",
+        "World before Arva",
+        "Landfall"
+      ],
+      "after": [
+        9,
+        93
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "Where did the Westrons come from before Landfall?",
+      "context": "They “claim to originate from somewhere outside Arva itself”. See the [Gazetteer](/l/arva_gazetteer.md).",
+      "options": [
+        {
+          "label": "The world before Arva",
+          "description": "They fled its end."
+        },
+        {
+          "label": "Another world still living",
+          "description": "Say which below."
+        },
+        {
+          "label": "Across the sea",
+          "description": "It was never another world."
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Starnym",
+        "Wester and Vorhees"
+      ],
+      "target": "l/starnym.md",
+      "question": "Who paid the Hellcircle Hags to poison Lord General Wester?",
+      "context": "The Knights found the Hags’ ledger of poisonings, but the log does not say who the client was. See [Part IV](/a/war_of_naming/04_hellcircle_hags.md).",
+      "options": [
+        {
+          "label": "House Vorhees",
+          "description": "The rival family."
+        },
+        {
+          "label": "Zera",
+          "description": "To break Starnym before the siege."
+        },
+        {
+          "label": "Someone in his own house",
+          "description": "A Wester."
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Kingsbridge",
+        "Graveyard Shift"
+      ],
+      "target": "a/third_watch/01_siege_of_kingsbridge.md",
+      "question": "Who was the traitor who switched off the wardstones at Kingsbridge?",
+      "context": "Only someone who knew their secrets could have timed it. Arrogance and Jeremiah suspected each other. See [The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md).",
+      "options": [
+        {
+          "label": "In the Order of St. Ignatius",
+          "description": "Name them below."
+        },
+        {
+          "label": "In the Malleus",
+          "description": "Name them below."
+        },
+        {
+          "label": "The Bishop",
+          "description": "Or someone else in his household."
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Kingsbridge",
+        "Melser"
+      ],
+      "target": "a/third_watch/02_sovereign_prison.md",
+      "question": "What had happened to Melser, the gang leader in the Sovereign Prison?",
+      "context": "He stopped talking, the guards vanished, and the prisoners became ghouls. He is later called Melser Greenback, leader of the Underground. See [The Sovereign Prison](/a/third_watch/02_sovereign_prison.md).",
+      "options": [
+        {
+          "label": "A Targolid was wearing him",
+          "description": "It had eaten the man."
+        },
+        {
+          "label": "He caught the hunger",
+          "description": "From George Devant, the starving prisoner."
+        },
+        {
+          "label": "He made a bargain",
+          "description": "Say with whom below."
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Kingsbridge",
+        "Dwarves"
+      ],
+      "target": "a/third_watch/01_siege_of_kingsbridge.md",
+      "question": "Who are “the Others”, who kill dwarves on sight?",
+      "context": "Jeremiah of the Malleus, a dwarf himself, warned Ruthen about them. See [The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md).",
+      "options": [
+        {
+          "label": "The Thirteenth Phalanx",
+          "description": "Hunting dwarves who left."
+        },
+        {
+          "label": "What killed Angbar",
+          "description": "Servants of the Hollow King."
+        },
+        {
+          "label": "Something under the city",
+          "description": "Say more below."
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "topic": "Selene and the Knackers",
+      "tags": [
+        "Kingsbridge",
+        "Graveyard Shift"
+      ],
+      "after": [
+        96
+      ],
+      "target": "a/third_watch/01_siege_of_kingsbridge.md",
+      "question": "How did the siege of Kingsbridge end in 4194?",
+      "context": "Mayfair’s army and the Amharic elves were outside the walls, and Juliana Wester claimed the city. The logs stop early. See [The Siege of Kingsbridge](/a/third_watch/01_siege_of_kingsbridge.md).",
+      "options": [
+        {
+          "label": "The city held",
+          "description": "The Graveyard Shift saw to it."
+        },
+        {
+          "label": "The city fell",
+          "description": "Say to whom below."
+        },
+        {
+          "label": "A bargain was struck",
+          "description": "Nobody was satisfied."
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "topic": "Peoples and Lands",
+      "tags": [
+        "Thirteenth Phalanx",
+        "Dwarves"
+      ],
+      "after": [
+        98
+      ],
+      "target": "l/arva_gazetteer.md",
+      "question": "What became of the Thirteenth Phalanx, and are the dwarves of Kal K’thon descended from it?",
+      "context": "Fewer than 1,500 citizens ruled hundreds of thousands under the mountains of east Selene. See the [Gazetteer](/l/arva_gazetteer.md) and [Dwarven Lore](/g/dwarven_lore_kal_kthon.md).",
+      "options": [
+        {
+          "label": "Yes, their descendants",
+          "description": "They survived the end underground."
+        },
+        {
+          "label": "Destroyed by their slaves",
+          "description": "Before the Godslaying."
+        },
+        {
+          "label": "No connection",
+          "description": "The Kal K’thon dwarves are another people."
+        }
+      ]
+    }
+  ]
+}

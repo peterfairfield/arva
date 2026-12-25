@@ -1,5 +1,5 @@
 // Export answers not yet folded into the wiki. Prints them as JSON lines (one
-// per answered question, latest answer only) for the nightly Seed Machine run.
+// per answered question, latest answer only) for folding into the wiki.
 //   node scripts/export-answers.js > answers.jsonl        list pending answers
 //   node scripts/export-answers.js --mark answers.jsonl   after the .md pages are updated,
 //                                                         mark exactly those answers synced
@@ -19,11 +19,13 @@ const { Client } = require('pg');
     return c.end();
   }
   const { rows } = await c.query(`
-    SELECT DISTINCT ON (q.id) a.id AS answer_id, q.id AS question_id, s.slug, s.expert, q.seed_id, q.topic, q.target,
-           q.question, q.options, a.choice, a.text, a.answered_at
+    SELECT DISTINCT ON (q.id) a.id AS answer_id, q.id AS question_id, q.number, s.slug, s.expert, q.seed_id, q.topic, q.tags, q.target,
+           r.question, r.options, a.choice, a.text, a.answered_at,
+           a.question_revision < q.revision AS older_wording
     FROM answers a JOIN questions q ON q.id = a.question_id JOIN question_sets s ON s.id = q.set_id
+    JOIN question_revisions r ON r.question_id = q.id AND r.revision = a.question_revision
     WHERE a.synced_at IS NULL
-    ORDER BY q.id, a.answered_at DESC`);
+    ORDER BY q.id, a.answered_at DESC, a.id DESC`);
   // "Later" means skipped: not exported, not marked, so the question stays open.
   const pending = rows.filter(r => r.choice !== 'Later');
   for (const r of pending) console.log(JSON.stringify(r));

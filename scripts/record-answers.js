@@ -19,8 +19,8 @@ for (const a of answers) {
   if (done >= 0 && seeds[done].answer_id === a.answer_id) { console.log(`${seeds[done].id}  (already recorded)  ${a.target}`); continue; }
   const old = at >= 0 ? seeds[at] : {};
   const seed = {
-    id: old.id || `seed-${String(next++).padStart(4, '0')}`,
-    ts: old.ts || a.answered_at, topic: a.topic, target: a.target, kind: 'choice',
+    id: old.id || `seed-${String(next++).padStart(4, '0')}`, number: a.number,
+    ts: old.ts || a.answered_at, topic: a.tags?.[0] || a.topic, target: a.target, kind: 'choice',
     question: a.question, options: a.options.map(o => o.label),
     choice: a.choice, answer: a.text || a.choice, expert: a.expert,
     evidence: [a.target], status: 'new', answered_ts: a.answered_at, ref, answer_id: a.answer_id,
@@ -28,6 +28,6 @@ for (const a of answers) {
   const i = at >= 0 ? at : seeds.length;
   seeds[i] = seed;
   lines[i] = JSON.stringify(seed);
-  console.log(`${seed.id}  ${a.topic}  ${a.target}`);
+  console.log(`${seed.id}  question ${a.number}  ${seed.topic}  ${a.target}`);
 }
 fs.writeFileSync(FILE, lines.join('\n') + '\n');

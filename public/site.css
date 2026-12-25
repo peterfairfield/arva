@@ -51,3 +51,25 @@ fieldset.q legend { padding: 0 6px; font-size: 14px; color: var(--muted); }
 .savebar { position: sticky; bottom: 0; padding: 12px 0; background: linear-gradient(transparent, var(--paper) 30%); text-align: right; }
 .savebar button { font: inherit; font-size: 17px; padding: 10px 26px; border-radius: 8px; border: 0; background: var(--ink); color: #fff; cursor: pointer; }
 @media (max-width: 640px) { .search { margin-left: 0; width: 100%; } .search input { width: 100%; } main { padding: 16px; } }
+/* question bank */
+.crumbs, .pager { font-size: 14px; }
+.pager { display: flex; justify-content: space-between; }
+a.num { width: auto; padding: 0 9px; text-decoration: none; font-family: system-ui, sans-serif; }
+a.topic { color: var(--muted); text-decoration: none; }
+a.topic:hover { text-decoration: underline; }
+.revised { background: #fbf0d5; border: 1px solid #e2cd94; padding: 8px 12px; border-radius: 6px; font-size: 15px; margin: 0 0 10px; }
+.tags { line-height: 2.1; margin: 10px 0 0; }
+.tag { display: inline-block; line-height: 1.5; padding: 1px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font-size: 13px; text-decoration: none; }
+.tag:hover { border-color: #b8aa8c; }
+.tag.on { background: var(--ink); color: #fff; }
+.tag small { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.cardlink { display: block; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); text-decoration: none; }
+.cardlink:hover { border-color: #b8aa8c; }
+.cardlink small { display: block; color: var(--muted); }
+.bar { display: inline-block; vertical-align: middle; width: 160px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.cardlink .bar { display: block; width: 100%; margin: 8px 0 4px; }
+.bar i { display: block; height: 100%; background: var(--ok); }
+.button { display: inline-block; background: var(--ink); color: #fff; padding: 10px 24px; border-radius: 8px; text-decoration: none; margin-right: 12px; }
+.savebar a { margin-right: 14px; }
+.savebar button.quiet { background: #fff; color: var(--ink); border: 1px solid var(--line); }

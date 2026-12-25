@@ -1,0 +1,547 @@
+{
+  "slug": "bolverk-006",
+  "title": "Questions for Bolverk, set 6",
+  "expert": "Bolverk",
+  "intro": "",
+  "questions": [
+    {
+      "number": 101,
+      "topic": "Palim and Exile",
+      "tags": [
+        "White 55 and Black 44"
+      ],
+      "target": "x/the_white_55.md",
+      "question": "What are the White 55 and the Black 44?",
+      "context": "The 55 do not exist yet, and the 44 do not exist any more. See [the White 55](/x/the_white_55.md) and [the Black 44](/x/the_black_44.md).",
+      "options": [
+        {
+          "label": "Spirits of the Verge and the Fade",
+          "description": "One court for each."
+        },
+        {
+          "label": "People we know",
+          "description": "Some of them have been player characters."
+        },
+        {
+          "label": "Pieces in a game",
+          "description": "Someone is playing it; say who below."
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Lady of the Moon",
+        "The Verge"
+      ],
+      "after": [
+        17,
+        21,
+        101
+      ],
+      "target": "x/lady_of_the_moon.md",
+      "question": "Who is the Lady of the Moon, queen of the Verge?",
+      "context": "She is “everything that may become. She may be anyone and she is herself.” See [Lady of the Moon](/x/lady_of_the_moon.md).",
+      "options": [
+        {
+          "label": "Hope Meltides",
+          "description": "Or one of her faces."
+        },
+        {
+          "label": "A fey queen",
+          "description": "She was there before the world was."
+        },
+        {
+          "label": "Someone who has not become her yet",
+          "description": "Name them below."
+        }
+      ]
+    },
+    {
+      "number": 103,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Silent Ones",
+        "The Seven"
+      ],
+      "target": "x/the_silent_ones.md",
+      "question": "Are the seven Silent Ones, the Sleepers, the Seven?",
+      "context": "The Phanin watch them, “terrified lest they awaken and bite”. See [the Silent Ones](/x/the_silent_ones.md) and [The Seven](/f/the_seven.md).",
+      "options": [
+        {
+          "label": "Yes",
+          "description": "That is where they lie."
+        },
+        {
+          "label": "Their echoes",
+          "description": "Not the Seven themselves."
+        },
+        {
+          "label": "A different seven",
+          "description": "Say who below."
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Empty Circle",
+        "Hope Meltides"
+      ],
+      "after": [
+        17,
+        21
+      ],
+      "target": "x/empty_circle.md",
+      "question": "What would happen if the Empty Circle found the god they are looking for?",
+      "context": "They burn the world to force the gods to act, and you have said that Palim’s maker is hidden by her own command. See [the Empty Circle](/x/empty_circle.md).",
+      "options": [
+        {
+          "label": "Palim would end",
+          "description": "That is why she hides."
+        },
+        {
+          "label": "Nothing",
+          "description": "She would not answer them."
+        },
+        {
+          "label": "They already have",
+          "description": "One sept knows."
+        }
+      ]
+    },
+    {
+      "number": 105,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Empty Circle",
+        "Golden Nail"
+      ],
+      "target": "x/the_golden_nail.md",
+      "question": "Are “the broken circle”, who worship the Golden Nail, the same as the Empty Circle?",
+      "context": "See [the Golden Nail](/x/the_golden_nail.md) and [the Empty Circle](/x/empty_circle.md).",
+      "options": [
+        {
+          "label": "The same people",
+          "description": "Two names."
+        },
+        {
+          "label": "Breakaways",
+          "description": "They left the Empty Circle."
+        },
+        {
+          "label": "Enemies",
+          "description": "Nothing to do with each other."
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Old Empire",
+        "The Fade"
+      ],
+      "target": "x/old_empire.md",
+      "question": "What are the people of the Old Empire, who do not eat and are caught in the Fade?",
+      "context": "Zhuan Zhu, their envoy, learned that the Spire was his only way from the Fade to the present. Humans who tried to cross into Palim were killed by the Seven. See [Old Empire](/x/old_empire.md).",
+      "options": [
+        {
+          "label": "The dead of old Arva",
+          "description": "Killed at the barrier."
+        },
+        {
+          "label": "The dead of Palim",
+          "description": "Killed by the Empty Circle."
+        },
+        {
+          "label": "Not dead",
+          "description": "The Fade has only slowed them."
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "topic": "Palim and Exile",
+      "tags": [
+        "The Spire",
+        "The Fade"
+      ],
+      "after": [
+        7
+      ],
+      "target": "x/the_spire.md",
+      "question": "What was the great black serpent that guarded the Spire in the Fade?",
+      "context": "The Altan Ordu took the tower from it. See [the Spire](/x/the_spire.md).",
+      "options": [
+        {
+          "label": "A guardian of Tyr Aura",
+          "description": "Set there by the elves."
+        },
+        {
+          "label": "One of the great worms",
+          "description": "Jormungand, or its like."
+        },
+        {
+          "label": "Something of the Old Empire’s",
+          "description": "Left on watch."
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Esoteran Empire",
+        "Hidden cities"
+      ],
+      "after": [
+        17,
+        58,
+        59
+      ],
+      "target": "x/esoteran_empire.md",
+      "question": "Are the elves of Esotera the Eldar of old Arva?",
+      "context": "Theirs is the elven empire “from and for all time”. Old Arva’s Eldar had three hidden cities. See the [Esoteran Empire](/x/esoteran_empire.md).",
+      "options": [
+        {
+          "label": "The same people",
+          "description": "They came through the end of the world."
+        },
+        {
+          "label": "Made anew",
+          "description": "Hope’s world has its own elves."
+        },
+        {
+          "label": "Remembered",
+          "description": "They are made from the old elves’ dreams."
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Esoteran Empire"
+      ],
+      "after": [
+        108
+      ],
+      "target": "x/esoteran_empress.md",
+      "question": "Who is the Esoteran Empress?",
+      "context": "“Less a person than a fact”: prophecy itself, ruling without end. See the [Esoteran Empress](/x/esoteran_empress.md).",
+      "options": [
+        {
+          "label": "Someone from old Arva",
+          "description": "Name her below."
+        },
+        {
+          "label": "No one",
+          "description": "The throne is empty and nobody may say so."
+        },
+        {
+          "label": "The veil’s own work",
+          "description": "The rakshasa invented her."
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Zera Ahashtyn",
+        "Metellus"
+      ],
+      "target": "x/metellus_celer_clodia.md",
+      "question": "Was Metellus Celer Clodia, the Fool King’s blind seer, really Zera?",
+      "context": "A theory on the page: that she poisoned her husband and took his place. See [Metellus](/x/metellus_celer_clodia.md).",
+      "options": [
+        {
+          "label": "Yes",
+          "description": "It was her all along."
+        },
+        {
+          "label": "No",
+          "description": "Metellus was himself."
+        },
+        {
+          "label": "She took his place later",
+          "description": "Say when below."
+        }
+      ]
+    },
+    {
+      "number": 111,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Rakshasa",
+        "Esoteran Empire"
+      ],
+      "after": [
+        13,
+        36
+      ],
+      "target": "x/rakshasa.md",
+      "question": "Why did the rakshasa keep the Esoteran Empire behind a veil?",
+      "context": "You said they lowered it to keep the Empire apart from the rest of Palim. See [Rakshasa](/x/rakshasa.md).",
+      "options": [
+        {
+          "label": "To rule it",
+          "description": "The Empire was theirs without knowing."
+        },
+        {
+          "label": "To protect it",
+          "description": "From something outside."
+        },
+        {
+          "label": "To protect everyone else",
+          "description": "From the Empire."
+        }
+      ]
+    },
+    {
+      "number": 112,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Genshahir Khagan",
+        "Altan Ordu"
+      ],
+      "after": [
+        101
+      ],
+      "target": "x/genshahir_khagan.md",
+      "question": "Who is Genshahir Khagan, who has won and lost empires and is both dead and alive?",
+      "context": "The Khaganate is “a dream, or a memory?” See [Genshahir Khagan](/x/genshahir_khagan.md).",
+      "options": [
+        {
+          "label": "The horde’s future",
+          "description": "What one of its leaders will become."
+        },
+        {
+          "label": "The horde’s past",
+          "description": "It has all happened before."
+        },
+        {
+          "label": "One of the Black 44",
+          "description": "Waiting to live again."
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Zera Ahashtyn",
+        "Grey Lady"
+      ],
+      "target": "x/grey_lady.md",
+      "question": "What was in the library that the Grey Lady took east?",
+      "context": "It was sent from the west as a gift to the Old Empire. The Grey Lady is Zera. See the [Grey Lady](/x/grey_lady.md).",
+      "options": [
+        {
+          "label": "The memory of old Arva",
+          "description": "Everything that was saved."
+        },
+        {
+          "label": "One dangerous book",
+          "description": "The rest hid it."
+        },
+        {
+          "label": "Not books",
+          "description": "Say what below."
+        }
+      ]
+    },
+    {
+      "number": 114,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Khyldrion",
+        "The Spire"
+      ],
+      "after": [
+        10,
+        27
+      ],
+      "target": "x/skystone.md",
+      "question": "Is the Skystone of the Exile campaign the Khyldrion?",
+      "context": "Its page says only “The Spire”. The Khyldrion was the Skystone of Tyr Aura and is the pommel of Mara. See [Tyr Aura](/l/tyr_aura.md).",
+      "options": [
+        {
+          "label": "Yes, the Khyldrion",
+          "description": "Mara is in the Spire, or was."
+        },
+        {
+          "label": "Another stone",
+          "description": "Tyr Aura had more than one."
+        },
+        {
+          "label": "The Spire itself",
+          "description": "That is what people call it."
+        }
+      ]
+    },
+    {
+      "number": 115,
+      "topic": "Kal K'thon",
+      "tags": [
+        "The Hunger",
+        "Fourth Wall"
+      ],
+      "after": [
+        17
+      ],
+      "target": "g/the_hunger.md",
+      "question": "Who shut the Hunger in Kal K’thon?",
+      "context": "The city is his prison, and the clan-lord Agamemnon made the dwarves of the Fourth Wall. See [The Hunger](/g/the_hunger.md) and [Rollo’s Records](/a/kal_kthon/04_rollos_records.md).",
+      "options": [
+        {
+          "label": "Louis",
+          "description": "It was how he blocked him."
+        },
+        {
+          "label": "Agamemnon and the clans",
+          "description": "They built the city for it."
+        },
+        {
+          "label": "Hope Meltides",
+          "description": "She set the dwarves to guard him."
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "topic": "Kal K'thon",
+      "tags": [
+        "Akbeth",
+        "The Hunger"
+      ],
+      "target": "a/kal_kthon/04_rollos_records.md",
+      "question": "Whom did Akbeth, clan-lord of Blood, betray?",
+      "context": "She is “the great mother, the betrayer, the devouring darkness, the husk”, and came back as a giant worm. See [Rollo’s Records](/a/kal_kthon/04_rollos_records.md).",
+      "options": [
+        {
+          "label": "Her own clan",
+          "description": "She fed them to the Hunger."
+        },
+        {
+          "label": "The other clan-lords",
+          "description": "She opened a way in."
+        },
+        {
+          "label": "The Hunger",
+          "description": "She tried to take its power."
+        }
+      ]
+    },
+    {
+      "number": 117,
+      "topic": "Kal K'thon",
+      "tags": [
+        "Fourth Wall",
+        "Arnu Shunt"
+      ],
+      "after": [
+        115
+      ],
+      "target": "g/dwarven_lore_kal_kthon.md",
+      "question": "What came through in the Arnu Shunt, the First Breach?",
+      "context": "It was in 540 FKK, and destroyed the Kop T’al school. See [Dwarven Lore](/g/dwarven_lore_kal_kthon.md).",
+      "options": [
+        {
+          "label": "The Hunger",
+          "description": "The first time it got out."
+        },
+        {
+          "label": "The Fade",
+          "description": "The dead came in."
+        },
+        {
+          "label": "The dwarves’ own making",
+          "description": "One of their engines."
+        }
+      ]
+    },
+    {
+      "number": 118,
+      "topic": "Kal K'thon",
+      "tags": [
+        "Dark Watcher"
+      ],
+      "target": "a/kal_kthon/02_cards_and_draws.md",
+      "question": "Who is the Dark Watcher?",
+      "context": "The Watcher held off the Hunger for the dwarves and had a Runemaiden, whom Saraen Ahastyn did not trust. See the [cards](/a/kal_kthon/02_cards_and_draws.md) and [Dwarven Lore](/g/dwarven_lore_kal_kthon.md).",
+      "options": [
+        {
+          "label": "Someone from old Arva",
+          "description": "Name them below."
+        },
+        {
+          "label": "A spirit of the Fourth Wall",
+          "description": "It wakes when the wall is tried."
+        },
+        {
+          "label": "A mantle",
+          "description": "Different people wear it."
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "topic": "Kal K'thon",
+      "tags": [
+        "Laraneth",
+        "Prophecy"
+      ],
+      "target": "g/dwarven_lore_kal_kthon.md",
+      "question": "What does Laraneth’s raving mean: “Seven Days. Seven Swords. The Wall Crumbles”?",
+      "context": "Each day of the week is one of the Seven, and there are six days now. See [Dwarven Lore](/g/dwarven_lore_kal_kthon.md).",
+      "options": [
+        {
+          "label": "The Seven will break the wall",
+          "description": "If the seventh day comes back."
+        },
+        {
+          "label": "It has happened already",
+          "description": "Say when below."
+        },
+        {
+          "label": "The swords are seven real blades",
+          "description": "Name the ones you know."
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "topic": "Kal K'thon",
+      "tags": [
+        "Laraneth",
+        "Prophecy"
+      ],
+      "after": [
+        4,
+        15,
+        32
+      ],
+      "target": "g/dwarven_lore_kal_kthon.md",
+      "question": "Who is the king with “a great candle for a crown”, dripping wax for vestments?",
+      "context": "Laraneth saw him, and the scribes thought he belonged to old Arva. See [Dwarven Lore](/g/dwarven_lore_kal_kthon.md).",
+      "options": [
+        {
+          "label": "The Hollow King",
+          "description": "The Targolid master."
+        },
+        {
+          "label": "Ymris",
+          "description": "The Living Flame, worn down."
+        },
+        {
+          "label": "Tzaluth",
+          "description": "At the end of his Ascension."
+        }
+      ]
+    }
+  ]
+}

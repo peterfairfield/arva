@@ -5,7 +5,14 @@
   "intro": "Thank you for set 1: your answers are in the wiki now. Most of these follow from what you said there, and two are carried over. Pick the closest answer and add your own words, or write something else entirely. Skip anything with “Later”. Answers go into the public wiki pages, so leave out anything the players shouldn't read yet.",
   "questions": [
     {
-      "topic": "Hope Meltides",
+      "number": 21,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Hope Meltides"
+      ],
+      "after": [
+        17
+      ],
       "target": "g/hope_meltides.md",
       "question": "Is the Hope Meltides who made Palim the same Hope listed among the people of the old Northern Marches?",
       "context": "You said Louis protects Hope Meltides, the hidden goddess. The old [Dramatis Personae](/p/dramatis_personae.md) has a “Hope Meltides” in the Marches, with nothing more. See [Hope Meltides](/g/hope_meltides.md).",
@@ -25,7 +32,16 @@
       ]
     },
     {
-      "topic": "Hope Meltides",
+      "number": 22,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Hope Meltides",
+        "Ramien Meltides"
+      ],
+      "after": [
+        17,
+        21
+      ],
       "target": "g/hope_meltides.md",
       "question": "What is Hope to Ramien Meltides?",
       "context": "[Ramien](/pc/ramien_meltides.md) became St. Ramien of the Shield, whose order frees slaves around the Glass Sea. Her sheet ends with a child's laugh at a farmhouse.",
@@ -45,8 +61,16 @@
       ]
     },
     {
+      "number": 23,
       "seed_id": "seed-0051",
-      "topic": "Palim",
+      "topic": "Palim and Exile",
+      "tags": [
+        "The Seven",
+        "Hope Meltides"
+      ],
+      "after": [
+        21
+      ],
       "target": "x/old_empire.md",
       "question": "Who is the child who got through the barrier into Palim?",
       "context": "Carried over from set 1. The shard of the Mirror of Masks (Jean) got the child through; Eric shut his mouth. See [The Seven](/f/the_seven.md).",
@@ -66,7 +90,15 @@
       ]
     },
     {
-      "topic": "The Unnamed Horror",
+      "number": 24,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Unnamed Horror",
+        "World before Arva"
+      ],
+      "after": [
+        9
+      ],
       "target": "l/tyr_aura.md",
       "question": "The Unnamed Horror was one of two monstrosities that survived the world before Arva. What was the other?",
       "context": "See [Tyr Aura](/l/tyr_aura.md).",
@@ -86,7 +118,16 @@
       ]
     },
     {
-      "topic": "The Unnamed Horror",
+      "number": 25,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Unnamed Horror",
+        "Tasse"
+      ],
+      "after": [
+        9,
+        12
+      ],
       "target": "l/tyr_aura.md",
       "question": "What name did Tasse give the Unnamed Horror?",
       "context": "Tasse named it and constrained its power, in the Naming of 4161. See the [timeline notes](/t/timeline_westros_messian.md).",
@@ -106,27 +147,44 @@
       ]
     },
     {
-      "topic": "Tyr Aura",
+      "number": 26,
+      "topic": "War of Naming",
+      "tags": [
+        "Timeline",
+        "Tearing of the Veil"
+      ],
+      "after": [
+        13
+      ],
       "target": "t/timeline_westros_messian.md",
-      "question": "When was the Veil torn: during the War of Naming, or after?",
-      "context": "You said the Tearing let the forces of good win the war. The Abbot ends the war in 4160 and dates the Tearing to 4163.",
+      "question": "How did the Tearing of the Veil, which came after the War of Naming, let the forces of good win it?",
+      "context": "Both halves are your words. The Abbot's [timeline](/t/timeline_westros_messian.md) ends the war in 4160 and dates the Tearing to 4163.",
       "options": [
         {
-          "label": "During the war",
-          "description": "The Abbot's date is wrong."
+          "label": "The war was not won until then",
+          "description": "The Targolids were still in the field in 4163."
         },
         {
-          "label": "After the war",
-          "description": "It won the peace, not the war."
+          "label": "It won the peace",
+          "description": "The fighting was over; the alliance made the victory last."
         },
         {
-          "label": "The war ran on",
-          "description": "Fighting went on past 4160."
+          "label": "It reached back",
+          "description": "The Tearing changed what had already happened."
         }
-      ]
+      ],
+      "note": "It now starts from your own account."
     },
     {
-      "topic": "Tyr Aura",
+      "number": 27,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Tyr Aura",
+        "The Spire"
+      ],
+      "after": [
+        13
+      ],
       "target": "l/tyr_aura.md",
       "question": "What became of Tyr Aura after it returned to Arva?",
       "context": "It came back from the Elemental Plane of Air. By Exile, one chunk is a [Spire](/l/the_spire.md) in the Fade.",
@@ -146,10 +204,18 @@
       ]
     },
     {
-      "topic": "Tyr Aura",
+      "number": 28,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Khyldrion",
+        "Leviathan"
+      ],
+      "after": [
+        10
+      ],
       "target": "l/tyr_aura.md",
       "question": "How did the heart of Tyr Aura chain the Leviathan in 2715, when the city still flew until 2827?",
-      "context": "The Khyldrion is both the city's heart and the pommel of Mara. See [Tyr Aura](/l/tyr_aura.md).",
+      "context": "The Khyldrion, a sky-sapphire, is both the city's heart and the pommel of Mara. See [Tyr Aura](/l/tyr_aura.md).",
       "options": [
         {
           "label": "Only part of it",
@@ -163,10 +229,19 @@
           "label": "Time is not straight",
           "description": "The chaining happens later than it is dated."
         }
-      ]
+      ],
+      "note": "Your sky-sapphire is now canon, so the ice diamond is gone from this question."
     },
     {
-      "topic": "The Monoliths",
+      "number": 29,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Monoliths",
+        "The Spire"
+      ],
+      "after": [
+        7
+      ],
       "target": "l/the_spire.md",
       "question": "How did the Monoliths “weaponize the mortality” of the elves' human allies?",
       "context": "The Angels of the Spire are their remnants. See [The Spires](/l/the_spire.md).",
@@ -186,7 +261,14 @@
       ]
     },
     {
-      "topic": "The Drowned Throne",
+      "number": 30,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Drowned Throne"
+      ],
+      "after": [
+        5
+      ],
       "target": "l/drowned_throne.md",
       "question": "How did the Throne come to be drowned?",
       "context": "You said it was drowned upon Landing, and the realm has been a republic since. See [The Drowned Throne](/l/drowned_throne.md).",
@@ -206,27 +288,45 @@
       ]
     },
     {
-      "topic": "The Drowned Throne",
-      "target": "l/drowned_throne.md",
-      "question": "If the Drowned Throne has been a republic since the Landing, who were the kings whose last line died in the Rending Wars?",
-      "context": "The old page says a Regent rules because “the last line of kings was destroyed in the Rending Wars, hundreds of years ago”.",
+      "number": 31,
+      "topic": "The North and the Drowned Throne",
+      "tags": [
+        "Drowned Throne",
+        "Kingsport"
+      ],
+      "after": [
+        5,
+        30
+      ],
+      "target": "l/kingsport.md",
+      "question": "Who was King Montsuo of Kingsport, if the realm has had no king since the Landing?",
+      "context": "Your answer stands: the Throne was drowned upon Landing and the realm has been a republic since. The old pages have a King Montsuo building Kingsport's walls and castle, and “Rending Wars” that ended a line of kings. See [Kingsport](/l/kingsport.md).",
       "options": [
         {
-          "label": "Kings before Landing",
-          "description": "The line died before the republic."
+          "label": "A regent, called king later",
+          "description": "The old pages flatter him."
         },
         {
-          "label": "Pretenders",
-          "description": "They claimed a throne that was already gone."
+          "label": "King of somewhere else",
+          "description": "A neighbour who took the city for a time."
         },
         {
-          "label": "The page is wrong",
-          "description": "There were no such kings."
+          "label": "He never lived",
+          "description": "Kingsport made him up."
         }
-      ]
+      ],
+      "note": "Your account is now canon, so this only asks what to do with the old pages."
     },
     {
-      "topic": "The Hollow King",
+      "number": 32,
+      "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Hollow King"
+      ],
+      "after": [
+        4
+      ],
       "target": "f/targolid_high_masters.md",
       "question": "Is the Hollow King also one of the titled High Masters?",
       "context": "You said he is a Targolid master. The named titles so far are Chains, Masks (Jean) and Flowers. See [Targolid High Masters](/f/targolid_high_masters.md).",
@@ -246,7 +346,15 @@
       ]
     },
     {
+      "number": 33,
       "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Mimetic chains"
+      ],
+      "after": [
+        20
+      ],
       "target": "f/targolid_high_masters.md",
       "question": "What is a “mimetic chain”?",
       "context": "You said other mimetic chains survive in Palim, as memories and echoes of memories. High Masters grow by eating brains and keeping the memories.",
@@ -266,7 +374,16 @@
       ]
     },
     {
+      "number": 34,
       "topic": "Targolids",
+      "tags": [
+        "High Masters",
+        "Mimetic chains"
+      ],
+      "after": [
+        20,
+        33
+      ],
       "target": "f/targolid_high_masters.md",
       "question": "Who in Palim carries one of the surviving chains?",
       "context": "See [Targolid High Masters](/f/targolid_high_masters.md).",
@@ -286,7 +403,14 @@
       ]
     },
     {
-      "topic": "Instruments of Destiny",
+      "number": 35,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Instruments of Destiny"
+      ],
+      "after": [
+        1
+      ],
       "target": "g/instruments_of_destiny.md",
       "question": "What did Gilla de Caire, Kyr Dragonsbane and Sarrak Kryptis become as demigods?",
       "context": "You named them as Ymris's companions. See [Instruments of Destiny](/g/instruments_of_destiny.md).",
@@ -306,7 +430,15 @@
       ]
     },
     {
-      "topic": "The Golden Nail",
+      "number": 36,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Golden Nail",
+        "Esoteran Empire"
+      ],
+      "after": [
+        13
+      ],
       "target": "x/the_golden_nail.md",
       "question": "Which three worlds did the Golden Nail go through at the Battle of Arivan?",
       "context": "See the [Esoteran Empire](/x/esoteran_empire.md) and [Fade, Verge and Cusp](/g/fade_verge_cusp.md).",
@@ -326,7 +458,15 @@
       ]
     },
     {
-      "topic": "Bastion",
+      "number": 37,
+      "topic": "Palim and Exile",
+      "tags": [
+        "Altan Ordu",
+        "Bastion"
+      ],
+      "after": [
+        13
+      ],
       "target": "x/bastion.md",
       "question": "Did the Altan Ordu take Bastion before or after Arivan?",
       "context": "Exile ended with the horde stopping at [Arivan](/x/arivan.md); you said it eventually captured [Bastion](/x/bastion.md) too.",
@@ -346,7 +486,12 @@
       ]
     },
     {
-      "topic": "Zera Ahashtyn",
+      "number": 38,
+      "topic": "Elves and Tyr Aura",
+      "tags": [
+        "Zera Ahashtyn",
+        "Tyr Aura"
+      ],
       "target": "p/zera_ahashtyn.md",
       "question": "What did Zera do to be called the Traitor of Tyr Aura?",
       "context": "Her father Mellingor destroyed Mar Angor hunting the Khyldrion. See [Zera Ahashtyn](/p/zera_ahashtyn.md).",
@@ -366,7 +511,15 @@
       ]
     },
     {
-      "topic": "Timeline",
+      "number": 39,
+      "topic": "Gods and Churches",
+      "tags": [
+        "Timeline",
+        "Church of Tzaluth"
+      ],
+      "after": [
+        16
+      ],
       "target": "t/timeline_westros_messian.md",
       "question": "Why was the Selenid Emperor excommunicated in 4189?",
       "context": "Two years before the church split from the crown. The Order of Shadows had already reported an “insane emperor”.",
@@ -386,8 +539,12 @@
       ]
     },
     {
+      "number": 40,
       "seed_id": "seed-0081",
-      "topic": "Exile",
+      "topic": "Palim and Exile",
+      "tags": [
+        "Ma'Chek"
+      ],
       "target": "x/machek.md",
       "question": "What did Ma'Chek lose of incalculable value?",
       "context": "Carried over from set 1. See [Ma'Chek](/x/machek.md).",

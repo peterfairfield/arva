@@ -1,8 +1,8 @@
-# Seed Machine (local prototype)
+# Seed Machine
 
 Loop: **mine** the wiki for a topic, find what's thin or missing, **ask** an expert
 (open question or multiple choice), **record** the answer as a seed, then **flesh out**
-pages from wiki text + seeds. Later: web frontend + Neon Postgres; for now, files.
+pages from wiki text + seeds. Bolverk answers on the site; [BATCHES.md](BATCHES.md) is the runbook.
 
 - `mine.py "Name"`: list every sentence in the wiki that mentions a name.
 - `seeds.jsonl`: one JSON object per answered question (append-only).
@@ -21,6 +21,7 @@ Seed record:
 | `answer` | expert's answer, verbatim |
 | `expert` | who answered |
 | `evidence` | wiki pages the question was built from |
+| `number` | question number, for answers given on the site |
 | `status` | `new` → `used` once written into a page; `queued` when it needs another expert; `redacted` when real-life details were removed |
 | `queue_for` | expert a queued question waits for (`Bolverk`) |
 
@@ -30,3 +31,11 @@ Seed record:
 - Questions for players' own characters go to whoever knows them; if the person asked didn't play with that PC, queue it.
 - When 20 questions are queued for an expert, send them as one batch.
 - Never record real-life details about players in seeds.
+
+## Canon
+
+Bolverk's answers are canon. Where one contradicts an older page, correct the page, cite the seed, and keep the old reading in a note that starts "Derivative witness:". For example:
+
+> *Derivative witness: this glossary used to call it "an ice diamond of incredible size".*
+
+A derivative witness is an account that is no longer the authority: an old page, an in-world document such as the Abbot's timeline, or an earlier answer. If two of Bolverk's own answers disagree, the later one stands; ask him when it isn't clear what he meant.
