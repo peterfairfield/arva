@@ -32,7 +32,9 @@ Iyr Tsil
 
 Khyldrion
 
-The heart of Tyr Aura, the Khydrion is an ice diamond of incredible size. It has never touched the ground. Its power permitted the city of Tyr Aura to fly.
+The heart of Tyr Aura, the Khyldrion is a sky-sapphire, now the pommel of Mara, the Sobbing Sword. *(seed-0095)* It has never touched the ground. Its power permitted the city of Tyr Aura to fly.
+
+*Derivative witness: this glossary used to call it "an ice diamond of incredible size".*
 
 Logos
 
@@ -44,7 +46,9 @@ The elven cairn sealed under what became Westmarch Keep. The cairn survived the 
 
 Mara
 
-The Sobbing Sword of Tyr Aura, Mara was last seen in the possession of Baroness Dame Ayla Flamehair. The weapon is intelligent, inhabited by the spirit of Sarai Silverleaf, one of the guardians of the Khyldrion and of Tyr Aura. The blade knows no equal. Its more powerful effects are triggered by the phrase Tyr Aura, melometh y'chwar iam velim trissaneth, loosely translated -- Tyr Aura, as I cry for you so shall your enemies bleed.
+The Sobbing Sword of Tyr Aura, Mara was last seen in the possession of Baroness Dame Ayla Flamehair. The weapon is intelligent, inhabited by the spirit of Sarai Silverleaf, one of the guardians of the Khyldrion and of Tyr Aura. The blade knows no equal. Its more powerful effects are triggered by the phrase Tyr Aura, melometh y'chwar iam velin trissaneth, or "Tyr Aura, as I cry for you, so shall your enemies bleed." *(seed-0095)* Its pommel is the Khyldrion.
+
+*Derivative witness: this glossary used to read "velim".*
 
 Nomos
 

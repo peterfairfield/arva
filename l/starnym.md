@@ -11,4 +11,4 @@
 - The Siege and Battle of Starnym turned the war: the Knights of Mar Angor and the forces of Westros shattered the Targolid army there, and Theodring Gusfaelen wielded Cephalos in the skies above the city ([Introduction](/a/war_of_naming/00_introduction.md)).
 
 ---
-*Seeds: seed-0004, seed-0006, seed-0047. Open questions: who is the regent?*
+*Seeds: seed-0004, seed-0006, seed-0047. The [Dramatis Personae](/p/dramatis_personae.md) names a Regent Johann III. Open question: is he the one who favours House Vorhees?*

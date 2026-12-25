@@ -15,3 +15,7 @@ A few hundred years after its creation, River’s End had become a bustling city
 The Westron community on the north bank of the Vray River had long since become assimilated into the River’s End, and King Montsuo took the final step of formally adding this community to the city. To further encourage the city’s growth, the King also funded the reconstruction of the docks on both sides of the river, laying down the groundwork for a port that would one day see dozens of vessels arriving every day. In honor of the King’s construction efforts, the council of River’s End renamed the city Kingsport, a move that was probably done as much to flatter the King in the hopes that he would spend even more gold on the city as it was to honor him for what he had already accomplished.
 
 Following King Montsuo’s reign, Kingsport experienced a long period of prosperity, as the Vray River valley was opened up to the Throne. As the channel through which all oceanbound trade from the upstream cities flowed, a bureaucracy developed in Kingsport that dealt with the daily management of the Kingdom. Indeed, by the time of the Rending Wars, Kingsport had already became the effective center of the Throne’s government.
+
+---
+
+*Derivative witness: this page tells of a King Montsuo and his kingdom. The Throne was drowned upon Landing, and the realm has been a republic since (seed-0047), so he was not its king. Open question: who was he?*

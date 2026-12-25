@@ -10,9 +10,11 @@ The Norse campaign, played between [the Gathering Storm](/a/gathering_storm/00_i
 - [Ormgarth](/pc/ormgarth_skjaldarbrjotr.md) the Breaker (Skjaldarbrjotr, "shield-breaker")
 - [Vlad](/pc/vlad_vandraediskald.md) 'sRomji (Vandraediskald, "troublesome poet")
 
-**Their ship: the Naglfar** (also spelled Nagelphar), the ship of the dead nails. The crew knew the secret of the Sea of Gnashing Teeth *(seed-0024)*, which is the Sea of Grinding Teeth. *(seed-0096)* The loot list places the Naglfar under **Skaldaspillir** ([Loot by Location](/i/loot_by_location.md)).
+**Their ship: the Naglfar** (also spelled Nagelphar), the ship of the dead nails. The crew knew the secret of the Sea of Grinding Teeth. *(seed-0024, seed-0096)* The loot list places the Naglfar under **Skaldaspillir** ([Loot by Location](/i/loot_by_location.md)).
 
 **The secret of the sea: how to sail the Maw.** The Maw is a colossal maelstrom at the mouth of the Sea of Grinding Teeth. The secret was to build speed by slingshotting around the tip of the horn and through the riptides. Without the navigation methods of the Heimskringlasvea, neither the navy of [the Drowned Throne](/l/drowned_throne.md) nor the legions of the Selenid Empire could effectively police the raids of the northern tribes. *(seed-0026)* Hidden under the Maw is [Thresh Krul](/l/arva_gazetteer.md), the elven City of Water. *(seed-0096)*
+
+*Derivative witness: older notes call it the Sea of Gnashing Teeth. It is the same sea. (seed-0024, seed-0096)*
 
 **Skaldaspillir, the skald-slaying jarl.** Skaldaspillir ("skald-spoiler") was a jarl who slew skalds and kept his gory sword across his knees, because it could not be sheathed. *(seed-0024, seed-0025)* The Naglfar is listed as his loot.
 

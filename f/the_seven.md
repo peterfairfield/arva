@@ -33,8 +33,8 @@ Traces in the wiki: Jean-François Desmoulins, Provost-Marshal of the Gendarmeri
 
 **The week.** Each day of the week is one of the Seven. *(seed-0057)* With Gluttony gone, there are six. Which day belongs to whom is not fixed yet. *(seed-0059)*
 
-**Echoes.** The other five (Ourevel, Charles, Louis, Gavroche, Jasper) are in the shard, but echoes of them walk Palim. *(seed-0061)*
+**Echoes.** Ourevel, Charles, Gavroche and Jasper are in the shard, but echoes of them walk Palim. *(seed-0061)*
 
-**Louis.** Louis continues to protect [Hope Meltides](/g/hope_meltides.md), the hidden goddess of Palim, who created a world without gods. *(seed-0102)*
+**Louis.** Louis continues to protect [Hope Meltides](/g/hope_meltides.md), the hidden goddess of Palim, who created a world without gods. *(seed-0102)* *Derivative witness: this page used to count him among the echoes.*
 
-*Open questions: does Louis himself still walk, or is it his echo that guards her? Who is the child (queued, seed-0051)? Which day was Eric's?*
+*Open questions: who is the child (queued, seed-0051)? Which day was Eric's?*
