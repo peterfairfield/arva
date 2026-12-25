@@ -93,7 +93,7 @@ const needDb = (req, res, next) => pool ? next() : res.status(503).send(layout('
 
 app.get('/questions', needDb, async (req, res) => {
   const { rows } = await pool.query(`SELECT s.slug, s.title, s.expert, s.status, s.created_at,
-      count(q.id)::int AS total,
+      count(DISTINCT q.id)::int AS total,
       count(DISTINCT a.question_id) FILTER (WHERE a.choice IS DISTINCT FROM 'Later')::int AS answered
     FROM question_sets s LEFT JOIN questions q ON q.set_id = s.id LEFT JOIN answers a ON a.question_id = q.id
     GROUP BY s.id ORDER BY s.created_at DESC`);
