@@ -11,6 +11,9 @@ const app = express();
 app.disable('x-powered-by');
 app.use(express.urlencoded({ extended: false, limit: '200kb' }));
 
+// Changes with the stylesheet, so browsers don't keep an old copy after a deploy.
+const CSS_VERSION = require('crypto').createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'public/site.css'))).digest('hex').slice(0, 8);
+
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 // Folders that hold wiki pages; anything else is not served as a page.
@@ -19,7 +22,7 @@ const PAGE_DIRS = new Set(['a', 'pc', 'p', 'f', 'l', 'g', 't', 's', 'e', 'i', 'r
 function layout(title, body, { wide = false } = {}) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)} · Arva</title><link rel="stylesheet" href="/static/site.css"></head>
+<title>${esc(title)} · Arva</title><link rel="stylesheet" href="/static/site.css?v=${CSS_VERSION}"></head>
 <body><header class="top"><a class="brand" href="/">Arva</a>
 <nav><a href="/t/campaigns.md">Campaigns</a><a href="/site/timeline.html">Timeline</a><a href="/site/map.html">Map</a><a href="/questions">Questions</a></nav>
 <form class="search" action="/search"><input name="q" placeholder="Search the wiki" aria-label="Search the wiki"></form></header>
