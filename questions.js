@@ -74,9 +74,36 @@ ${q.context ? `<p class="context">${linkify(q.context)}</p>` : ''}
 f.addEventListener('input', () => dirty = true); f.addEventListener('submit', () => dirty = false);
 addEventListener('beforeunload', e => { if (dirty) e.preventDefault(); }); })()</script>`;
   const savedNote = req => req.query.saved ? '<p class="saved">Saved. Thank you!</p>' : '';
-  const crumbs = (b, here) => `<p class="crumbs"><a href="${b.base}">All batches and topics</a> › ${esc(here)}</p>`;
   const bar = (n, total) => `<span class="bar" role="img" aria-label="${n} of ${total} answered"><i style="width:${total ? Math.round(100 * n / total) : 0}%"></i></span>`;
   const done = qs => qs.filter(q => q.answered).length;
+  const batchOf = q => Math.ceil(q.number / PAGE);
+  const batchName = n => `${pad((n - 1) * PAGE + 1)}–${pad(n * PAGE)}`;
+
+  // The questions grouped by batch, topic and tag, in number order (tags A to Z).
+  function groups(live) {
+    const batches = new Map(), topics = new Map(), tags = new Map();
+    const add = (m, k, q) => m.has(k) ? m.get(k).push(q) : m.set(k, [q]);
+    for (const q of live) { add(batches, batchOf(q), q); add(topics, q.topic, q); q.tags.forEach(t => add(tags, t, q)); }
+    return { batches, topics, tags: new Map([...tags].sort((x, y) => x[0].localeCompare(y[0]))) };
+  }
+
+  // Navigation shown on every page of the bank. `at` says where we are:
+  // { home, next, batch, topic, tag, here }.
+  function bankNav(b, at = {}) {
+    const g = groups(b.live), on = yes => yes ? ' aria-current="true"' : '';
+    const item = (href, label, qs, yes) => `<a href="${href}"${on(yes)}>${esc(label)} <small>${done(qs)}/${qs.length}</small></a>`;
+    const menu = (label, yes, items) => `<details name="bank"><summary${yes ? ' class="on"' : ''}>${label}</summary><div class="menu">${items.join('')}</div></details>`;
+    return `<nav class="bank" aria-label="Question bank"><a href="${b.base}"${on(at.home)}>Overview</a>
+${menu('Batches', at.batch, [...g.batches].map(([n, qs]) => item(`${b.base}/batch/${n}`, batchName(n), qs, at.batch === n)))}
+${menu('Topics', at.topic, [...g.topics].map(([t, qs]) => item(url(b.base, '/list', { topic: t }), t, qs, at.topic === t)))}
+${menu('Tags', at.tag, [...g.tags].map(([t, qs]) => item(url(b.base, '/list', { tag: t }), t, qs, at.tag === t)))}
+<a href="${b.base}/next"${on(at.next)}>One by one</a>
+<form action="${b.base}/go"><input name="n" inputmode="numeric" pattern="[0-9]*" maxlength="6" placeholder="Go to no." aria-label="Go to question number"></form></nav>
+${at.here ? `<p class="crumbs"><a href="${b.base}">Question bank</a> › ${esc(at.here)}</p>` : ''}`;
+  }
+  // Jump links to the questions on this page.
+  const jump = qs => qs.length < 2 ? '' : `<nav class="jump" aria-label="Questions on this page">${qs.map(q =>
+    `<a href="#q${q.number}" class="${q.state}" title="${pad(q.number)}, ${{ answered: 'answered', later: 'put off for later', open: 'not answered' }[q.state]}">${q.number}</a>`).join('')}</nav>`;
 
   app.get('/ask/:token', h(async (req, res) => {
     const b = await bank(req.params.token);
@@ -86,23 +113,21 @@ addEventListener('beforeunload', e => { if (dirty) e.preventDefault(); }); })()<
       return s ? res.redirect(302, `/ask/${s.token}/batch/${Math.ceil((s.first || 1) / PAGE)}`) : notFound(res);
     }
     const { live, base } = b, open = live.filter(q => !q.answered);
-    const groups = new Map(), topics = new Map(), tags = new Map();
-    const add = (m, k, q) => m.has(k) ? m.get(k).push(q) : m.set(k, [q]);
-    for (const q of live) { add(groups, Math.ceil(q.number / PAGE), q); add(topics, q.topic, q); q.tags.forEach(t => add(tags, t, q)); }
+    const { batches, topics, tags } = groups(live);
     const later = live.filter(q => q.state === 'later').length;
     const reworded = open.filter(q => q.revision > 1);
-    res.send(layout(`Questions for ${b.name}`, `<h1>Questions for ${esc(b.name)}</h1>
+    res.send(layout(`Questions for ${b.name}`, `${bankNav(b, { home: true })}<h1>Questions for ${esc(b.name)}</h1>
 <p class="intro">These are the gaps in the wiki that only you can fill. Answer them one after another, take a batch of 20, or pick a topic. Your answers go into the public wiki pages, so leave out anything the players shouldn’t read yet.</p>
 <p>${bar(done(live), live.length)} ${done(live)} of ${live.length} answered</p>
 <p>${open.length ? `<a class="button" href="${base}/next">${done(live) ? 'Carry on answering' : 'Start answering'}</a>` : '<b>All answered. Thank you!</b>'}
 ${later ? ` <a href="${url(base, '/list', { state: 'later' })}">${later} put off for later</a>` : ''}</p>
 ${reworded.length ? `<p class="revised"><b>Reworded because of your answers:</b> ${reworded.map(q => `<a href="${base}/q/${q.number}">${pad(q.number)}</a>`).join(', ')}</p>` : ''}
-<h2>Batches of 20</h2>
-<div class="cards">${[...groups].map(([n, qs]) => `<a class="cardlink" href="${base}/batch/${n}"><b>${pad((n - 1) * PAGE + 1)}–${pad(n * PAGE)}</b>${bar(done(qs), qs.length)}<small>${done(qs)} of ${qs.length} answered</small></a>`).join('')}</div>
-<h2>Topics</h2>
+<h2 id="batches">Batches of 20</h2>
+<div class="cards">${[...batches].map(([n, qs]) => `<a class="cardlink" href="${base}/batch/${n}"><b>${batchName(n)}</b>${bar(done(qs), qs.length)}<small>${done(qs)} of ${qs.length} answered</small></a>`).join('')}</div>
+<h2 id="topics">Topics</h2>
 <div class="cards">${[...topics].map(([t, qs]) => `<a class="cardlink" href="${url(base, '/list', { topic: t })}"><b>${esc(t)}</b>${bar(done(qs), qs.length)}<small>${done(qs)} of ${qs.length} answered</small></a>`).join('')}</div>
-<h2>Tags</h2>
-<p class="tags">${[...tags].sort((x, y) => x[0].localeCompare(y[0])).map(([t, qs]) => `<a class="tag" href="${url(base, '/list', { tag: t })}">${esc(t)} <small>${qs.length}</small></a>`).join(' ')}</p>`));
+<h2 id="tags">Tags</h2>
+<p class="tags">${[...tags].map(([t, qs]) => `<a class="tag" href="${url(base, '/list', { tag: t })}">${esc(t)} <small>${qs.length}</small></a>`).join(' ')}</p>`));
   }));
 
   const form = (b, qs, back, buttons) => `<form method="post" action="${b.base}/save" class="ask"><input type="hidden" name="back" value="${back}">
@@ -111,11 +136,12 @@ ${qs.map(q => card(q, b.base)).join('')}<div class="savebar">${buttons}</div></f
   app.get('/ask/:token/batch/:n', h(async (req, res) => {
     const b = await bank(req.params.token), n = Number(req.params.n);
     if (!b) return notFound(res);
-    const qs = b.live.filter(q => Math.ceil(q.number / PAGE) === n);
+    const qs = b.live.filter(q => batchOf(q) === n);
     if (!qs.length) return notFound(res);
-    const title = `Questions ${pad((n - 1) * PAGE + 1)}–${pad(n * PAGE)}`, has = m => b.live.some(q => Math.ceil(q.number / PAGE) === m);
-    res.send(layout(title, `${crumbs(b, title)}<h1>${title}</h1>${savedNote(req)}
+    const title = `Questions ${batchName(n)}`, has = m => b.live.some(q => batchOf(q) === m);
+    res.send(layout(title, `${bankNav(b, { batch: n, here: title })}<h1>${title}</h1>${savedNote(req)}
 <p class="muted">${done(qs)} of ${qs.length} answered. Answer as many as you like, then press <b>Save answers</b>. You can change them later.</p>
+${jump(qs)}
 ${form(b, qs, `/batch/${n}`, '<button>Save answers</button>')}
 <p class="pager">${has(n - 1) ? `<a href="${b.base}/batch/${n - 1}">‹ Previous 20</a>` : ''} ${has(n + 1) ? `<a href="${b.base}/batch/${n + 1}">Next 20 ›</a>` : ''}</p>`));
   }));
@@ -128,10 +154,11 @@ ${form(b, qs, `/batch/${n}`, '<button>Save answers</button>')}
     const qs = found.slice((page - 1) * PAGE, page * PAGE), title = name(f);
     const chip = (label, state) => `<a class="tag${f.state === state ? ' on' : ''}" href="${url(b.base, '/list', { ...f, state })}">${label}</a>`;
     // "back" keeps the same page unless saving changes what the filter shows.
-    res.send(layout(title, `${crumbs(b, title)}<h1>${esc(title)}</h1>${savedNote(req)}
+    res.send(layout(title, `${bankNav(b, { topic: f.topic, tag: f.tag, here: title })}<h1>${esc(title)}</h1>${savedNote(req)}
 <p class="tags">${chip('All', '')} ${chip('Not answered', 'open')} ${chip('Later', 'later')} ${chip('Answered', 'answered')}</p>
 <p class="muted">${found.length} question${found.length === 1 ? '' : 's'}${pages > 1 ? `, page ${page} of ${pages}` : ''}.
 ${found.some(q => !q.answered) ? `<a href="${url(b.base, '/next', { topic: f.topic, tag: f.tag })}">Answer these one after another</a>` : ''}</p>
+${jump(qs)}
 ${qs.length ? form(b, qs, url('', '/list', { ...f, page: f.state ? '' : page > 1 ? page : '' }), '<button>Save answers</button>') : ''}
 <p class="pager">${page > 1 ? `<a href="${url(b.base, '/list', { ...f, page: page - 1 })}">‹ Previous</a>` : ''} ${page < pages ? `<a href="${url(b.base, '/list', { ...f, page: page + 1 })}">Next ›</a>` : ''}</p>`));
   }));
@@ -140,7 +167,16 @@ ${qs.length ? form(b, qs, url('', '/list', { ...f, page: f.state ? '' : page > 1
     const b = await bank(req.params.token), q = b?.live.find(x => x.number === Number(req.params.n));
     if (!q) return notFound(res);
     const title = `Question ${pad(q.number)}`;
-    res.send(layout(title, `${crumbs(b, title)}<h1>${title}</h1>${savedNote(req)}${form(b, [q], `/q/${q.number}`, '<button>Save answer</button>')}`));
+    res.send(layout(title, `${bankNav(b, { here: title })}<h1>${title}</h1>${savedNote(req)}${form(b, [q], `/q/${q.number}`, '<button>Save answer</button>')}`));
+  }));
+
+  // "Go to no." box: 26 and 000026 both open question 000026.
+  app.get('/ask/:token/go', h(async (req, res) => {
+    const b = await bank(req.params.token);
+    if (!b) return notFound(res);
+    const q = b.live.find(x => x.number === Number(req.query.n));
+    if (q) return res.redirect(302, `${b.base}/q/${q.number}`);
+    res.status(404).send(layout('No such question', `${bankNav(b, { here: 'Go to a question' })}<h1>No question with that number</h1><p>There are ${b.live.length} questions, up to ${pad(b.live.at(-1)?.number || 0)}.</p>`));
   }));
 
   // One at a time, in number order. Questions put off for later come round last.
@@ -151,9 +187,10 @@ ${qs.length ? form(b, qs, url('', '/list', { ...f, page: f.state ? '' : page > 1
     const queue = [...left.filter(q => q.state === 'open'), ...left.filter(q => q.state === 'later')];
     const at = queue.findIndex(q => q.number === Number(req.query.after));
     const q = queue[at + 1] || queue[0], keep = { topic: f.topic, tag: f.tag };
-    if (!q) return res.send(layout('All answered', `${crumbs(b, name(f))}<h1>All answered</h1><p>Nothing left here. Thank you! <a href="${b.base}">Pick another topic</a></p>`));
+    const nav = bankNav(b, { next: !f.topic && !f.tag, topic: f.topic, tag: f.tag, here: `One by one: ${name(f)}` });
+    if (!q) return res.send(layout('All answered', `${nav}<h1>All answered</h1><p>Nothing left here. Thank you! <a href="${b.base}">Pick another topic</a></p>`));
     const following = queue[(queue.indexOf(q) + 1) % queue.length];
-    res.send(layout(`Question ${pad(q.number)}`, `${crumbs(b, name(f))}${savedNote(req)}
+    res.send(layout(`Question ${pad(q.number)}`, `${nav}${savedNote(req)}
 <p>${bar(done(all), all.length)} ${done(all)} of ${all.length} answered</p>
 ${form(b, [q], url('', '/next', keep), `${following !== q ? `<a href="${url(b.base, '/next', { ...keep, after: q.number })}">Skip</a>` : ''}
 <button name="later" value="${q.id}" class="quiet">Later</button> <button>Save and next</button>`)}`));
